@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#2563eb" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="MindFlow" />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icon-192.png" />
 <title>MindFlow - 인터랙티브 마인드맵</title>
 <style>
   :root {
@@ -847,6 +853,9 @@
       <button type="button" class="icon-btn" id="btn-bible" title="성경 찾아보기">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M12 7v6M9 10h6"/></svg>
       </button>
+      <button type="button" class="icon-btn" id="btn-cloud-sync" title="클라우드 동기화">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+      </button>
       <button type="button" class="icon-btn" id="btn-fit" title="화면 맞춤">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
       </button>
@@ -1026,6 +1035,11 @@
       <label class="field-label" for="input-gh-path">저장 파일명</label>
       <input type="text" id="input-gh-path" class="text-input" placeholder="mindflow_data.json" value="mindflow_data.json" />
 
+      <label style="display:flex; align-items:center; gap:8px; margin-top:12px; font-size:13px; font-weight:700; color:var(--text); cursor:pointer;">
+        <input type="checkbox" id="input-gh-autosync" style="width:16px; height:16px; accent-color:var(--primary);" />
+        <span>PC ↔ 핸드폰 자동 동기화 (열 때 불러오고, 수정 시 자동 저장)</span>
+      </label>
+
       <div id="gh-status" style="margin-top:12px; font-size:12.5px; color:var(--text-sub); min-height:18px; word-break:break-all;"></div>
 
       <div class="sheet-footer">
@@ -1143,8 +1157,10 @@
   }
 
   var isLocalPcMode = (location.hostname === '127.0.0.1' && location.port === '18888');
+  var ghAutoSaveTimer = null;
 
-  function saveStore() {
+  function saveStore(skipAutoSync) {
+    store.updatedAt = Date.now();
     var jsonStr = JSON.stringify(store);
     if (isLocalPcMode) {
       fetch('/api/data', {
@@ -1153,12 +1169,15 @@
         body: jsonStr
       }).catch(function() {});
       try { localStorage.setItem(STORAGE_KEY, jsonStr); } catch (e) {}
-      return;
+    } else {
+      try {
+        localStorage.setItem(STORAGE_KEY, jsonStr);
+      } catch (e) {
+        alert('저장 공간이 부족합니다. 불필요한 사진 메모를 줄여주세요.');
+      }
     }
-    try {
-      localStorage.setItem(STORAGE_KEY, jsonStr);
-    } catch (e) {
-      alert('저장 공간이 부족합니다. 불필요한 사진 메모를 줄여주세요.');
+    if (!skipAutoSync && typeof scheduleGhAutoSave === 'function') {
+      scheduleGhAutoSave();
     }
   }
 
@@ -2641,23 +2660,32 @@
   var inputGhToken = document.getElementById('input-gh-token');
   var inputGhRepo = document.getElementById('input-gh-repo');
   var inputGhPath = document.getElementById('input-gh-path');
+  var inputGhAutoSync = document.getElementById('input-gh-autosync');
   var ghStatus = document.getElementById('gh-status');
+  var btnCloudSync = document.getElementById('btn-cloud-sync');
 
   function setGhStatus(msg, color) {
     ghStatus.textContent = msg;
     ghStatus.style.color = color || 'var(--text-sub)';
   }
 
-  function loadGhConfig() {
+  function getStoredGhConfig() {
     try {
       var raw = localStorage.getItem(GH_CONFIG_KEY);
-      if (raw) {
-        var cfg = JSON.parse(raw);
-        if (cfg.token) inputGhToken.value = cfg.token;
-        if (cfg.repo) inputGhRepo.value = cfg.repo;
-        if (cfg.path) inputGhPath.value = cfg.path;
-      }
+      if (raw) return JSON.parse(raw);
     } catch (e) {}
+    return null;
+  }
+
+  function loadGhConfig() {
+    var cfg = getStoredGhConfig();
+    if (cfg) {
+      if (cfg.token) inputGhToken.value = cfg.token;
+      if (cfg.repo) inputGhRepo.value = cfg.repo;
+      if (cfg.path) inputGhPath.value = cfg.path;
+      inputGhAutoSync.checked = !!cfg.autoSync;
+    }
+    updateCloudSyncIcon();
   }
 
   function saveGhConfig() {
@@ -2665,9 +2693,93 @@
       localStorage.setItem(GH_CONFIG_KEY, JSON.stringify({
         token: inputGhToken.value.trim(),
         repo: inputGhRepo.value.trim(),
-        path: inputGhPath.value.trim()
+        path: inputGhPath.value.trim(),
+        autoSync: !!inputGhAutoSync.checked
       }));
     } catch (e) {}
+    updateCloudSyncIcon();
+  }
+
+  function updateCloudSyncIcon(stateColor) {
+    var cfg = getStoredGhConfig();
+    if (stateColor) {
+      btnCloudSync.style.color = stateColor;
+    } else if (cfg && cfg.token && cfg.autoSync) {
+      btnCloudSync.style.color = '#059669';
+    } else {
+      btnCloudSync.style.color = 'var(--text)';
+    }
+  }
+
+  function scheduleGhAutoSave() {
+    var cfg = getStoredGhConfig();
+    if (!cfg || !cfg.token || !cfg.autoSync || !cfg.repo || !cfg.path) return;
+    if (ghAutoSaveTimer) clearTimeout(ghAutoSaveTimer);
+    updateCloudSyncIcon('var(--primary)');
+    ghAutoSaveTimer = setTimeout(function() {
+      var repo = cfg.repo.replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '');
+      var encodedPath = cfg.path.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+      var apiUrl = 'https://api.github.com/repos/' + repo + '/contents/' + encodedPath;
+      var headers = {
+        'Authorization': 'token ' + cfg.token,
+        'Accept': 'application/vnd.github.v3+json',
+        'Content-Type': 'application/json'
+      };
+      fetch(apiUrl + '?t=' + Date.now(), { headers: headers, cache: 'no-store' })
+        .then(function(res) { return res.status === 404 ? null : (res.ok ? res.json() : null); })
+        .then(function(existing) {
+          var payload = {
+            message: 'Auto-sync MindFlow data',
+            content: utf8ToBase64(JSON.stringify(store, null, 2))
+          };
+          if (existing && existing.sha) payload.sha = existing.sha;
+          return fetch(apiUrl, { method: 'PUT', headers: headers, body: JSON.stringify(payload) });
+        })
+        .then(function(res) {
+          updateCloudSyncIcon(res && res.ok ? '#059669' : 'var(--danger)');
+        })
+        .catch(function() {
+          updateCloudSyncIcon('var(--danger)');
+        });
+    }, 2500);
+  }
+
+  function autoLoadFromGitHub() {
+    var cfg = getStoredGhConfig();
+    if (!cfg || !cfg.token || !cfg.autoSync || !cfg.repo || !cfg.path) return;
+    var repo = cfg.repo.replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '');
+    var encodedPath = cfg.path.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
+    var apiUrl = 'https://api.github.com/repos/' + repo + '/contents/' + encodedPath;
+    updateCloudSyncIcon('var(--primary)');
+    fetch(apiUrl + '?t=' + Date.now(), {
+      headers: { 'Authorization': 'token ' + cfg.token, 'Accept': 'application/vnd.github.v3+json' },
+      cache: 'no-store'
+    })
+      .then(function(res) { return res.ok ? res.json() : null; })
+      .then(function(file) {
+        if (!file || !file.content) { updateCloudSyncIcon('#059669'); return; }
+        var parsed = JSON.parse(base64ToUtf8(file.content));
+        if (parsed && Array.isArray(parsed.maps) && parsed.maps.length > 0) {
+          var localTs = store.updatedAt || 0;
+          var remoteTs = parsed.updatedAt || 0;
+          if (remoteTs > localTs) {
+            store = parsed;
+            if (!getActiveMap()) store.activeMapId = store.maps[0].id;
+            ensureArchiveStructure();
+            selectedNodeId = getActiveMap().rootId;
+            undoStack = [];
+            redoStack = [];
+            saveStore(true);
+            updateHistoryButtons();
+            render();
+            fitToScreen();
+          }
+        }
+        updateCloudSyncIcon('#059669');
+      })
+      .catch(function() {
+        updateCloudSyncIcon('var(--danger)');
+      });
   }
 
   function utf8ToBase64(str) {
@@ -2703,11 +2815,20 @@
     };
   }
 
-  document.getElementById('btn-open-github').addEventListener('click', function() {
+  function openGithubSheet() {
     document.getElementById('more-sheet').classList.remove('open');
     loadGhConfig();
     setGhStatus('');
     githubSheet.classList.add('open');
+  }
+
+  document.getElementById('btn-open-github').addEventListener('click', openGithubSheet);
+  btnCloudSync.addEventListener('click', openGithubSheet);
+  inputGhAutoSync.addEventListener('change', function() {
+    saveGhConfig();
+    if (inputGhAutoSync.checked) {
+      autoLoadFromGitHub();
+    }
   });
 
   document.getElementById('close-github-sheet').addEventListener('click', function() {
@@ -3141,9 +3262,21 @@
   });
 
   loadStore();
+  loadGhConfig();
   selectedNodeId = getActiveMap().rootId;
   render();
   setTimeout(fitToScreen, 60);
+  autoLoadFromGitHub();
+
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'visible') {
+      autoLoadFromGitHub();
+    }
+  });
+
+  if (!isLocalPcMode && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(function() {});
+  }
 })();
 </script>
 </body>
