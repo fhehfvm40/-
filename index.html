@@ -77,6 +77,8 @@
     font-size: 14px;
     font-weight: 700;
     color: var(--text);
+    min-width: 0;
+    flex-shrink: 1;
     max-width: 44vw;
     cursor: pointer;
   }
@@ -91,6 +93,43 @@
     display: flex;
     align-items: center;
     gap: 4px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 520px) {
+    .topbar {
+      padding: var(--safe-top) 6px 0 6px;
+      gap: 4px;
+    }
+    .map-title-btn {
+      padding: 5px 8px;
+      font-size: 13px;
+      max-width: 34vw;
+      gap: 4px;
+    }
+    .top-actions {
+      gap: 2px;
+    }
+    .icon-btn {
+      width: 31px;
+      height: 31px;
+    }
+    .layout-pill {
+      height: 31px;
+      padding: 0 7px;
+      font-size: 11px;
+    }
+  }
+
+  @media (max-width: 400px) {
+    #layout-label {
+      display: none;
+    }
+    .layout-pill {
+      width: 31px;
+      padding: 0;
+      justify-content: center;
+    }
   }
 
   .icon-btn {
