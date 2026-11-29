@@ -102,31 +102,37 @@
       gap: 4px;
     }
     .map-title-btn {
-      padding: 5px 8px;
-      font-size: 13px;
-      max-width: 34vw;
+      padding: 5px 7px;
+      font-size: 12.5px;
+      flex: 1;
+      min-width: 0;
+      max-width: none;
       gap: 4px;
     }
     .top-actions {
       gap: 2px;
     }
     .icon-btn {
-      width: 31px;
-      height: 31px;
+      width: 28px;
+      height: 28px;
+    }
+    .icon-btn svg {
+      width: 16px;
+      height: 16px;
     }
     .layout-pill {
-      height: 31px;
-      padding: 0 7px;
+      height: 28px;
+      padding: 0 6px;
       font-size: 11px;
     }
   }
 
-  @media (max-width: 400px) {
+  @media (max-width: 480px) {
     #layout-label {
       display: none;
     }
     .layout-pill {
-      width: 31px;
+      width: 28px;
       padding: 0;
       justify-content: center;
     }
