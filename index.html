@@ -634,6 +634,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 8px;
     padding: 10px 12px;
     border-radius: 12px;
     border: 1.5px solid var(--border);
@@ -643,6 +644,52 @@
   .map-item.active {
     border-color: var(--primary);
     background: var(--primary-light);
+  }
+
+  .map-item.folder {
+    background: #f8fafc;
+  }
+
+  .folder-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+
+  .crumb-btn {
+    background: none;
+    border: none;
+    padding: 2px 4px;
+    color: var(--primary);
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .crumb-btn.current {
+    color: var(--text);
+    cursor: default;
+  }
+
+  .item-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .archive-list-wrap {
+    max-height: 44vh;
+    overflow-y: auto;
   }
 
   .lightbox {
@@ -893,12 +940,16 @@
     <div class="sheet-panel">
       <div class="sheet-handle"></div>
       <div class="sheet-header">
-        <span class="sheet-title">마인드맵 보관함</span>
+        <span class="sheet-title">📁 마인드맵·파일 보관함</span>
         <button type="button" class="icon-btn" id="close-maps-sheet">✕</button>
       </div>
-      <div id="maps-list"></div>
-      <div class="sheet-footer">
-        <button type="button" class="btn-block primary" id="btn-new-map">+ 새 마인드맵 만들기</button>
+      <div class="folder-breadcrumb" id="folder-breadcrumb"></div>
+      <div id="maps-list" class="archive-list-wrap"></div>
+      <div class="sheet-footer" style="flex-wrap:wrap;">
+        <button type="button" class="btn-block" id="btn-new-folder" style="font-size:13.5px;">📁 새 폴더</button>
+        <label class="btn-block" for="input-archive-file" style="display:flex; align-items:center; justify-content:center; font-size:13.5px; margin:0;">📎 파일 보관</label>
+        <input type="file" id="input-archive-file" multiple style="display:none;" />
+        <button type="button" class="btn-block primary" id="btn-new-map" style="font-size:13.5px;">+ 새 마인드맵</button>
       </div>
     </div>
   </div>
@@ -1032,7 +1083,8 @@
     { id: 'free', name: '자유 배치 모드', desc: '각 노드를 손가락이나 마우스로 끌어 원하는 위치에 배치' }
   ];
 
-  var store = { maps: [], activeMapId: null };
+  var store = { maps: [], activeMapId: null, folders: [], files: [] };
+  var currentFolderId = null;
   var selectedNodeId = null;
   var undoStack = [];
   var redoStack = [];
@@ -1098,6 +1150,15 @@
     }
   }
 
+  function ensureArchiveStructure() {
+    if (!Array.isArray(store.folders)) store.folders = [];
+    if (!Array.isArray(store.files)) store.files = [];
+    if (!Array.isArray(store.maps)) store.maps = [];
+    for (var i = 0; i < store.maps.length; i++) {
+      if (typeof store.maps[i].folderId === 'undefined') store.maps[i].folderId = null;
+    }
+  }
+
   function loadStore() {
     try {
       var raw = localStorage.getItem(STORAGE_KEY);
@@ -1105,12 +1166,14 @@
         var parsed = JSON.parse(raw);
         if (parsed && Array.isArray(parsed.maps) && parsed.maps.length > 0) {
           store = parsed;
+          ensureArchiveStructure();
           return;
         }
       }
     } catch (e) {}
     var def = createDefaultMap('나의 마인드맵');
-    store = { maps: [def], activeMapId: def.id };
+    def.folderId = null;
+    store = { maps: [def], activeMapId: def.id, folders: [], files: [] };
     saveStore();
   }
 
@@ -2037,16 +2100,202 @@
   }
 
   var mapsSheet = document.getElementById('maps-sheet');
+  var pendingMoveItem = null;
+
+  function formatFileSize(bytes) {
+    if (!bytes) return '0B';
+    if (bytes < 1024) return bytes + 'B';
+    if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + 'KB';
+    return (bytes / (1024 * 1024)).toFixed(1) + 'MB';
+  }
+
+  function renderFolderBreadcrumb() {
+    var bcEl = document.getElementById('folder-breadcrumb');
+    bcEl.innerHTML = '';
+    var chain = [];
+    var curId = currentFolderId;
+    while (curId) {
+      var f = store.folders.find(function(item) { return item.id === curId; });
+      if (!f) break;
+      chain.unshift(f);
+      curId = f.parentId || null;
+    }
+
+    var rootBtn = document.createElement('button');
+    rootBtn.type = 'button';
+    rootBtn.className = 'crumb-btn' + (currentFolderId === null ? ' current' : '');
+    rootBtn.textContent = '📁 전체 보관함';
+    rootBtn.addEventListener('click', function() {
+      currentFolderId = null;
+      pendingMoveItem = null;
+      openMapsSheet();
+    });
+    bcEl.appendChild(rootBtn);
+
+    chain.forEach(function(folder, idx) {
+      var sep = document.createElement('span');
+      sep.textContent = '›';
+      sep.style.color = 'var(--text-sub)';
+      bcEl.appendChild(sep);
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      var isLast = idx === chain.length - 1;
+      btn.className = 'crumb-btn' + (isLast ? ' current' : '');
+      btn.textContent = folder.name;
+      if (!isLast) {
+        btn.addEventListener('click', function() {
+          currentFolderId = folder.id;
+          pendingMoveItem = null;
+          openMapsSheet();
+        });
+      }
+      bcEl.appendChild(btn);
+    });
+  }
+
   function openMapsSheet() {
+    ensureArchiveStructure();
+    if (currentFolderId && !store.folders.some(function(f) { return f.id === currentFolderId; })) {
+      currentFolderId = null;
+    }
+    renderFolderBreadcrumb();
+
     var listEl = document.getElementById('maps-list');
     listEl.innerHTML = '';
-    store.maps.forEach(function(m) {
+
+    if (pendingMoveItem) {
+      var moveBox = document.createElement('div');
+      moveBox.style.cssText = 'padding:10px; margin-bottom:10px; border-radius:12px; background:var(--primary-light); border:1px solid var(--primary); display:flex; flex-direction:column; gap:8px;';
+      var moveTitle = document.createElement('div');
+      moveTitle.style.cssText = 'font-size:12.5px; font-weight:700; color:var(--primary);';
+      moveTitle.textContent = '"' + pendingMoveItem.name + '" 이동할 폴더 선택';
+      moveBox.appendChild(moveTitle);
+
+      var moveRow = document.createElement('div');
+      moveRow.style.cssText = 'display:flex; gap:6px; align-items:center;';
+      var sel = document.createElement('select');
+      sel.className = 'bible-select';
+      sel.style.flex = '1';
+      var optRoot = document.createElement('option');
+      optRoot.value = '';
+      optRoot.textContent = '📁 전체 보관함 (최상위)';
+      sel.appendChild(optRoot);
+      store.folders.forEach(function(f) {
+        var opt = document.createElement('option');
+        opt.value = f.id;
+        opt.textContent = '📁 ' + f.name;
+        sel.appendChild(opt);
+      });
+      sel.value = pendingMoveItem.currentFolderId || '';
+
+      var okBtn = document.createElement('button');
+      okBtn.type = 'button';
+      okBtn.className = 'memo-mini-btn';
+      okBtn.style.cssText = 'background:var(--primary); color:#fff; border-color:var(--primary); padding:6px 10px;';
+      okBtn.textContent = '이동';
+      okBtn.addEventListener('click', function() {
+        var destId = sel.value || null;
+        if (pendingMoveItem.type === 'map') {
+          var tm = store.maps.find(function(x) { return x.id === pendingMoveItem.id; });
+          if (tm) tm.folderId = destId;
+        } else if (pendingMoveItem.type === 'file') {
+          var tf = store.files.find(function(x) { return x.id === pendingMoveItem.id; });
+          if (tf) tf.folderId = destId;
+        }
+        pendingMoveItem = null;
+        saveStore();
+        openMapsSheet();
+      });
+
+      var cancelBtn = document.createElement('button');
+      cancelBtn.type = 'button';
+      cancelBtn.className = 'memo-mini-btn';
+      cancelBtn.style.padding = '6px 10px;';
+      cancelBtn.textContent = '취소';
+      cancelBtn.addEventListener('click', function() {
+        pendingMoveItem = null;
+        openMapsSheet();
+      });
+
+      moveRow.appendChild(sel);
+      moveRow.appendChild(okBtn);
+      moveRow.appendChild(cancelBtn);
+      moveBox.appendChild(moveRow);
+      listEl.appendChild(moveBox);
+    }
+
+    var subFolders = store.folders.filter(function(f) { return (f.parentId || null) === currentFolderId; });
+    var childMaps = store.maps.filter(function(m) { return (m.folderId || null) === currentFolderId; });
+    var childFiles = store.files.filter(function(f) { return (f.folderId || null) === currentFolderId; });
+
+    if (subFolders.length === 0 && childMaps.length === 0 && childFiles.length === 0) {
+      var emptyDiv = document.createElement('div');
+      emptyDiv.style.cssText = 'padding:22px 12px; text-align:center; color:var(--text-sub); font-size:13px;';
+      emptyDiv.textContent = '이 폴더가 비어 있습니다. 아래 버튼으로 새 폴더, 파일 보관 또는 마인드맵을 만들어 보세요.';
+      listEl.appendChild(emptyDiv);
+    }
+
+    subFolders.forEach(function(folder) {
+      var row = document.createElement('div');
+      row.className = 'map-item folder';
+
+      var label = document.createElement('div');
+      label.style.cssText = 'flex:1; cursor:pointer; font-weight:700; font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;';
+      label.textContent = '📁 ' + folder.name;
+      label.addEventListener('click', function() {
+        currentFolderId = folder.id;
+        pendingMoveItem = null;
+        openMapsSheet();
+      });
+
+      var actions = document.createElement('div');
+      actions.className = 'item-actions';
+
+      var renBtn = document.createElement('button');
+      renBtn.type = 'button';
+      renBtn.className = 'memo-mini-btn';
+      renBtn.textContent = '이름';
+      renBtn.addEventListener('click', function() {
+        var nextName = prompt('폴더 이름을 입력하세요:', folder.name);
+        if (nextName && nextName.trim()) {
+          folder.name = nextName.trim();
+          saveStore();
+          openMapsSheet();
+        }
+      });
+
+      var delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'memo-mini-btn';
+      delBtn.style.cssText = 'color:#ef4444; border-color:#fecaca;';
+      delBtn.textContent = '삭제';
+      delBtn.addEventListener('click', function() {
+        if (!confirm('"' + folder.name + '" 폴더를 삭제하시겠습니까?\n(폴더 안의 마인드맵과 파일은 상위 폴더로 이동됩니다.)')) return;
+        var parentF = folder.parentId || null;
+        store.folders.forEach(function(f) { if (f.parentId === folder.id) f.parentId = parentF; });
+        store.maps.forEach(function(m) { if (m.folderId === folder.id) m.folderId = parentF; });
+        store.files.forEach(function(fl) { if (fl.folderId === folder.id) fl.folderId = parentF; });
+        store.folders = store.folders.filter(function(f) { return f.id !== folder.id; });
+        saveStore();
+        openMapsSheet();
+      });
+
+      actions.appendChild(renBtn);
+      actions.appendChild(delBtn);
+      row.appendChild(label);
+      row.appendChild(actions);
+      listEl.appendChild(row);
+    });
+
+    childMaps.forEach(function(m) {
       var row = document.createElement('div');
       row.className = 'map-item' + (m.id === store.activeMapId ? ' active' : '');
-      row.innerHTML =
-        '<div style="flex:1; cursor:pointer; font-weight:700; font-size:14px;">' + m.title + '</div>' +
-        '<button type="button" class="memo-mini-btn" style="color:#ef4444; border-color:#fecaca;">삭제</button>';
-      row.firstElementChild.addEventListener('click', function() {
+
+      var label = document.createElement('div');
+      label.style.cssText = 'flex:1; cursor:pointer; font-weight:700; font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;';
+      label.textContent = '🧠 ' + m.title;
+      label.addEventListener('click', function() {
         store.activeMapId = m.id;
         selectedNodeId = m.rootId;
         undoStack = [];
@@ -2057,20 +2306,138 @@
         render();
         fitToScreen();
       });
-      var delBtn = row.querySelector('button');
-      if (delBtn) {
-        delBtn.addEventListener('click', function() {
-          deleteMapById(m.id);
-          openMapsSheet();
-        });
-      }
+
+      var actions = document.createElement('div');
+      actions.className = 'item-actions';
+
+      var moveBtn = document.createElement('button');
+      moveBtn.type = 'button';
+      moveBtn.className = 'memo-mini-btn';
+      moveBtn.textContent = '이동';
+      moveBtn.addEventListener('click', function() {
+        pendingMoveItem = { type: 'map', id: m.id, name: m.title, currentFolderId: m.folderId || null };
+        openMapsSheet();
+      });
+
+      var delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'memo-mini-btn';
+      delBtn.style.cssText = 'color:#ef4444; border-color:#fecaca;';
+      delBtn.textContent = '삭제';
+      delBtn.addEventListener('click', function() {
+        deleteMapById(m.id);
+        openMapsSheet();
+      });
+
+      actions.appendChild(moveBtn);
+      actions.appendChild(delBtn);
+      row.appendChild(label);
+      row.appendChild(actions);
       listEl.appendChild(row);
     });
+
+    childFiles.forEach(function(file) {
+      var row = document.createElement('div');
+      row.className = 'map-item';
+
+      var isImg = file.type && file.type.indexOf('image/') === 0;
+      var label = document.createElement('div');
+      label.style.cssText = 'flex:1; cursor:pointer; font-weight:600; font-size:13.5px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;';
+      label.textContent = (isImg ? '🖼️ ' : '📄 ') + file.name + ' (' + formatFileSize(file.size) + ')';
+      label.addEventListener('click', function() {
+        if (isImg) {
+          openLightbox(file.dataUrl);
+        } else {
+          var a = document.createElement('a');
+          a.href = file.dataUrl;
+          a.download = file.name;
+          a.click();
+        }
+      });
+
+      var actions = document.createElement('div');
+      actions.className = 'item-actions';
+
+      var moveBtn = document.createElement('button');
+      moveBtn.type = 'button';
+      moveBtn.className = 'memo-mini-btn';
+      moveBtn.textContent = '이동';
+      moveBtn.addEventListener('click', function() {
+        pendingMoveItem = { type: 'file', id: file.id, name: file.name, currentFolderId: file.folderId || null };
+        openMapsSheet();
+      });
+
+      var delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'memo-mini-btn';
+      delBtn.style.cssText = 'color:#ef4444; border-color:#fecaca;';
+      delBtn.textContent = '삭제';
+      delBtn.addEventListener('click', function() {
+        if (!confirm('"' + file.name + '" 파일을 삭제하시겠습니까?')) return;
+        store.files = store.files.filter(function(item) { return item.id !== file.id; });
+        saveStore();
+        openMapsSheet();
+      });
+
+      actions.appendChild(moveBtn);
+      actions.appendChild(delBtn);
+      row.appendChild(label);
+      row.appendChild(actions);
+      listEl.appendChild(row);
+    });
+
     mapsSheet.classList.add('open');
   }
 
+  document.getElementById('btn-new-folder').addEventListener('click', function() {
+    var name = prompt('새 폴더 이름을 입력하세요:', '새 폴더');
+    if (!name || !name.trim()) return;
+    ensureArchiveStructure();
+    store.folders.push({
+      id: 'f_' + Date.now() + '_' + Math.random().toString(36).slice(2, 5),
+      name: name.trim(),
+      parentId: currentFolderId
+    });
+    saveStore();
+    openMapsSheet();
+  });
+
+  document.getElementById('input-archive-file').addEventListener('change', function(e) {
+    var files = e.target.files;
+    if (!files || files.length === 0) return;
+    ensureArchiveStructure();
+    var remaining = files.length;
+    for (var i = 0; i < files.length; i++) {
+      (function(file) {
+        if (file.size > 3 * 1024 * 1024) {
+          alert('"' + file.name + '" 파일이 3MB를 초과합니다. 브라우저 저장 공간 제한으로 인해 3MB 이하 파일만 보관을 권장합니다.');
+        }
+        var reader = new FileReader();
+        reader.onload = function(ev) {
+          store.files.push({
+            id: 'doc_' + Date.now() + '_' + Math.random().toString(36).slice(2, 5),
+            name: file.name,
+            type: file.type || '',
+            size: file.size,
+            dataUrl: ev.target.result,
+            folderId: currentFolderId,
+            createdAt: Date.now()
+          });
+          remaining--;
+          if (remaining === 0) {
+            saveStore();
+            openMapsSheet();
+          }
+        };
+        reader.readAsDataURL(file);
+      })(files[i]);
+    }
+    e.target.value = '';
+  });
+
   document.getElementById('btn-new-map').addEventListener('click', function() {
     var newMap = createDefaultMap('새 마인드맵 ' + (store.maps.length + 1));
+    newMap.folderId = currentFolderId;
     store.maps.push(newMap);
     store.activeMapId = newMap.id;
     selectedNodeId = newMap.rootId;
@@ -2384,6 +2751,8 @@
         } else {
           throw new Error('올바른 마인드맵 데이터가 아닙니다.');
         }
+        ensureArchiveStructure();
+        currentFolderId = null;
         undoStack = [];
         redoStack = [];
         selectedNodeId = getActiveMap().rootId;
