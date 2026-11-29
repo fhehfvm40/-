@@ -873,6 +873,105 @@
     cursor: pointer;
     flex-shrink: 0;
   }
+
+  .pen-pad-wrap {
+    margin-top: 8px;
+    border: 1.5px solid var(--primary);
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 8px;
+    display: none;
+  }
+
+  .pen-pad-wrap.open {
+    display: block;
+  }
+
+  .pen-pad-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+  }
+
+  .pen-colors {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .pen-color-dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .pen-color-dot.active {
+    border-color: #0f172a;
+    transform: scale(1.12);
+    box-shadow: 0 0 0 2px #fff inset;
+  }
+
+  #pen-canvas {
+    width: 100%;
+    height: 150px;
+    display: block;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    background-color: #fffef9;
+    background-image: linear-gradient(transparent 49%, rgba(148, 163, 184, 0.18) 50%, transparent 51%);
+    touch-action: none;
+    cursor: crosshair;
+  }
+
+  .pen-actions-row {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+
+  .pen-action-btn {
+    flex: 1;
+    min-width: 90px;
+    height: 34px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .pen-action-btn.primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #fff;
+  }
+
+  .pen-candidates {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 6px;
+  }
+
+  .pen-cand-chip {
+    padding: 4px 9px;
+    border-radius: 999px;
+    border: 1px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
 </style>
 </head>
 <body>
@@ -950,8 +1049,33 @@
         <button type="button" class="icon-btn" id="close-edit-sheet">✕</button>
       </div>
 
-      <label class="field-label" for="input-node-text">노드 제목</label>
-      <input type="text" id="input-node-text" class="text-input" placeholder="아이디어를 입력하세요" />
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-top:12px;">
+        <label class="field-label" for="input-node-text" style="margin:0;">노드 제목</label>
+        <button type="button" class="memo-mini-btn" id="btn-toggle-pen" style="color:var(--primary); border-color:var(--primary); background:var(--primary-light);">✏️ 펜 필기 입력</button>
+      </div>
+      <input type="text" id="input-node-text" class="text-input" style="margin-top:5px;" placeholder="아이디어를 입력하거나 펜으로 적으세요" />
+
+      <div class="pen-pad-wrap" id="pen-pad-wrap">
+        <div class="pen-pad-toolbar">
+          <div class="pen-colors">
+            <button type="button" class="pen-color-dot active" data-pen-color="#0f172a" style="background:#0f172a;" title="검정"></button>
+            <button type="button" class="pen-color-dot" data-pen-color="#2563eb" style="background:#2563eb;" title="파랑"></button>
+            <button type="button" class="pen-color-dot" data-pen-color="#dc2626" style="background:#dc2626;" title="빨강"></button>
+          </div>
+          <div style="display:flex; gap:4px;">
+            <button type="button" class="memo-mini-btn" id="btn-pen-undo">획 취소</button>
+            <button type="button" class="memo-mini-btn" id="btn-pen-clear">지우기</button>
+          </div>
+        </div>
+        <canvas id="pen-canvas"></canvas>
+        <div id="pen-status" style="font-size:11.5px; color:var(--text-sub); margin-top:4px; min-height:15px;">펜이나 마우스로 글씨를 쓰고 아래 버튼을 누르세요.</div>
+        <div class="pen-candidates" id="pen-candidates"></div>
+        <div class="pen-actions-row">
+          <button type="button" class="pen-action-btn primary" id="btn-pen-to-title">제목에 글자 넣기</button>
+          <button type="button" class="pen-action-btn" id="btn-pen-to-memo">메모에 글자 넣기</button>
+          <button type="button" class="pen-action-btn" id="btn-pen-to-photo">손글씨 그대로 첨부</button>
+        </div>
+      </div>
 
       <label class="field-label">가지 색상</label>
       <div class="color-row" id="color-palette"></div>
@@ -2063,7 +2187,11 @@
     });
 
     updatePhotoPreview();
+    clearPenPad();
     editSheet.classList.add('open');
+    if (penPadWrap.classList.contains('open')) {
+      setTimeout(resizePenCanvas, 30);
+    }
     setTimeout(function() {
       inputNodeText.focus();
       if (selectAll) inputNodeText.select();
@@ -2083,6 +2211,238 @@
   function closeEditSheet() {
     editSheet.classList.remove('open');
   }
+
+  var penPadWrap = document.getElementById('pen-pad-wrap');
+  var penCanvas = document.getElementById('pen-canvas');
+  var penCtx = penCanvas.getContext('2d');
+  var penStatus = document.getElementById('pen-status');
+  var penCandidatesEl = document.getElementById('pen-candidates');
+  var penColor = '#0f172a';
+  var penStrokes = [];
+  var activePenStroke = null;
+  var penStartTime = 0;
+  var penLastTarget = 'title';
+
+  function resizePenCanvas() {
+    var rect = penCanvas.getBoundingClientRect();
+    var w = Math.max(240, rect.width || 300);
+    var h = 150;
+    var dpr = window.devicePixelRatio || 1;
+    penCanvas.width = w * dpr;
+    penCanvas.height = h * dpr;
+    penCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    redrawPenCanvas();
+  }
+
+  function redrawPenCanvas() {
+    var rect = penCanvas.getBoundingClientRect();
+    var w = rect.width || 300;
+    var h = 150;
+    penCtx.clearRect(0, 0, w, h);
+    penCtx.lineCap = 'round';
+    penCtx.lineJoin = 'round';
+    for (var i = 0; i < penStrokes.length; i++) {
+      var st = penStrokes[i];
+      if (st.xs.length === 0) continue;
+      penCtx.strokeStyle = st.color;
+      penCtx.lineWidth = st.width;
+      penCtx.beginPath();
+      penCtx.moveTo(st.xs[0], st.ys[0]);
+      if (st.xs.length === 1) {
+        penCtx.lineTo(st.xs[0] + 0.5, st.ys[0] + 0.5);
+      } else {
+        for (var j = 1; j < st.xs.length; j++) {
+          penCtx.lineTo(st.xs[j], st.ys[j]);
+        }
+      }
+      penCtx.stroke();
+    }
+  }
+
+  function clearPenPad() {
+    penStrokes = [];
+    activePenStroke = null;
+    penCandidatesEl.innerHTML = '';
+    penStatus.style.color = 'var(--text-sub)';
+    penStatus.textContent = '펜이나 마우스로 글씨를 쓰고 아래 버튼을 누르세요.';
+    redrawPenCanvas();
+  }
+
+  document.getElementById('btn-toggle-pen').addEventListener('click', function() {
+    penPadWrap.classList.toggle('open');
+    if (penPadWrap.classList.contains('open')) {
+      setTimeout(resizePenCanvas, 20);
+    }
+  });
+
+  document.querySelectorAll('.pen-color-dot').forEach(function(dot) {
+    dot.addEventListener('click', function() {
+      document.querySelectorAll('.pen-color-dot').forEach(function(d) { d.classList.remove('active'); });
+      dot.classList.add('active');
+      penColor = dot.getAttribute('data-pen-color') || '#0f172a';
+    });
+  });
+
+  document.getElementById('btn-pen-undo').addEventListener('click', function() {
+    penStrokes.pop();
+    redrawPenCanvas();
+  });
+
+  document.getElementById('btn-pen-clear').addEventListener('click', clearPenPad);
+
+  penCanvas.addEventListener('pointerdown', function(e) {
+    e.preventDefault();
+    var rect = penCanvas.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+    if (penStrokes.length === 0) penStartTime = Date.now();
+    var w = (e.pointerType === 'pen' && e.pressure > 0) ? Math.max(2, Math.min(5, e.pressure * 5.5)) : 2.8;
+    activePenStroke = { xs: [x], ys: [y], ts: [Date.now() - penStartTime], color: penColor, width: w };
+    penStrokes.push(activePenStroke);
+    redrawPenCanvas();
+    if (penCanvas.setPointerCapture) penCanvas.setPointerCapture(e.pointerId);
+  });
+
+  penCanvas.addEventListener('pointermove', function(e) {
+    if (!activePenStroke) return;
+    e.preventDefault();
+    var rect = penCanvas.getBoundingClientRect();
+    var x = e.clientX - rect.left;
+    var y = e.clientY - rect.top;
+    activePenStroke.xs.push(x);
+    activePenStroke.ys.push(y);
+    activePenStroke.ts.push(Date.now() - penStartTime);
+    redrawPenCanvas();
+  });
+
+  function endPenStroke(e) {
+    if (!activePenStroke) return;
+    activePenStroke = null;
+    if (penCanvas.releasePointerCapture && e && e.pointerId !== undefined) {
+      try { penCanvas.releasePointerCapture(e.pointerId); } catch (err) {}
+    }
+  }
+  penCanvas.addEventListener('pointerup', endPenStroke);
+  penCanvas.addEventListener('pointercancel', endPenStroke);
+
+  function recognizePenAndInsert(targetMode) {
+    if (penStrokes.length === 0) {
+      penStatus.style.color = 'var(--danger)';
+      penStatus.textContent = '먼저 캔버스에 펜으로 글씨를 적어 주세요.';
+      return;
+    }
+    penLastTarget = targetMode;
+    var rect = penCanvas.getBoundingClientRect();
+    var ink = penStrokes.map(function(st) {
+      return [st.xs.map(Math.round), st.ys.map(Math.round), st.ts];
+    });
+    var payload = {
+      options: 'enable_pre_space',
+      requests: [{
+        writing_guide: {
+          writing_area_width: Math.round(rect.width || 300),
+          writing_area_height: 150
+        },
+        ink: ink,
+        language: 'ko'
+      }]
+    };
+
+    penStatus.style.color = 'var(--primary)';
+    penStatus.textContent = '손글씨를 글자로 변환하는 중...';
+    fetch('https://inputtools.google.com/request?ime=handwriting&app=mobilesearch&cs=1&oe=UTF-8', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function(res) { return res.json(); })
+      .then(function(data) {
+        if (!data || data[0] !== 'SUCCESS' || !data[1] || !data[1][0] || !data[1][0][1] || data[1][0][1].length === 0) {
+          throw new Error('글자를 인식하지 못했습니다.');
+        }
+        var cands = data[1][0][1];
+        var best = cands[0];
+        var prevTitleVal = inputNodeText.value;
+        var prevMemoVal = inputNodeMemo.value;
+
+        function applyCandidate(word) {
+          if (targetMode === 'title') {
+            inputNodeText.value = word;
+          } else {
+            var base = prevMemoVal.trim();
+            inputNodeMemo.value = base ? (base + ' ' + word) : word;
+          }
+        }
+
+        applyCandidate(best);
+        penCandidatesEl.innerHTML = '';
+        cands.slice(0, 6).forEach(function(c) {
+          var chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'pen-cand-chip';
+          chip.textContent = c;
+          chip.addEventListener('click', function() {
+            if (targetMode === 'title') {
+              inputNodeText.value = c;
+            } else {
+              var base = prevMemoVal.trim();
+              inputNodeMemo.value = base ? (base + ' ' + c) : c;
+            }
+          });
+          penCandidatesEl.appendChild(chip);
+        });
+
+        penStrokes = [];
+        activePenStroke = null;
+        redrawPenCanvas();
+        penStatus.style.color = '#059669';
+        penStatus.textContent = '"' + best + '" 입력 완료! (다른 추천 글자도 선택 가능)';
+      })
+      .catch(function(err) {
+        penStatus.style.color = 'var(--danger)';
+        penStatus.textContent = '변환 실패: ' + err.message + ' (손글씨 그림 첨부를 이용해 보세요)';
+      });
+  }
+
+  document.getElementById('btn-pen-to-title').addEventListener('click', function() {
+    recognizePenAndInsert('title');
+  });
+  document.getElementById('btn-pen-to-memo').addEventListener('click', function() {
+    recognizePenAndInsert('memo');
+  });
+  document.getElementById('btn-pen-to-photo').addEventListener('click', function() {
+    if (penStrokes.length === 0) {
+      penStatus.style.color = 'var(--danger)';
+      penStatus.textContent = '먼저 캔버스에 손글씨나 그림을 그려 주세요.';
+      return;
+    }
+    var rect = penCanvas.getBoundingClientRect();
+    var w = Math.round(rect.width || 300);
+    var h = 150;
+    var tmp = document.createElement('canvas');
+    tmp.width = w * 2;
+    tmp.height = h * 2;
+    var tctx = tmp.getContext('2d');
+    tctx.scale(2, 2);
+    tctx.fillStyle = '#fffef9';
+    tctx.fillRect(0, 0, w, h);
+    tctx.lineCap = 'round';
+    tctx.lineJoin = 'round';
+    penStrokes.forEach(function(st) {
+      if (st.xs.length === 0) return;
+      tctx.strokeStyle = st.color;
+      tctx.lineWidth = st.width;
+      tctx.beginPath();
+      tctx.moveTo(st.xs[0], st.ys[0]);
+      for (var j = 1; j < st.xs.length; j++) tctx.lineTo(st.xs[j], st.ys[j]);
+      tctx.stroke();
+    });
+    tempPhotoData = tmp.toDataURL('image/png');
+    updatePhotoPreview();
+    clearPenPad();
+    penStatus.style.color = '#059669';
+    penStatus.textContent = '손글씨가 메모 사진으로 첨부되었습니다!';
+  });
 
   function saveEditSheet() {
     var map = getActiveMap();
