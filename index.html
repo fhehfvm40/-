@@ -947,6 +947,13 @@
           </div>
           <span>📖</span>
         </button>
+        <button type="button" class="option-item" id="btn-delete-current-map" style="border-color:#fecaca; color:var(--danger);">
+          <div>
+            <span>현재 마인드맵 삭제</span>
+            <span class="option-desc">현재 작업 중인 마인드맵을 보관함에서 삭제</span>
+          </div>
+          <span>🗑️</span>
+        </button>
       </div>
     </div>
   </div>
@@ -971,8 +978,9 @@
       <div id="gh-status" style="margin-top:12px; font-size:12.5px; color:var(--text-sub); min-height:18px; word-break:break-all;"></div>
 
       <div class="sheet-footer">
+        <button type="button" class="btn-block danger" id="btn-gh-delete">삭제</button>
         <button type="button" class="btn-block" id="btn-gh-load">불러오기</button>
-        <button type="button" class="btn-block primary" id="btn-gh-save">깃허브에 저장</button>
+        <button type="button" class="btn-block primary" id="btn-gh-save">저장</button>
       </div>
     </div>
   </div>
@@ -2007,6 +2015,27 @@
     layoutSheet.classList.add('open');
   }
 
+  function deleteMapById(mapId) {
+    var target = store.maps.find(function(item) { return item.id === mapId; });
+    if (!target) return;
+    if (!confirm('"' + target.title + '" 마인드맵을 삭제하시겠습니까?')) return;
+    store.maps = store.maps.filter(function(item) { return item.id !== mapId; });
+    if (store.maps.length === 0) {
+      var fresh = createDefaultMap('나의 마인드맵');
+      store.maps.push(fresh);
+    }
+    if (store.activeMapId === mapId || !getActiveMap()) {
+      store.activeMapId = store.maps[0].id;
+      selectedNodeId = store.maps[0].rootId;
+      undoStack = [];
+      redoStack = [];
+      updateHistoryButtons();
+    }
+    saveStore();
+    render();
+    fitToScreen();
+  }
+
   var mapsSheet = document.getElementById('maps-sheet');
   function openMapsSheet() {
     var listEl = document.getElementById('maps-list');
@@ -2016,7 +2045,7 @@
       row.className = 'map-item' + (m.id === store.activeMapId ? ' active' : '');
       row.innerHTML =
         '<div style="flex:1; cursor:pointer; font-weight:700; font-size:14px;">' + m.title + '</div>' +
-        (store.maps.length > 1 ? '<button type="button" class="memo-mini-btn" style="color:#ef4444; border-color:#fecaca;">삭제</button>' : '');
+        '<button type="button" class="memo-mini-btn" style="color:#ef4444; border-color:#fecaca;">삭제</button>';
       row.firstElementChild.addEventListener('click', function() {
         store.activeMapId = m.id;
         selectedNodeId = m.rootId;
@@ -2031,14 +2060,8 @@
       var delBtn = row.querySelector('button');
       if (delBtn) {
         delBtn.addEventListener('click', function() {
-          store.maps = store.maps.filter(function(item) { return item.id !== m.id; });
-          if (store.activeMapId === m.id) {
-            store.activeMapId = store.maps[0].id;
-            selectedNodeId = store.maps[0].rootId;
-          }
-          saveStore();
+          deleteMapById(m.id);
           openMapsSheet();
-          render();
         });
       }
       listEl.appendChild(row);
@@ -2373,6 +2396,46 @@
       .catch(function(err) {
         setGhStatus('오류: ' + err.message, 'var(--danger)');
       });
+  });
+
+  document.getElementById('btn-gh-delete').addEventListener('click', function() {
+    var p = getGhParams();
+    if (!p) return;
+    if (!confirm('깃허브 저장소에 저장된 "' + inputGhPath.value.trim() + '" 파일을 삭제하시겠습니까?')) return;
+    var headers = {
+      'Authorization': 'token ' + p.token,
+      'Accept': 'application/vnd.github.v3+json',
+      'Content-Type': 'application/json'
+    };
+    setGhStatus('깃허브 파일 삭제 중...', 'var(--primary)');
+    fetch(p.url + '?t=' + Date.now(), { headers: headers, cache: 'no-store' })
+      .then(function(res) {
+        if (res.status === 404) throw new Error('삭제할 파일이 깃허브에 없습니다.');
+        if (!res.ok) throw new Error('조회 실패 (' + res.status + ')');
+        return res.json();
+      })
+      .then(function(existing) {
+        return fetch(p.url, {
+          method: 'DELETE',
+          headers: headers,
+          body: JSON.stringify({
+            message: 'Delete MindFlow data',
+            sha: existing.sha
+          })
+        });
+      })
+      .then(function(res) {
+        if (!res.ok) return res.json().then(function(err) { throw new Error(err.message || ('삭제 실패 (' + res.status + ')')); });
+        setGhStatus('깃허브 파일 삭제 완료!', '#059669');
+      })
+      .catch(function(err) {
+        setGhStatus('오류: ' + err.message, 'var(--danger)');
+      });
+  });
+
+  document.getElementById('btn-delete-current-map').addEventListener('click', function() {
+    document.getElementById('more-sheet').classList.remove('open');
+    deleteMapById(store.activeMapId);
   });
 
   var BIBLE_BOOKS = [
