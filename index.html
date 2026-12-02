@@ -2543,13 +2543,40 @@
   penCanvas.addEventListener('pointerup', endPenStroke);
   penCanvas.addEventListener('pointercancel', endPenStroke);
 
-  function recognizePenAndInsert(targetMode) {
-    if (penStrokes.length === 0) {
-      penStatus.style.color = 'var(--danger)';
-      penStatus.textContent = '먼저 캔버스에 펜으로 글씨를 적어 주세요.';
-      return;
+  function applyRecognizedCandidates(cands, targetMode, modeLabel) {
+    var best = cands[0];
+    var prevMemoVal = inputNodeMemo.value;
+
+    function applyWord(word) {
+      if (targetMode === 'title') {
+        inputNodeText.value = word;
+      } else {
+        var base = prevMemoVal.trim();
+        inputNodeMemo.value = base ? (base + ' ' + word) : word;
+      }
     }
-    penLastTarget = targetMode;
+
+    applyWord(best);
+    penCandidatesEl.innerHTML = '';
+    cands.slice(0, 6).forEach(function(c) {
+      var chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'pen-cand-chip';
+      chip.textContent = c;
+      chip.addEventListener('click', function() {
+        applyWord(c);
+      });
+      penCandidatesEl.appendChild(chip);
+    });
+
+    penStrokes = [];
+    activePenStroke = null;
+    redrawPenCanvas();
+    penStatus.style.color = '#059669';
+    penStatus.textContent = '"' + best + '" 입력 완료! (' + modeLabel + ')';
+  }
+
+  function recognizePenViaGoogle(targetMode) {
     var rect = penCanvas.getBoundingClientRect();
     var ink = penStrokes.map(function(st) {
       return [st.xs.map(Math.round), st.ys.map(Math.round), st.ts];
@@ -2565,10 +2592,7 @@
         language: 'ko'
       }]
     };
-
-    penStatus.style.color = 'var(--primary)';
-    penStatus.textContent = '손글씨를 글자로 변환하는 중...';
-    fetch('https://inputtools.google.com/request?ime=handwriting&app=mobilesearch&cs=1&oe=UTF-8', {
+    return fetch('https://inputtools.google.com/request?ime=handwriting&app=mobilesearch&cs=1&oe=UTF-8', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
@@ -2578,48 +2602,66 @@
         if (!data || data[0] !== 'SUCCESS' || !data[1] || !data[1][0] || !data[1][0][1] || data[1][0][1].length === 0) {
           throw new Error('글자를 인식하지 못했습니다.');
         }
-        var cands = data[1][0][1];
-        var best = cands[0];
-        var prevTitleVal = inputNodeText.value;
-        var prevMemoVal = inputNodeMemo.value;
-
-        function applyCandidate(word) {
-          if (targetMode === 'title') {
-            inputNodeText.value = word;
-          } else {
-            var base = prevMemoVal.trim();
-            inputNodeMemo.value = base ? (base + ' ' + word) : word;
-          }
-        }
-
-        applyCandidate(best);
-        penCandidatesEl.innerHTML = '';
-        cands.slice(0, 6).forEach(function(c) {
-          var chip = document.createElement('button');
-          chip.type = 'button';
-          chip.className = 'pen-cand-chip';
-          chip.textContent = c;
-          chip.addEventListener('click', function() {
-            if (targetMode === 'title') {
-              inputNodeText.value = c;
-            } else {
-              var base = prevMemoVal.trim();
-              inputNodeMemo.value = base ? (base + ' ' + c) : c;
-            }
-          });
-          penCandidatesEl.appendChild(chip);
-        });
-
-        penStrokes = [];
-        activePenStroke = null;
-        redrawPenCanvas();
-        penStatus.style.color = '#059669';
-        penStatus.textContent = '"' + best + '" 입력 완료! (다른 추천 글자도 선택 가능)';
-      })
-      .catch(function(err) {
-        penStatus.style.color = 'var(--danger)';
-        penStatus.textContent = '변환 실패: ' + err.message + ' (손글씨 그림 첨부를 이용해 보세요)';
+        applyRecognizedCandidates(data[1][0][1], targetMode, '온라인 인식');
       });
+  }
+
+  function recognizePenAndInsert(targetMode) {
+    if (penStrokes.length === 0) {
+      penStatus.style.color = 'var(--danger)';
+      penStatus.textContent = '먼저 캔버스에 펜으로 글씨를 적어 주세요.';
+      return;
+    }
+    penLastTarget = targetMode;
+    penStatus.style.color = 'var(--primary)';
+    penStatus.textContent = '손글씨를 글자로 변환하는 중...';
+
+    if (isLocalPcMode) {
+      var localPayload = {
+        strokes: penStrokes.map(function(st) {
+          return { xs: st.xs.map(Math.round), ys: st.ys.map(Math.round) };
+        })
+      };
+      fetch('/api/recognize', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify(localPayload)
+      })
+        .then(function(res) {
+          if (!res.ok) throw new Error('로컬 인식기 오류');
+          return res.json();
+        })
+        .then(function(data) {
+          if (data && data.ok && Array.isArray(data.candidates) && data.candidates.length > 0) {
+            applyRecognizedCandidates(data.candidates, targetMode, '오프라인 PC 인식');
+          } else {
+            throw new Error('인식 결과 없음');
+          }
+        })
+        .catch(function() {
+          if (navigator.onLine) {
+            recognizePenViaGoogle(targetMode).catch(function(err) {
+              penStatus.style.color = 'var(--danger)';
+              penStatus.textContent = '변환 실패: ' + err.message;
+            });
+          } else {
+            penStatus.style.color = 'var(--danger)';
+            penStatus.textContent = '글자를 인식하지 못했습니다. 다시 크게 써보시거나 "손글씨 그대로 첨부"를 이용해 주세요.';
+          }
+        });
+      return;
+    }
+
+    if (!navigator.onLine) {
+      penStatus.style.color = 'var(--danger)';
+      penStatus.textContent = '오프라인 상태입니다. 아래 "손글씨 그대로 첨부"를 이용하거나 PC 설치 버전을 사용해 주세요.';
+      return;
+    }
+
+    recognizePenViaGoogle(targetMode).catch(function(err) {
+      penStatus.style.color = 'var(--danger)';
+      penStatus.textContent = '변환 실패: ' + err.message + ' (손글씨 그대로 첨부를 이용해 보세요)';
+    });
   }
 
   document.getElementById('btn-pen-to-title').addEventListener('click', function() {
