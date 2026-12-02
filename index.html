@@ -3493,6 +3493,7 @@
   function scheduleGhAutoSave() {
     var cfg = getStoredGhConfig();
     if (!cfg || !cfg.token || !cfg.autoSync || !cfg.repo || !cfg.path) return;
+    if (!navigator.onLine) return;
     if (ghAutoSaveTimer) clearTimeout(ghAutoSaveTimer);
     updateCloudSyncIcon('var(--primary)');
     ghAutoSaveTimer = setTimeout(function() {
@@ -3526,6 +3527,7 @@
   function autoLoadFromGitHub() {
     var cfg = getStoredGhConfig();
     if (!cfg || !cfg.token || !cfg.autoSync || !cfg.repo || !cfg.path) return;
+    if (!navigator.onLine) return;
     var repo = cfg.repo.replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '');
     var encodedPath = cfg.path.replace(/^\/+/, '').split('/').map(encodeURIComponent).join('/');
     var apiUrl = 'https://api.github.com/repos/' + repo + '/contents/' + encodedPath;
