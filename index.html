@@ -491,6 +491,16 @@
     touch-action: pan-y;
   }
 
+  #edit-sheet {
+    align-items: flex-start;
+    padding: calc(16px + var(--safe-top)) 10px 16px 10px;
+  }
+
+  #edit-sheet .sheet-panel {
+    border-radius: 20px;
+    max-height: 82vh;
+  }
+
   .sheet-handle {
     width: 38px;
     height: 4px;
@@ -1279,7 +1289,10 @@
       <label class="field-label">가지 색상</label>
       <div class="color-row" id="color-palette"></div>
 
-      <label class="field-label" for="input-node-memo">상세 메모 (말풍선 표시)</label>
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px; margin-bottom:6px;">
+        <label class="field-label" for="input-node-memo" style="margin:0;">상세 메모 (말풍선 표시)</label>
+        <button type="button" class="memo-mini-btn" id="btn-clear-memo" style="color:var(--danger); border-color:#fecaca;">메모 삭제</button>
+      </div>
       <textarea id="input-node-memo" class="memo-textarea" placeholder="노드 옆 말풍선에 표시할 메모를 입력하세요..."></textarea>
 
       <label class="field-label">메모 사진 첨부</label>
@@ -1990,13 +2003,50 @@
 
     var footer = document.createElement('div');
     footer.className = 'memo-bubble-footer';
-    footer.innerHTML = '<button type="button" class="memo-mini-btn">수정</button>';
-    footer.querySelector('button').addEventListener('pointerdown', function(e) { e.stopPropagation(); });
-    footer.querySelector('button').addEventListener('click', function(e) {
+    footer.style.gap = '4px';
+
+    var bibleBtn = document.createElement('button');
+    bibleBtn.type = 'button';
+    bibleBtn.className = 'memo-mini-btn';
+    bibleBtn.style.cssText = 'color:var(--primary); border-color:var(--primary); background:var(--primary-light);';
+    bibleBtn.textContent = '📖 성경';
+    bibleBtn.addEventListener('pointerdown', function(e) { e.stopPropagation(); });
+    bibleBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      selectedNodeId = node.id;
+      openBibleSheet();
+    });
+
+    var editBtn = document.createElement('button');
+    editBtn.type = 'button';
+    editBtn.className = 'memo-mini-btn';
+    editBtn.textContent = '수정';
+    editBtn.addEventListener('pointerdown', function(e) { e.stopPropagation(); });
+    editBtn.addEventListener('click', function(e) {
       e.stopPropagation();
       selectedNodeId = node.id;
       openEditSheet();
     });
+
+    var delMemoBtn = document.createElement('button');
+    delMemoBtn.type = 'button';
+    delMemoBtn.className = 'memo-mini-btn';
+    delMemoBtn.style.cssText = 'color:#ef4444; border-color:#fecaca;';
+    delMemoBtn.textContent = '삭제';
+    delMemoBtn.addEventListener('pointerdown', function(e) { e.stopPropagation(); });
+    delMemoBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      pushHistory();
+      node.memo = '';
+      node.photo = null;
+      node.memoOpen = false;
+      saveStore();
+      render();
+    });
+
+    footer.appendChild(bibleBtn);
+    footer.appendChild(editBtn);
+    footer.appendChild(delMemoBtn);
     bubble.appendChild(footer);
 
     bubble.addEventListener('pointerdown', function(e) { e.stopPropagation(); });
@@ -2761,6 +2811,12 @@
   });
 
   document.getElementById('btn-remove-photo').addEventListener('click', function() {
+    tempPhotoData = null;
+    updatePhotoPreview();
+  });
+
+  document.getElementById('btn-clear-memo').addEventListener('click', function() {
+    inputNodeMemo.value = '';
     tempPhotoData = null;
     updatePhotoPreview();
   });
@@ -3697,6 +3753,22 @@
   var bibleStatus = document.getElementById('bible-status');
   var bibleVersesBox = document.getElementById('bible-verses-box');
   var bibleCache = {};
+  var bibleFullJsonPromise = null;
+  var bibleFullData = null;
+
+  function insertBibleVerseToMemo(refTitle, verseText) {
+    var map = getActiveMap();
+    var target = map.nodes[selectedNodeId] || map.nodes[map.rootId];
+    if (!target) return;
+    pushHistory();
+    var line = refTitle + ' ' + verseText;
+    target.memo = (target.memo && target.memo.trim()) ? (target.memo.trim() + '\n' + line) : line;
+    target.memoOpen = true;
+    saveStore();
+    render();
+    bibleStatus.style.color = '#059669';
+    bibleStatus.textContent = '"' + refTitle + '" 말씀이 "' + target.text + '" 메모에 추가되었습니다.';
+  }
 
   BIBLE_BOOKS.forEach(function(b) {
     var opt = document.createElement('option');
@@ -3764,6 +3836,18 @@
       num.className = 'bible-verse-num';
       num.textContent = book.name + ' ' + chapter + ':' + v.verse;
 
+      var btnWrap = document.createElement('div');
+      btnWrap.style.cssText = 'display:flex; gap:4px; flex-shrink:0;';
+
+      var memoAddBtn = document.createElement('button');
+      memoAddBtn.type = 'button';
+      memoAddBtn.className = 'bible-add-btn';
+      memoAddBtn.style.cssText = 'background:#fefce8; color:#ca8a04; border-color:#fde047;';
+      memoAddBtn.textContent = '메모에 넣기';
+      memoAddBtn.addEventListener('click', function() {
+        insertBibleVerseToMemo(book.name + ' ' + chapter + ':' + v.verse, v.text.trim());
+      });
+
       var addBtn = document.createElement('button');
       addBtn.type = 'button';
       addBtn.className = 'bible-add-btn';
@@ -3772,8 +3856,10 @@
         addBibleVerseNode(book.name + ' ' + chapter + ':' + v.verse, v.text.trim());
       });
 
+      btnWrap.appendChild(memoAddBtn);
+      btnWrap.appendChild(addBtn);
       head.appendChild(num);
-      head.appendChild(addBtn);
+      head.appendChild(btnWrap);
 
       var txt = document.createElement('div');
       txt.className = 'bible-verse-text';
@@ -3808,27 +3894,95 @@
       return;
     }
 
+    if (bibleFullData && bibleFullData[book.nr] && bibleFullData[book.nr][chap]) {
+      var memVerses = bibleFullData[book.nr][chap].map(function(txt, idx) {
+        return { verse: idx + 1, text: txt };
+      });
+      bibleCache[cacheKey] = memVerses;
+      bibleStatus.style.color = 'var(--text-sub)';
+      bibleStatus.textContent = book.name + ' ' + chap + '장 (' + memVerses.length + '절 · 오프라인)';
+      renderBibleVerses(book, chap, memVerses, hlStart, hlEnd);
+      return;
+    }
+
     bibleStatus.style.color = 'var(--primary)';
     bibleStatus.textContent = book.name + ' ' + chap + '장 불러오는 중...';
     bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--text-sub); font-size:13px;">말씀을 불러오는 중입니다...</div>';
 
-    fetch('https://api.getbible.net/v2/korean/' + book.nr + '/' + chap + '.json')
-      .then(function(res) {
-        if (!res.ok) throw new Error('조회 실패 (' + res.status + ')');
-        return res.json();
-      })
-      .then(function(data) {
-        var verses = data.verses || [];
+    if (isLocalPcMode) {
+      fetch('/api/bible?book=' + book.nr + '&chap=' + chap)
+        .then(function(res) {
+          if (!res.ok) throw new Error('로컬 성경 데이터 없음');
+          return res.json();
+        })
+        .then(function(data) {
+          var verses = data.verses || [];
+          bibleCache[cacheKey] = verses;
+          bibleStatus.style.color = 'var(--text-sub)';
+          bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절 · 오프라인)';
+          renderBibleVerses(book, chap, verses, hlStart, hlEnd);
+        })
+        .catch(function() {
+          fetch('https://api.getbible.net/v2/korean/' + book.nr + '/' + chap + '.json')
+            .then(function(res) { return res.json(); })
+            .then(function(data) {
+              var verses = data.verses || [];
+              bibleCache[cacheKey] = verses;
+              bibleStatus.style.color = 'var(--text-sub)';
+              bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절)';
+              renderBibleVerses(book, chap, verses, hlStart, hlEnd);
+            })
+            .catch(function(err) {
+              bibleStatus.style.color = 'var(--danger)';
+              bibleStatus.textContent = '불러오기 오류: ' + err.message;
+              bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--danger); font-size:13px;">성경 본문을 불러오지 못했습니다.</div>';
+            });
+        });
+      return;
+    }
+
+    if (!bibleFullJsonPromise) {
+      bibleFullJsonPromise = fetch('bible_ko.json')
+        .then(function(res) {
+          if (!res.ok) throw new Error('no local bible_ko.json');
+          return res.json();
+        })
+        .then(function(allData) {
+          bibleFullData = allData;
+          return allData;
+        })
+        .catch(function() { return null; });
+    }
+
+    bibleFullJsonPromise.then(function(allData) {
+      if (allData && allData[book.nr] && allData[book.nr][chap]) {
+        var verses = allData[book.nr][chap].map(function(txt, idx) {
+          return { verse: idx + 1, text: txt };
+        });
         bibleCache[cacheKey] = verses;
         bibleStatus.style.color = 'var(--text-sub)';
-        bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절)';
+        bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절 · 오프라인)';
         renderBibleVerses(book, chap, verses, hlStart, hlEnd);
-      })
-      .catch(function(err) {
-        bibleStatus.style.color = 'var(--danger)';
-        bibleStatus.textContent = '불러오기 오류: ' + err.message;
-        bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--danger); font-size:13px;">성경 본문을 불러오지 못했습니다.</div>';
-      });
+        return;
+      }
+      return fetch('https://api.getbible.net/v2/korean/' + book.nr + '/' + chap + '.json')
+        .then(function(res) {
+          if (!res.ok) throw new Error('조회 실패 (' + res.status + ')');
+          return res.json();
+        })
+        .then(function(data) {
+          var verses = data.verses || [];
+          bibleCache[cacheKey] = verses;
+          bibleStatus.style.color = 'var(--text-sub)';
+          bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절)';
+          renderBibleVerses(book, chap, verses, hlStart, hlEnd);
+        })
+        .catch(function(err) {
+          bibleStatus.style.color = 'var(--danger)';
+          bibleStatus.textContent = '불러오기 오류: ' + err.message;
+          bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--danger); font-size:13px;">성경 본문을 불러오지 못했습니다.</div>';
+        });
+    });
   }
 
   function searchBibleQuery() {
