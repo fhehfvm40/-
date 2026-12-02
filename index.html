@@ -499,6 +499,13 @@
   #edit-sheet .sheet-panel {
     border-radius: 20px;
     max-height: 82vh;
+    position: relative;
+  }
+
+  #edit-sheet .sheet-handle,
+  #edit-sheet .sheet-header {
+    cursor: move;
+    touch-action: none;
   }
 
   .sheet-handle {
@@ -2420,12 +2427,55 @@
   }
 
   var editSheet = document.getElementById('edit-sheet');
+  var editPanel = editSheet.querySelector('.sheet-panel');
+  var editDragOffset = { x: 0, y: 0 };
   var inputNodeText = document.getElementById('input-node-text');
   var inputNodeMemo = document.getElementById('input-node-memo');
   var colorPalette = document.getElementById('color-palette');
   var photoPreviewWrap = document.getElementById('photo-preview-wrap');
   var photoPreviewImg = document.getElementById('photo-preview-img');
   var selectedColor = COLORS[0];
+
+  (function setupEditPanelDrag() {
+    var handles = [editPanel.querySelector('.sheet-handle'), editPanel.querySelector('.sheet-header')];
+    var dragging = false;
+    var startX = 0, startY = 0;
+    var origX = 0, origY = 0;
+
+    handles.forEach(function(h) {
+      if (!h) return;
+      h.addEventListener('pointerdown', function(e) {
+        if (e.target.closest('button')) return;
+        e.preventDefault();
+        dragging = true;
+        startX = e.clientX;
+        startY = e.clientY;
+        origX = editDragOffset.x;
+        origY = editDragOffset.y;
+        if (h.setPointerCapture) h.setPointerCapture(e.pointerId);
+      });
+      h.addEventListener('pointermove', function(e) {
+        if (!dragging) return;
+        var nextX = origX + (e.clientX - startX);
+        var nextY = origY + (e.clientY - startY);
+        var maxX = Math.max(0, (window.innerWidth - 120) / 2);
+        var minY = -10;
+        var maxY = Math.max(60, window.innerHeight - 140);
+        editDragOffset.x = Math.max(-maxX, Math.min(maxX, nextX));
+        editDragOffset.y = Math.max(minY, Math.min(maxY, nextY));
+        editPanel.style.transform = 'translate(' + editDragOffset.x + 'px, ' + editDragOffset.y + 'px)';
+      });
+      function stopDrag(e) {
+        if (!dragging) return;
+        dragging = false;
+        if (h.releasePointerCapture && e && e.pointerId !== undefined) {
+          try { h.releasePointerCapture(e.pointerId); } catch (err) {}
+        }
+      }
+      h.addEventListener('pointerup', stopDrag);
+      h.addEventListener('pointercancel', stopDrag);
+    });
+  })();
 
   function openEditSheet(selectAll) {
     var map = getActiveMap();
