@@ -1563,7 +1563,7 @@
     return store.maps[0];
   }
 
-  var isLocalPcMode = (location.hostname === '127.0.0.1' && location.port === '18888');
+  var isLocalPcMode = (location.hostname === '127.0.0.1' && (location.port === '18888' || location.port === '18889' || location.port === '18890'));
   var ghAutoSaveTimer = null;
 
   function saveStore(skipAutoSync) {
