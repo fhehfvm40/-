@@ -1298,7 +1298,10 @@
 
       <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px; margin-bottom:6px;">
         <label class="field-label" for="input-node-memo" style="margin:0;">상세 메모 (말풍선 표시)</label>
-        <button type="button" class="memo-mini-btn" id="btn-clear-memo" style="color:var(--danger); border-color:#fecaca;">메모 삭제</button>
+        <div style="display:flex; gap:4px;">
+          <button type="button" class="memo-mini-btn" id="btn-edit-bible" style="color:var(--primary); border-color:var(--primary); background:var(--primary-light);">📖 성경 넣기</button>
+          <button type="button" class="memo-mini-btn" id="btn-clear-memo" style="color:var(--danger); border-color:#fecaca;">메모 삭제</button>
+        </div>
       </div>
       <textarea id="input-node-memo" class="memo-textarea" placeholder="노드 옆 말풍선에 표시할 메모를 입력하세요..."></textarea>
 
@@ -2871,6 +2874,11 @@
     updatePhotoPreview();
   });
 
+  document.getElementById('btn-edit-bible').addEventListener('click', function() {
+    bibleSheet.style.zIndex = '75';
+    openBibleSheet();
+  });
+
   var layoutSheet = document.getElementById('layout-sheet');
   function openLayoutSheet() {
     var map = getActiveMap();
@@ -3807,11 +3815,17 @@
   var bibleFullData = null;
 
   function insertBibleVerseToMemo(refTitle, verseText) {
+    var line = refTitle + ' ' + verseText;
+    if (editSheet.classList.contains('open')) {
+      var curMemo = inputNodeMemo.value.trim();
+      inputNodeMemo.value = curMemo ? (curMemo + '\n' + line) : line;
+      bibleSheet.classList.remove('open');
+      return;
+    }
     var map = getActiveMap();
     var target = map.nodes[selectedNodeId] || map.nodes[map.rootId];
     if (!target) return;
     pushHistory();
-    var line = refTitle + ' ' + verseText;
     target.memo = (target.memo && target.memo.trim()) ? (target.memo.trim() + '\n' + line) : line;
     target.memoOpen = true;
     saveStore();
