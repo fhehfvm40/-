@@ -556,7 +556,40 @@
 
   .memo-textarea {
     min-height: 76px;
+    max-height: 180px;
+    overflow-y: auto;
     resize: vertical;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .memo-textarea:empty:before {
+    content: attr(data-placeholder);
+    color: #94a3b8;
+    pointer-events: none;
+  }
+
+  .memo-color-bar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 6px;
+    flex-wrap: wrap;
+  }
+
+  .memo-color-dot {
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 0 1px #cbd5e1;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .memo-color-dot:active {
+    transform: scale(0.92);
   }
 
   .color-row {
@@ -1303,7 +1336,18 @@
           <button type="button" class="memo-mini-btn" id="btn-clear-memo" style="color:var(--danger); border-color:#fecaca;">메모 삭제</button>
         </div>
       </div>
-      <textarea id="input-node-memo" class="memo-textarea" placeholder="노드 옆 말풍선에 표시할 메모를 입력하세요..."></textarea>
+      <div class="memo-color-bar" id="memo-color-bar">
+        <span style="font-size:11.5px; color:var(--text-sub); font-weight:700;">글자 색:</span>
+        <button type="button" class="memo-color-dot" data-memo-color="#0f172a" style="background:#0f172a;" title="기본 검정"></button>
+        <button type="button" class="memo-color-dot" data-memo-color="#dc2626" style="background:#dc2626;" title="빨강"></button>
+        <button type="button" class="memo-color-dot" data-memo-color="#2563eb" style="background:#2563eb;" title="파랑"></button>
+        <button type="button" class="memo-color-dot" data-memo-color="#059669" style="background:#059669;" title="초록"></button>
+        <button type="button" class="memo-color-dot" data-memo-color="#ea580c" style="background:#ea580c;" title="주황"></button>
+        <button type="button" class="memo-color-dot" data-memo-color="#7c3aed" style="background:#7c3aed;" title="보라"></button>
+        <button type="button" class="memo-color-dot" data-memo-color="#db2777" style="background:#db2777;" title="분홍"></button>
+        <button type="button" class="memo-mini-btn" id="btn-memo-color-reset" style="margin-left:auto;">색 초기화</button>
+      </div>
+      <div id="input-node-memo" class="memo-textarea" contenteditable="true" data-placeholder="글자를 드래그해 선택하거나 색상을 고른 뒤 입력하세요..."></div>
 
       <label class="field-label">메모 사진 첨부</label>
       <div class="photo-upload-box">
@@ -2004,9 +2048,13 @@
       body.appendChild(img);
     }
 
-    if (node.memo && node.memo.trim()) {
+    if ((node.memo && node.memo.trim()) || node.memoHtml) {
       var p = document.createElement('div');
-      p.textContent = node.memo;
+      if (node.memoHtml) {
+        p.innerHTML = sanitizeMemoHtml(node.memoHtml);
+      } else {
+        p.textContent = node.memo;
+      }
       body.appendChild(p);
     }
     bubble.appendChild(body);
@@ -2048,6 +2096,7 @@
       e.stopPropagation();
       pushHistory();
       node.memo = '';
+      node.memoHtml = '';
       node.photo = null;
       node.memoOpen = false;
       saveStore();
@@ -2480,13 +2529,87 @@
     });
   })();
 
+  function sanitizeMemoHtml(rawHtml) {
+    if (!rawHtml) return '';
+    var tmp = document.createElement('div');
+    tmp.innerHTML = rawHtml;
+    function walkClean(el) {
+      var out = '';
+      for (var i = 0; i < el.childNodes.length; i++) {
+        var child = el.childNodes[i];
+        if (child.nodeType === 3) {
+          out += escapeHtml(child.nodeValue);
+        } else if (child.nodeType === 1) {
+          var tag = child.tagName.toUpperCase();
+          if (tag === 'BR') {
+            out += '<br>';
+          } else if (tag === 'DIV' || tag === 'P') {
+            var inner = walkClean(child);
+            if (out && !out.endsWith('<br>')) out += '<br>';
+            out += inner;
+          } else if (tag === 'SPAN' || tag === 'FONT') {
+            var col = child.getAttribute('color') || child.style.color || '';
+            var validCol = (/^(#[0-9a-fA-F]{3,8}|rgb\([0-9,\s]+\)|rgba\([0-9.,\s]+\))$/.test(col.trim())) ? col.trim() : '';
+            var innerSpan = walkClean(child);
+            if (validCol) {
+              out += '<span style="color:' + validCol + ';">' + innerSpan + '</span>';
+            } else {
+              out += innerSpan;
+            }
+          } else {
+            out += walkClean(child);
+          }
+        }
+      }
+      return out;
+    }
+    return walkClean(tmp);
+  }
+
+  function getMemoPlainText() {
+    return (inputNodeMemo.innerText || '').replace(/\u00a0/g, ' ').trim();
+  }
+
+  function appendMemoLine(text, sep) {
+    var plain = getMemoPlainText();
+    if (plain) {
+      inputNodeMemo.innerHTML += (sep === '\n' ? '<br>' : ' ') + escapeHtml(text);
+    } else {
+      inputNodeMemo.innerHTML = escapeHtml(text);
+    }
+  }
+
+  document.querySelectorAll('#memo-color-bar .memo-color-dot').forEach(function(dot) {
+    dot.addEventListener('pointerdown', function(e) { e.preventDefault(); });
+    dot.addEventListener('mousedown', function(e) { e.preventDefault(); });
+    dot.addEventListener('click', function(e) {
+      e.preventDefault();
+      var col = dot.getAttribute('data-memo-color');
+      inputNodeMemo.focus();
+      try {
+        document.execCommand('styleWithCSS', false, true);
+        document.execCommand('foreColor', false, col);
+      } catch (err) {}
+    });
+  });
+
+  var btnMemoColorReset = document.getElementById('btn-memo-color-reset');
+  btnMemoColorReset.addEventListener('pointerdown', function(e) { e.preventDefault(); });
+  btnMemoColorReset.addEventListener('mousedown', function(e) { e.preventDefault(); });
+  btnMemoColorReset.addEventListener('click', function(e) {
+    e.preventDefault();
+    inputNodeMemo.innerHTML = escapeHtml(getMemoPlainText()).replace(/\n/g, '<br>');
+  });
+
   function openEditSheet(selectAll) {
     var map = getActiveMap();
     var node = map.nodes[selectedNodeId];
     if (!node) return;
 
     inputNodeText.value = node.text;
-    inputNodeMemo.value = node.memo || '';
+    inputNodeMemo.innerHTML = node.memoHtml
+      ? sanitizeMemoHtml(node.memoHtml)
+      : escapeHtml(node.memo || '').replace(/\n/g, '<br>');
     selectedColor = node.color || COLORS[0];
     tempPhotoData = node.photo || null;
 
@@ -2648,14 +2771,14 @@
 
   function applyRecognizedCandidates(cands, targetMode, modeLabel) {
     var best = cands[0];
-    var prevMemoVal = inputNodeMemo.value;
+    var prevMemoHtml = inputNodeMemo.innerHTML;
 
     function applyWord(word) {
       if (targetMode === 'title') {
         inputNodeText.value = word;
       } else {
-        var base = prevMemoVal.trim();
-        inputNodeMemo.value = base ? (base + ' ' + word) : word;
+        inputNodeMemo.innerHTML = prevMemoHtml;
+        appendMemoLine(word, ' ');
       }
     }
 
@@ -2814,7 +2937,8 @@
 
     pushHistory();
     var newText = inputNodeText.value.trim() || '제목 없음';
-    var newMemo = inputNodeMemo.value.trim();
+    var newMemo = getMemoPlainText();
+    var newMemoHtml = newMemo ? sanitizeMemoHtml(inputNodeMemo.innerHTML) : '';
 
     node.text = newText;
     if (node.id === map.rootId) {
@@ -2822,6 +2946,7 @@
     }
     node.color = selectedColor;
     node.memo = newMemo;
+    node.memoHtml = newMemoHtml;
     node.photo = tempPhotoData;
     node.memoOpen = !!(newMemo || tempPhotoData);
 
@@ -2869,7 +2994,7 @@
   });
 
   document.getElementById('btn-clear-memo').addEventListener('click', function() {
-    inputNodeMemo.value = '';
+    inputNodeMemo.innerHTML = '';
     tempPhotoData = null;
     updatePhotoPreview();
   });
@@ -3819,8 +3944,7 @@
   function insertBibleVerseToMemo(refTitle, verseText) {
     var line = refTitle + ' ' + verseText;
     if (editSheet.classList.contains('open')) {
-      var curMemo = inputNodeMemo.value.trim();
-      inputNodeMemo.value = curMemo ? (curMemo + '\n' + line) : line;
+      appendMemoLine(line, '\n');
       bibleSheet.classList.remove('open');
       return;
     }
@@ -3829,6 +3953,9 @@
     if (!target) return;
     pushHistory();
     target.memo = (target.memo && target.memo.trim()) ? (target.memo.trim() + '\n' + line) : line;
+    if (target.memoHtml) {
+      target.memoHtml = sanitizeMemoHtml(target.memoHtml) + '<br>' + escapeHtml(line);
+    }
     target.memoOpen = true;
     saveStore();
     render();
@@ -4240,7 +4367,7 @@
       html += '<span>' + escapeHtml(labelPrefix + n.text) + '</span>';
       html += '</div>';
       if (n.memo && n.memo.trim()) {
-        html += '<div class="pdf-outline-memo">' + escapeHtml(n.memo.trim()) + '</div>';
+        html += '<div class="pdf-outline-memo">' + (n.memoHtml ? sanitizeMemoHtml(n.memoHtml) : escapeHtml(n.memo.trim())) + '</div>';
       }
       if (n.photo) {
         html += '<img class="pdf-outline-img" src="' + n.photo + '" alt="첨부 이미지" />';
