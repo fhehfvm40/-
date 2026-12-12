@@ -749,7 +749,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_s4nh9t9",
             "n_gflz7ob"
           ],
           "x": -246,
@@ -759,7 +758,7 @@
         },
         "n_s4nh9t9": {
           "id": "n_s4nh9t9",
-          "parentId": "n_o9gqsjb",
+          "parentId": "n_gflz7ob",
           "text": "출애굽기 18:18-20절",
           "color": "#059669",
           "memo": "상황 : 이스라엘의 불만",
@@ -771,15 +770,15 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -133,
-          "y": -75,
+          "x": -124,
+          "y": -124,
           "oppose": false,
           "memoHtml": "상황 : 이스라엘의 불만"
         },
         "n_gflz7ob": {
           "id": "n_gflz7ob",
           "parentId": "n_o9gqsjb",
-          "text": "새 아이디어",
+          "text": "이스라엘 불만",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -789,9 +788,13 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
-          "x": -106,
-          "y": 88
+          "children": [
+            "n_s4nh9t9"
+          ],
+          "x": -240,
+          "y": -68,
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -811,5 +814,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072355315
+  "updatedAt": 1797072387509
 }
