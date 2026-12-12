@@ -873,8 +873,13 @@
       "id": "f_1797045126615_bc7",
       "name": "소방",
       "parentId": null
+    },
+    {
+      "id": "f_1797073223005_qeq",
+      "name": "임원말씀",
+      "parentId": null
     }
   ],
   "files": [],
-  "updatedAt": 1797073184571
+  "updatedAt": 1797073223005
 }
