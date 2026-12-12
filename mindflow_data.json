@@ -770,8 +770,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 41,
-          "y": -36,
+          "x": -7,
+          "y": -2,
           "oppose": false,
           "memoHtml": ""
         },
@@ -827,5 +827,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072147615
+  "updatedAt": 1797072155374
 }
