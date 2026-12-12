@@ -829,8 +829,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 163,
-            "dy": -106
+            "dx": 111,
+            "dy": -34
           },
           "collapsed": false,
           "children": [],
@@ -876,5 +876,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072988211
+  "updatedAt": 1797072992190
 }
