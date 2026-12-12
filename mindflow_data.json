@@ -740,9 +740,9 @@
           "parentId": null,
           "text": "임원 모임( 정동규pa)",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -756,7 +756,7 @@
           "x": -119,
           "y": 131,
           "oppose": false,
-          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
+          "memoHtml": ""
         },
         "n_s4nh9t9": {
           "id": "n_s4nh9t9",
@@ -772,8 +772,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -7,
-          "y": -2,
+          "x": 18,
+          "y": -21,
           "oppose": false,
           "memoHtml": ""
         },
@@ -829,5 +829,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072172564
+  "updatedAt": 1797072181744
 }
