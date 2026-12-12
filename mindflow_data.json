@@ -772,8 +772,8 @@
           "children": [
             "n_6q78nhe"
           ],
-          "x": -75,
-          "y": -154,
+          "x": -97,
+          "y": -152,
           "oppose": false,
           "memoHtml": "상황 : 이드로의 제안<br>백성들 앞에 세움(1000/ 500/ 100/10부장)"
         },
@@ -812,8 +812,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -76,
-          "y": -34,
+          "x": -98,
+          "y": -32,
           "oppose": false,
           "memoHtml": ""
         }
@@ -835,5 +835,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072780883
+  "updatedAt": 1797072786873
 }
