@@ -803,19 +803,19 @@
           "parentId": "n_s4nh9t9",
           "text": "임원들 역할",
           "color": "#059669",
-          "memo": "",
+          "memo": "감당할만큼 ( 맡겨주신만큼)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -62,
+            "dy": 90
           },
           "collapsed": false,
           "children": [],
           "x": -98,
           "y": -32,
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "감당할만큼 ( 맡겨주신만큼) "
         }
       },
       "folderId": null
@@ -835,5 +835,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072786873
+  "updatedAt": 1797072808166
 }
