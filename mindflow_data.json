@@ -175,7 +175,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_eepqa4r"
+            "n_eepqa4r",
+            "n_yzv1r4q"
           ],
           "x": 280,
           "y": 3
@@ -522,24 +523,41 @@
           "children": [],
           "x": -303,
           "y": 1149
+        },
+        "n_yzv1r4q": {
+          "id": "n_yzv1r4q",
+          "parentId": "n_csr13la",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 400,
+          "y": 69
         }
       },
       "folderId": "f_1796527131364_2c1"
     },
     {
       "id": "m_1797039635487",
-      "title": "소방",
+      "title": "새 마인드맵 2",
       "layout": "radial",
       "rootId": "n_zjozou2",
       "nodes": {
         "n_zjozou2": {
           "id": "n_zjozou2",
           "parentId": null,
-          "text": "소방",
+          "text": "새 마인드맵 2",
           "color": "#2563eb",
-          "memo": "ㅋㅋㅋㅋㅋㅋ",
+          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -551,8 +569,7 @@
             "n_v8d6fx2"
           ],
           "x": 0,
-          "y": 0,
-          "memoHtml": "ㅋㅋㅋㅋㅋㅋ"
+          "y": 0
         },
         "n_kctd9u0": {
           "id": "n_kctd9u0",
@@ -609,7 +626,7 @@
       "folderId": "f_1796527131364_2c1"
     }
   ],
-  "activeMapId": "m_1797039635487",
+  "activeMapId": "m_1796222566040",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
@@ -618,5 +635,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797044443568
+  "updatedAt": 1797044693051
 }
