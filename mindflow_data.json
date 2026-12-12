@@ -190,7 +190,7 @@
           "color": "#ea580c",
           "memo": "곁길로 인도",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 67,
             "dy": 16
@@ -200,7 +200,9 @@
             "n_ptif2lg"
           ],
           "x": -20,
-          "y": -103
+          "y": -103,
+          "oppose": true,
+          "memoHtml": "곁길로 인도"
         },
         "n_ptif2lg": {
           "id": "n_ptif2lg",
@@ -654,5 +656,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797044701435
+  "updatedAt": 1797044764740
 }
