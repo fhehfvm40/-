@@ -731,14 +731,14 @@
     },
     {
       "id": "m_1797071925364",
-      "title": "12/12 임원 모임( 정동규pa)",
+      "title": "12/12임원 모임( 정동규pa)",
       "layout": "free",
       "rootId": "n_o9gqsjb",
       "nodes": {
         "n_o9gqsjb": {
           "id": "n_o9gqsjb",
           "parentId": null,
-          "text": "12/12 임원 모임( 정동규pa)",
+          "text": "12/12임원 모임( 정동규pa)",
           "color": "#2563eb",
           "memo": "",
           "photo": null,
@@ -751,8 +751,8 @@
           "children": [
             "n_gflz7ob"
           ],
-          "x": -246,
-          "y": 28,
+          "x": -232,
+          "y": 88,
           "oppose": false,
           "memoHtml": ""
         },
@@ -772,8 +772,8 @@
           "children": [
             "n_6q78nhe"
           ],
-          "x": -97,
-          "y": -152,
+          "x": -83,
+          "y": -92,
           "oppose": false,
           "memoHtml": "상황 : 이드로의 제안<br>백성들 앞에 세움(1000/ 500/ 100/10부장)"
         },
@@ -793,8 +793,8 @@
           "children": [
             "n_s4nh9t9"
           ],
-          "x": -240,
-          "y": -68,
+          "x": -226,
+          "y": -8,
           "oppose": false,
           "memoHtml": ""
         },
@@ -815,8 +815,8 @@
             "n_xce72dd",
             "n_ktskn4p"
           ],
-          "x": -95,
-          "y": -21,
+          "x": -81,
+          "y": 39,
           "oppose": false,
           "memoHtml": "감당할만큼 ( 맡겨주신만큼) "
         },
@@ -834,8 +834,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 55,
-          "y": -20,
+          "x": 69,
+          "y": 40,
           "oppose": false,
           "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
         },
@@ -853,8 +853,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 56,
-          "y": 100,
+          "x": 70,
+          "y": 160,
           "oppose": false,
           "memoHtml": ""
         }
@@ -881,5 +881,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797073507450
+  "updatedAt": 1797073520414
 }
