@@ -770,7 +770,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_6q78nhe"
+            "n_6q78nhe",
+            "n_ktskn4p"
           ],
           "x": -97,
           "y": -152,
@@ -837,6 +838,23 @@
           "y": -36,
           "oppose": false,
           "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
+        },
+        "n_ktskn4p": {
+          "id": "n_ktskn4p",
+          "parentId": "n_s4nh9t9",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -98,
+          "y": 38
         }
       },
       "folderId": null
@@ -856,5 +874,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072926604
+  "updatedAt": 1797072928477
 }
