@@ -808,8 +808,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -62,
-            "dy": 90
+            "dx": -18,
+            "dy": 175
           },
           "collapsed": false,
           "children": [],
@@ -821,19 +821,21 @@
         "n_xce72dd": {
           "id": "n_xce72dd",
           "parentId": "n_s4nh9t9",
-          "text": "새 항목",
-          "color": "#059669",
-          "memo": "",
+          "text": "말씀 가르침을 받아야함",
+          "color": "#dc2626",
+          "memo": "말씀 앞에 배우고 기준을 가지고 행동",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 163,
+            "dy": -106
           },
           "collapsed": false,
           "children": [],
           "x": -98,
-          "y": 38
+          "y": 38,
+          "oppose": false,
+          "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
         }
       },
       "folderId": null
@@ -853,5 +855,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072811244
+  "updatedAt": 1797072908178
 }
