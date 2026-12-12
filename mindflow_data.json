@@ -731,18 +731,18 @@
     },
     {
       "id": "m_1797071925364",
-      "title": "새 마인드맵 4",
+      "title": "임원 모임( 정동규pa)",
       "layout": "free",
       "rootId": "n_o9gqsjb",
       "nodes": {
         "n_o9gqsjb": {
           "id": "n_o9gqsjb",
           "parentId": null,
-          "text": "새 마인드맵 4",
+          "text": "임원 모임( 정동규pa)",
           "color": "#2563eb",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -754,7 +754,9 @@
             "n_pg9lr6t"
           ],
           "x": -119,
-          "y": 131
+          "y": 131,
+          "oppose": false,
+          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
         },
         "n_s4nh9t9": {
           "id": "n_s4nh9t9",
@@ -827,5 +829,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072155374
+  "updatedAt": 1797072172564
 }
