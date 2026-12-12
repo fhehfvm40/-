@@ -770,8 +770,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_6q78nhe",
-            "n_xce72dd"
+            "n_6q78nhe"
           ],
           "x": -97,
           "y": -152,
@@ -812,7 +811,9 @@
             "dy": 163
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_xce72dd"
+          ],
           "x": -98,
           "y": -32,
           "oppose": false,
@@ -820,9 +821,9 @@
         },
         "n_xce72dd": {
           "id": "n_xce72dd",
-          "parentId": "n_s4nh9t9",
+          "parentId": "n_6q78nhe",
           "text": "말씀 가르침을 받아야함",
-          "color": "#dc2626",
+          "color": "#059669",
           "memo": "말씀 앞에 배우고 기준을 가지고 행동",
           "photo": null,
           "memoOpen": true,
@@ -832,8 +833,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -24,
-          "y": 95,
+          "x": 28,
+          "y": -36,
           "oppose": false,
           "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
         }
@@ -855,5 +856,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072918445
+  "updatedAt": 1797072926604
 }
