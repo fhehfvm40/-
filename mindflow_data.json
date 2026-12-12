@@ -736,8 +736,13 @@
       "id": "f_1796527131364_2c1",
       "name": "주일말씀",
       "parentId": null
+    },
+    {
+      "id": "f_1797045126615_bc7",
+      "name": "소방",
+      "parentId": null
     }
   ],
   "files": [],
-  "updatedAt": 1797045112978
+  "updatedAt": 1797045126615
 }
