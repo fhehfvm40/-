@@ -749,7 +749,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_s4nh9t9"
+            "n_s4nh9t9",
+            "n_af1yfh9"
           ],
           "x": -246,
           "y": 28,
@@ -774,6 +775,23 @@
           "y": -78,
           "oppose": false,
           "memoHtml": ""
+        },
+        "n_af1yfh9": {
+          "id": "n_af1yfh9",
+          "parentId": "n_o9gqsjb",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -121,
+          "y": -8
         }
       },
       "folderId": null
@@ -793,5 +811,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072240638
+  "updatedAt": 1797072248918
 }
