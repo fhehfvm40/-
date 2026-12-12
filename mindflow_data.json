@@ -770,8 +770,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -139,
-          "y": -81,
+          "x": -133,
+          "y": -75,
           "oppose": false,
           "memoHtml": "상황 : 이스라엘의 불만"
         }
@@ -793,5 +793,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072348545
+  "updatedAt": 1797072350713
 }
