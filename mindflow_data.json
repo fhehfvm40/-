@@ -18,7 +18,7 @@
             "dx": -264,
             "dy": 137
           },
-          "collapsed": true,
+          "collapsed": false,
           "children": [
             "n_5hvdf85"
           ],
@@ -881,5 +881,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797073746281
+  "updatedAt": 1797073777441
 }
