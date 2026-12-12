@@ -1327,7 +1327,11 @@
             <button type="button" class="pen-color-dot" data-pen-color="#2563eb" style="background:#2563eb;" title="파랑"></button>
             <button type="button" class="pen-color-dot" data-pen-color="#dc2626" style="background:#dc2626;" title="빨강"></button>
           </div>
-          <div style="display:flex; gap:4px;">
+          <div style="display:flex; align-items:center; gap:6px;">
+            <label style="display:inline-flex; align-items:center; gap:4px; font-size:11.5px; font-weight:700; color:var(--text); cursor:pointer;">
+              <input type="checkbox" id="chk-pen-append" checked style="width:14px; height:14px; accent-color:var(--primary);" />
+              <span>이어서 입력</span>
+            </label>
             <button type="button" class="memo-mini-btn" id="btn-pen-undo">획 취소</button>
             <button type="button" class="memo-mini-btn" id="btn-pen-clear">지우기</button>
           </div>
@@ -2845,14 +2849,24 @@
 
   function applyRecognizedCandidates(cands, targetMode, modeLabel) {
     var best = cands[0];
+    var isAppend = document.getElementById('chk-pen-append').checked;
+    var prevTitleVal = inputNodeText.value.trim();
     var prevMemoHtml = inputNodeMemo.innerHTML;
 
     function applyWord(word) {
       if (targetMode === 'title') {
-        inputNodeText.value = word;
+        if (isAppend && prevTitleVal && prevTitleVal !== '새 아이디어') {
+          inputNodeText.value = prevTitleVal + ' ' + word;
+        } else {
+          inputNodeText.value = word;
+        }
       } else {
-        inputNodeMemo.innerHTML = prevMemoHtml;
-        appendMemoLine(word, ' ');
+        if (isAppend) {
+          inputNodeMemo.innerHTML = prevMemoHtml;
+          appendMemoLine(word, ' ');
+        } else {
+          inputNodeMemo.innerHTML = escapeHtml(word);
+        }
       }
     }
 
