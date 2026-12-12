@@ -842,7 +842,7 @@
         "n_ktskn4p": {
           "id": "n_ktskn4p",
           "parentId": "n_6q78nhe",
-          "text": "본을 보여야 한다",
+          "text": "(각 구역) 좋은 모습을 잘 배워야 한다",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -853,8 +853,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 53,
-          "y": 63,
+          "x": 58,
+          "y": 98,
           "oppose": false,
           "memoHtml": ""
         }
@@ -876,5 +876,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797073015185
+  "updatedAt": 1797073060249
 }
