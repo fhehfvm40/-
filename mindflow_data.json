@@ -842,7 +842,7 @@
         "n_ktskn4p": {
           "id": "n_ktskn4p",
           "parentId": "n_s4nh9t9",
-          "text": "새 항목",
+          "text": "본을 보여야 한다",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -853,8 +853,10 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -98,
-          "y": 38
+          "x": -95,
+          "y": 79,
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -874,5 +876,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072928477
+  "updatedAt": 1797072966800
 }
