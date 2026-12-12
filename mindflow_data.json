@@ -731,14 +731,14 @@
     },
     {
       "id": "m_1797071925364",
-      "title": "임원 모임( 정동규pa) 12/12",
+      "title": "12/12 임원 모임( 정동규pa)",
       "layout": "free",
       "rootId": "n_o9gqsjb",
       "nodes": {
         "n_o9gqsjb": {
           "id": "n_o9gqsjb",
           "parentId": null,
-          "text": "임원 모임( 정동규pa) 12/12",
+          "text": "12/12 임원 모임( 정동규pa)",
           "color": "#2563eb",
           "memo": "",
           "photo": null,
@@ -881,5 +881,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797073310025
+  "updatedAt": 1797073507450
 }
