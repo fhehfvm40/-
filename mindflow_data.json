@@ -815,8 +815,8 @@
             "n_xce72dd",
             "n_ktskn4p"
           ],
-          "x": -98,
-          "y": -32,
+          "x": -95,
+          "y": -21,
           "oppose": false,
           "memoHtml": "감당할만큼 ( 맡겨주신만큼) "
         },
@@ -834,8 +834,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 52,
-          "y": -31,
+          "x": 55,
+          "y": -20,
           "oppose": false,
           "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
         },
@@ -853,8 +853,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 52,
-          "y": 99,
+          "x": 55,
+          "y": 110,
           "oppose": false,
           "memoHtml": ""
         }
@@ -876,5 +876,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797073069674
+  "updatedAt": 1797073096170
 }
