@@ -770,8 +770,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_6q78nhe",
-            "n_ktskn4p"
+            "n_6q78nhe"
           ],
           "x": -97,
           "y": -152,
@@ -813,7 +812,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_xce72dd"
+            "n_xce72dd",
+            "n_ktskn4p"
           ],
           "x": -98,
           "y": -32,
@@ -841,7 +841,7 @@
         },
         "n_ktskn4p": {
           "id": "n_ktskn4p",
-          "parentId": "n_s4nh9t9",
+          "parentId": "n_6q78nhe",
           "text": "본을 보여야 한다",
           "color": "#059669",
           "memo": "",
@@ -853,8 +853,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -95,
-          "y": 79,
+          "x": 24,
+          "y": 65,
           "oppose": false,
           "memoHtml": ""
         }
@@ -876,5 +876,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072966800
+  "updatedAt": 1797072974000
 }
