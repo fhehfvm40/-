@@ -199,8 +199,8 @@
           "children": [
             "n_ptif2lg"
           ],
-          "x": -20,
-          "y": -103,
+          "x": -22,
+          "y": -104,
           "oppose": true,
           "memoHtml": "곁길로 인도"
         },
@@ -656,5 +656,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797044764740
+  "updatedAt": 1797044778834
 }
