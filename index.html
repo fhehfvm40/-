@@ -2206,11 +2206,27 @@
     render();
   }
 
+  function collectDescendantIds(map, rootNodeId) {
+    var result = [];
+    var stack = (map.nodes[rootNodeId] && map.nodes[rootNodeId].children) ? map.nodes[rootNodeId].children.slice() : [];
+    while (stack.length > 0) {
+      var cid = stack.shift();
+      var cn = map.nodes[cid];
+      if (!cn) continue;
+      result.push(cid);
+      for (var i = 0; i < cn.children.length; i++) {
+        stack.push(cn.children[i]);
+      }
+    }
+    return result;
+  }
+
   function setupNodeInteraction(el, node) {
     var isDraggingNode = false;
     var moved = false;
     var startX = 0, startY = 0;
     var origNodeX = 0, origNodeY = 0;
+    var descOrigins = [];
     var currentDropTargetId = null;
 
     function clearDropHighlight() {
@@ -2228,6 +2244,14 @@
       startY = e.clientY;
       origNodeX = node.x;
       origNodeY = node.y;
+      var map = getActiveMap();
+      descOrigins = [];
+      if (map.layout === 'free') {
+        collectDescendantIds(map, node.id).forEach(function(did) {
+          var dn = map.nodes[did];
+          if (dn) descOrigins.push({ id: did, x: dn.x, y: dn.y });
+        });
+      }
       if (el.setPointerCapture) el.setPointerCapture(e.pointerId);
     });
 
@@ -2241,14 +2265,35 @@
       var map = getActiveMap();
       if (moved && (map.layout === 'free' || node.id !== map.rootId)) {
         el.classList.add('dragging');
-        node.x = Math.round(origNodeX + dx / view.scale);
-        node.y = Math.round(origNodeY + dy / view.scale);
+        var moveDx = Math.round(dx / view.scale);
+        var moveDy = Math.round(dy / view.scale);
+        node.x = origNodeX + moveDx;
+        node.y = origNodeY + moveDy;
         el.style.left = node.x + 'px';
         el.style.top = node.y + 'px';
         var bubbleEl = nodesLayer.querySelector('[data-bubble-for="' + node.id + '"]');
         if (bubbleEl && node.memoOffset) {
           bubbleEl.style.left = (node.x + node.memoOffset.dx) + 'px';
           bubbleEl.style.top = (node.y + node.memoOffset.dy) + 'px';
+        }
+        if (map.layout === 'free' && descOrigins.length > 0) {
+          for (var i = 0; i < descOrigins.length; i++) {
+            var dInfo = descOrigins[i];
+            var dn = map.nodes[dInfo.id];
+            if (!dn) continue;
+            dn.x = dInfo.x + moveDx;
+            dn.y = dInfo.y + moveDy;
+            var dEl = nodesLayer.querySelector('[data-node-id="' + dInfo.id + '"]');
+            if (dEl) {
+              dEl.style.left = dn.x + 'px';
+              dEl.style.top = dn.y + 'px';
+            }
+            var dBubble = nodesLayer.querySelector('[data-bubble-for="' + dInfo.id + '"]');
+            if (dBubble && dn.memoOffset) {
+              dBubble.style.left = (dn.x + dn.memoOffset.dx) + 'px';
+              dBubble.style.top = (dn.y + dn.memoOffset.dy) + 'px';
+            }
+          }
         }
         renderEdgesOnly(map, getVisibleNodeIds(map));
 
