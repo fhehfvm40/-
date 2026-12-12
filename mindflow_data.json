@@ -1,792 +1,89 @@
 {
-    "maps":  [
-                 {
-                     "id":  "m_1796222566040",
-                     "title":  "주일말씀 (배현기) 12/6",
-                     "layout":  "free",
-                     "rootId":  "n_c793eqi",
-                     "nodes":  {
-                                   "n_c793eqi":  {
-                                                     "id":  "n_c793eqi",
-                                                     "parentId":  null,
-                                                     "text":  "주일말씀 (배현기) 12/6",
-                                                     "color":  "#2563eb",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  -264,
-                                                                        "dy":  137
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_5hvdf85"
-                                                                  ],
-                                                     "x":  -548,
-                                                     "y":  43
-                                                 },
-                                   "n_5hvdf85":  {
-                                                     "id":  "n_5hvdf85",
-                                                     "parentId":  "n_c793eqi",
-                                                     "text":  "시편 23편",
-                                                     "color":  "#059669",
-                                                     "memo":  "다윗의 시 (나의시)",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  -246,
-                                                                        "dy":  150
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_uq0txd0",
-                                                                      "n_su0916r",
-                                                                      "n_gisnwod",
-                                                                      "n_rryyhge",
-                                                                      "n_xvpoeim",
-                                                                      "n_wkpx1vy"
-                                                                  ],
-                                                     "x":  -312,
-                                                     "y":  42
-                                                 },
-                                   "n_uq0txd0":  {
-                                                     "id":  "n_uq0txd0",
-                                                     "parentId":  "n_5hvdf85",
-                                                     "text":  "1절 부족함이 없다",
-                                                     "color":  "#059669",
-                                                     "memo":  "상황 -다 잃음 \n하나님이 목자다\n양은 목자만 있으면 됨\n목자에 따라 부족함 결정",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  6,
-                                                                        "dy":  37
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_shws9sj",
-                                                                      "n_rstfqgm"
-                                                                  ],
-                                                     "x":  -206,
-                                                     "y":  -141
-                                                 },
-                                   "n_shws9sj":  {
-                                                     "id":  "n_shws9sj",
-                                                     "parentId":  "n_uq0txd0",
-                                                     "text":  "신한목자",
-                                                     "color":  "#059669",
-                                                     "memo":  "요한복음 10:11 나는 선한 목자라 선한 목자는 양들을 위하여 목숨을 버리거니와",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  -57,
-                                                                        "dy":  38
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_rhs4c42",
-                                                                      "n_1dmd4ot",
-                                                                      "n_51uvtwf"
-                                                                  ],
-                                                     "x":  -24,
-                                                     "y":  -192
-                                                 },
-                                   "n_rhs4c42":  {
-                                                     "id":  "n_rhs4c42",
-                                                     "parentId":  "n_shws9sj",
-                                                     "text":  "포기 X",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  152,
-                                                     "y":  -195
-                                                 },
-                                   "n_39sb2gs":  {
-                                                     "id":  "n_39sb2gs",
-                                                     "parentId":  "n_1dmd4ot",
-                                                     "text":  "요한복음 10:15",
-                                                     "color":  "#059669",
-                                                     "memo":  "아버지께서 나를 아시고 내가 아버지를 아는 것 같으니 나는 양을 위하여 목숨을 버리노라",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  64,
-                                                                        "dy":  -175
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  351,
-                                                     "y":  -115
-                                                 },
-                                   "n_1dmd4ot":  {
-                                                     "id":  "n_1dmd4ot",
-                                                     "parentId":  "n_shws9sj",
-                                                     "text":  "목숨버리심",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_39sb2gs",
-                                                                      "n_csr13la"
-                                                                  ],
-                                                     "x":  219,
-                                                     "y":  -94
-                                                 },
-                                   "n_eepqa4r":  {
-                                                     "id":  "n_eepqa4r",
-                                                     "parentId":  "n_csr13la",
-                                                     "text":  "요한복음 10:14",
-                                                     "color":  "#059669",
-                                                     "memo":  "나는 선한 목자라 내가 내 양을 알고 양도 나를 아는 것이",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  -29,
-                                                                        "dy":  38
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_owwl963"
-                                                                  ],
-                                                     "x":  470,
-                                                     "y":  -29
-                                                 },
-                                   "n_csr13la":  {
-                                                     "id":  "n_csr13la",
-                                                     "parentId":  "n_1dmd4ot",
-                                                     "text":  "잘아심(도우심)",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_eepqa4r",
-                                                                      "n_yzv1r4q"
-                                                                  ],
-                                                     "x":  350,
-                                                     "y":  -25
-                                                 },
-                                   "n_51uvtwf":  {
-                                                     "id":  "n_51uvtwf",
-                                                     "parentId":  "n_shws9sj",
-                                                     "text":  "삯군목자",
-                                                     "color":  "#ea580c",
-                                                     "memo":  "곁길로 인도",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  57,
-                                                                        "dy":  97
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_ptif2lg"
-                                                                  ],
-                                                     "x":  -25,
-                                                     "y":  -89,
-                                                     "oppose":  true,
-                                                     "memoHtml":  "곁길로 인도"
-                                                 },
-                                   "n_ptif2lg":  {
-                                                     "id":  "n_ptif2lg",
-                                                     "parentId":  "n_51uvtwf",
-                                                     "text":  "예레미야 50:6",
-                                                     "color":  "#ea580c",
-                                                     "memo":  "내 백성은 잃어 버린 양떼로다 그 목자들이 그들을 곁길로 가게하여 산으로 돌이키게 하였으므로 그들이 산에서 작은 산으로 돌아다니며 쉴 곳을 잊었도다",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  -37,
-                                                                        "dy":  33
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -17,
-                                                     "y":  11
-                                                 },
-                                   "n_rstfqgm":  {
-                                                     "id":  "n_rstfqgm",
-                                                     "parentId":  "n_uq0txd0",
-                                                     "text":  "목자가중요",
-                                                     "color":  "#dc2626",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_dxyoxdm"
-                                                                  ],
-                                                     "x":  -332,
-                                                     "y":  -192
-                                                 },
-                                   "n_dxyoxdm":  {
-                                                     "id":  "n_dxyoxdm",
-                                                     "parentId":  "n_rstfqgm",
-                                                     "text":  "양안정",
-                                                     "color":  "#dc2626",
-                                                     "memo":  "두려움 x\n사이가 좋아야 함\n배불러야 함\n파리 .기생충 x",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  -219,
-                                                                        "dy":  30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -450,
-                                                     "y":  -239
-                                                 },
-                                   "n_su0916r":  {
-                                                     "id":  "n_su0916r",
-                                                     "parentId":  "n_5hvdf85",
-                                                     "text":  "2절-〉교회",
-                                                     "color":  "#059669",
-                                                     "memo":  "푸른초장 /물가\n여호와의 집",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  67,
-                                                                        "dy":  34
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -180,
-                                                     "y":  44
-                                                 },
-                                   "n_gisnwod":  {
-                                                     "id":  "n_gisnwod",
-                                                     "parentId":  "n_5hvdf85",
-                                                     "text":  "3절 의의길인도",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_x1y4yf0",
-                                                                      "n_tcwxigo"
-                                                                  ],
-                                                     "x":  -167,
-                                                     "y":  203
-                                                 },
-                                   "n_x1y4yf0":  {
-                                                     "id":  "n_x1y4yf0",
-                                                     "parentId":  "n_gisnwod",
-                                                     "text":  "시편 78:52",
-                                                     "color":  "#059669",
-                                                     "memo":  "자기 백성을 양 같이 인도하여 내시고 광야에서 양떼 같이 지도하셨도다",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  65,
-                                                                        "dy":  -3
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -12,
-                                                     "y":  123
-                                                 },
-                                   "n_tcwxigo":  {
-                                                     "id":  "n_tcwxigo",
-                                                     "parentId":  "n_gisnwod",
-                                                     "text":  "베드로전서 2:25",
-                                                     "color":  "#059669",
-                                                     "memo":  "너희가 전에는 양과 같이 길을 잃었더니 이제는 너희 영혼의 목자와 감독 되신 이에게 돌아왔느니라",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  62,
-                                                                        "dy":  -15
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -7,
-                                                     "y":  282
-                                                 },
-                                   "n_rryyhge":  {
-                                                     "id":  "n_rryyhge",
-                                                     "parentId":  "n_5hvdf85",
-                                                     "text":  "4절 사망 음침한 골짜기(목자 관점)",
-                                                     "color":  "#059669",
-                                                     "memo":  "목자는 죽을 각오 하고 가야함(양에게만 푸른초장)",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  140,
-                                                                        "dy":  44
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -235,
-                                                     "y":  384
-                                                 },
-                                   "n_xvpoeim":  {
-                                                     "id":  "n_xvpoeim",
-                                                     "parentId":  "n_5hvdf85",
-                                                     "text":  "5절 잔이 넘침",
-                                                     "color":  "#059669",
-                                                     "memo":  "주님을 만남\n소망\n사랑\n기쁨\n위로",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  -241,
-                                                                        "dy":  26
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_5t8ul7p",
-                                                                      "n_nrcki0r",
-                                                                      "n_pcq2kch",
-                                                                      "n_3zd78jn"
-                                                                  ],
-                                                     "x":  -271,
-                                                     "y":  605
-                                                 },
-                                   "n_5t8ul7p":  {
-                                                     "id":  "n_5t8ul7p",
-                                                     "parentId":  "n_xvpoeim",
-                                                     "text":  "욥기 22:18",
-                                                     "color":  "#059669",
-                                                     "memo":  "하나님이 좋은 것으로 그 집에 채우셨느니라 악인의 계획은 나와 판이하니라",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  70,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -105,
-                                                     "y":  755
-                                                 },
-                                   "n_nrcki0r":  {
-                                                     "id":  "n_nrcki0r",
-                                                     "parentId":  "n_xvpoeim",
-                                                     "text":  "시편 107:9",
-                                                     "color":  "#059669",
-                                                     "memo":  "저가 사모하는 영혼을 만족케 하시며 주린 영혼에게 좋은 것으로 채워주심이로다",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  57,
-                                                                        "dy":  -19
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -105,
-                                                     "y":  593
-                                                 },
-                                   "n_5486iek":  {
-                                                     "id":  "n_5486iek",
-                                                     "parentId":  "n_pcq2kch",
-                                                     "text":  "시편 84:11",
-                                                     "color":  "#059669",
-                                                     "memo":  "고라의 시 - 다윗과 함께 방랑생활중 보고 지음\n\n여호와 하나님은 해요 방패시라 여호와께서 은혜와 영화를 주시며 정직히 행하는 자에게 좋은 것을 아끼지 아니하실 것임이니이다",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  71,
-                                                                        "dy":  -6
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  13,
-                                                     "y":  941
-                                                 },
-                                   "n_pcq2kch":  {
-                                                     "id":  "n_pcq2kch",
-                                                     "parentId":  "n_xvpoeim",
-                                                     "text":  "고라의 시",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_5486iek"
-                                                                  ],
-                                                     "x":  -101,
-                                                     "y":  940
-                                                 },
-                                   "n_3h870im":  {
-                                                     "id":  "n_3h870im",
-                                                     "parentId":  "n_3zd78jn",
-                                                     "text":  "하나님이 주는 밥상",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_19kkzz5"
-                                                                  ],
-                                                     "x":  -598,
-                                                     "y":  619
-                                                 },
-                                   "n_19kkzz5":  {
-                                                     "id":  "n_19kkzz5",
-                                                     "parentId":  "n_3h870im",
-                                                     "text":  "마태복음 22:4",
-                                                     "color":  "#059669",
-                                                     "memo":  "다시 다른 종들을 보내며 가로되 청한 사람들에게 이르기를 내가 오찬을 준비하되 나의 소와 살진 짐승을 잡고 모든 것을 갖추었으니 혼인 잔치에 오소서 하라 하였더니",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  -190,
-                                                                        "dy":  61
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_575qn1r"
-                                                                  ],
-                                                     "x":  -527,
-                                                     "y":  744
-                                                 },
-                                   "n_3zd78jn":  {
-                                                     "id":  "n_3zd78jn",
-                                                     "parentId":  "n_xvpoeim",
-                                                     "text":  "상",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_3h870im"
-                                                                  ],
-                                                     "x":  -399,
-                                                     "y":  620
-                                                 },
-                                   "n_575qn1r":  {
-                                                     "id":  "n_575qn1r",
-                                                     "parentId":  "n_19kkzz5",
-                                                     "text":  "모든것을 갖춤",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -670,
-                                                     "y":  739
-                                                 },
-                                   "n_wkpx1vy":  {
-                                                     "id":  "n_wkpx1vy",
-                                                     "parentId":  "n_5hvdf85",
-                                                     "text":  "신명기 2:7",
-                                                     "color":  "#059669",
-                                                     "memo":  "네 하나님 여호와가 너의 하는 모든 일에 네게 복을 주고 네가 이 큰 광야에 두루 행함을 알고 네 하나님 여호와가 이 사십 년 동안을 너와 함께 하였으므로 네게 부족함이 없었느니라 하셨다 하라 하시기로",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  13,
-                                                                        "dy":  29
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -303,
-                                                     "y":  1149
-                                                 },
-                                   "n_yzv1r4q":  {
-                                                     "id":  "n_yzv1r4q",
-                                                     "parentId":  "n_csr13la",
-                                                     "text":  "새 항목",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  470,
-                                                     "y":  41
-                                                 },
-                                   "n_owwl963":  {
-                                                     "id":  "n_owwl963",
-                                                     "parentId":  "n_eepqa4r",
-                                                     "text":  "새 아이디어",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  115,
-                                                                        "dy":  -32
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  610,
-                                                     "y":  31
-                                                 }
-                               },
-                     "folderId":  "f_1796527131364_2c1"
-                 },
-                 {
-                     "id":  "m_1797039635487",
-                     "title":  "새 마인드맵 2",
-                     "layout":  "radial",
-                     "rootId":  "n_zjozou2",
-                     "nodes":  {
-                                   "n_zjozou2":  {
-                                                     "id":  "n_zjozou2",
-                                                     "parentId":  null,
-                                                     "text":  "새 마인드맵 2",
-                                                     "color":  "#2563eb",
-                                                     "memo":  "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  125,
-                                                                        "dy":  -36
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_kctd9u0",
-                                                                      "n_y6p3kjn",
-                                                                      "n_v8d6fx2"
-                                                                  ],
-                                                     "x":  0,
-                                                     "y":  0
-                                                 },
-                                   "n_kctd9u0":  {
-                                                     "id":  "n_kctd9u0",
-                                                     "parentId":  "n_zjozou2",
-                                                     "text":  "핵심 아이디어 1",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  110,
-                                                                        "dy":  -30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  185,
-                                                     "y":  -34
-                                                 },
-                                   "n_y6p3kjn":  {
-                                                     "id":  "n_y6p3kjn",
-                                                     "parentId":  "n_zjozou2",
-                                                     "text":  "실행 계획",
-                                                     "color":  "#ea580c",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  110,
-                                                                        "dy":  -30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -185,
-                                                     "y":  0
-                                                 },
-                                   "n_v8d6fx2":  {
-                                                     "id":  "n_v8d6fx2",
-                                                     "parentId":  "n_zjozou2",
-                                                     "text":  "참고 자료",
-                                                     "color":  "#7c3aed",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  110,
-                                                                        "dy":  -30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  185,
-                                                     "y":  34
-                                                 }
-                               },
-                     "folderId":  "f_1796527131364_2c1"
-                 },
-                 {
-                     "id":  "m_1797045079834",
-                     "title":  "소방",
-                     "layout":  "radial",
-                     "rootId":  "n_nucu4by",
-                     "nodes":  {
-                                   "n_nucu4by":  {
-                                                     "id":  "n_nucu4by",
-                                                     "parentId":  null,
-                                                     "text":  "소방",
-                                                     "color":  "#2563eb",
-                                                     "memo":  "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
-                                                     "photo":  null,
-                                                     "memoOpen":  true,
-                                                     "memoOffset":  {
-                                                                        "dx":  2,
-                                                                        "dy":  82
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-                                                                      "n_unfnwp0",
-                                                                      "n_rb21wt9",
-                                                                      "n_u34pje2"
-                                                                  ],
-                                                     "x":  0,
-                                                     "y":  0,
-                                                     "oppose":  false,
-                                                     "memoHtml":  "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
-                                                 },
-                                   "n_unfnwp0":  {
-                                                     "id":  "n_unfnwp0",
-                                                     "parentId":  "n_nucu4by",
-                                                     "text":  "핵심 아이디어 1",
-                                                     "color":  "#059669",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  110,
-                                                                        "dy":  -30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  185,
-                                                     "y":  -34
-                                                 },
-                                   "n_rb21wt9":  {
-                                                     "id":  "n_rb21wt9",
-                                                     "parentId":  "n_nucu4by",
-                                                     "text":  "실행 계획",
-                                                     "color":  "#ea580c",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  110,
-                                                                        "dy":  -30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  -185,
-                                                     "y":  0
-                                                 },
-                                   "n_u34pje2":  {
-                                                     "id":  "n_u34pje2",
-                                                     "parentId":  "n_nucu4by",
-                                                     "text":  "참고 자료",
-                                                     "color":  "#7c3aed",
-                                                     "memo":  "",
-                                                     "photo":  null,
-                                                     "memoOpen":  false,
-                                                     "memoOffset":  {
-                                                                        "dx":  110,
-                                                                        "dy":  -30
-                                                                    },
-                                                     "collapsed":  false,
-                                                     "children":  [
-
-                                                                  ],
-                                                     "x":  185,
-                                                     "y":  34
-                                                 }
-                               },
-                     "folderId":  "f_1797045126615_bc7"
-                 }
-             ],
-    "activeMapId":  "m_1797045079834",
-    "folders":  [
-                    {
-                        "id":  "f_1796527131364_2c1",
-                        "name":  "주일말씀",
-                        "parentId":  null
-                    },
-                    {
-                        "id":  "f_1797045126615_bc7",
-                        "name":  "소방",
-                        "parentId":  null
-                    }
-                ],
-    "files":  [
-
-              ],
-    "updatedAt":  1797048465849
+  "maps": [
+    {
+      "id": "m_1797048281987",
+      "title": "나의 마인드맵",
+      "layout": "radial",
+      "rootId": "n_m9cpnfj",
+      "nodes": {
+        "n_m9cpnfj": {
+          "id": "n_m9cpnfj",
+          "parentId": null,
+          "text": "나의 마인드맵",
+          "color": "#2563eb",
+          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 125,
+            "dy": -36
+          },
+          "collapsed": false,
+          "children": [
+            "n_nvbygf8",
+            "n_wh4om0k",
+            "n_ugbsi8i"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "n_nvbygf8": {
+          "id": "n_nvbygf8",
+          "parentId": "n_m9cpnfj",
+          "text": "핵심 아이디어 1",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 185,
+          "y": -34
+        },
+        "n_wh4om0k": {
+          "id": "n_wh4om0k",
+          "parentId": "n_m9cpnfj",
+          "text": "실행 계획",
+          "color": "#ea580c",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -185,
+          "y": 0
+        },
+        "n_ugbsi8i": {
+          "id": "n_ugbsi8i",
+          "parentId": "n_m9cpnfj",
+          "text": "참고 자료",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 185,
+          "y": 34
+        }
+      },
+      "folderId": null
+    }
+  ],
+  "activeMapId": "m_1797048281987",
+  "folders": [],
+  "files": [],
+  "updatedAt": 1797048345200
 }
