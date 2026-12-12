@@ -271,6 +271,22 @@
     pointer-events: none;
   }
 
+  .oppose-badge {
+    position: absolute;
+    top: -10px;
+    left: -8px;
+    background: #ef4444;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 1px 6px;
+    border-radius: 999px;
+    border: 1.5px solid #ffffff;
+    box-shadow: var(--shadow-sm);
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
   .collapse-badge {
     position: absolute;
     bottom: -10px;
@@ -1328,6 +1344,10 @@
 
       <label class="field-label">가지 색상</label>
       <div class="color-row" id="color-palette"></div>
+      <label style="display:inline-flex; align-items:center; gap:6px; margin-top:10px; padding:6px 10px; border-radius:10px; border:1px solid #fecaca; background:#fef2f2; color:#dc2626; font-size:12.5px; font-weight:700; cursor:pointer;">
+        <input type="checkbox" id="input-node-oppose" style="width:15px; height:15px; accent-color:#dc2626;" />
+        <span>반대 표시</span>
+      </label>
 
       <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px; margin-bottom:6px;">
         <label class="field-label" for="input-node-memo" style="margin:0;">상세 메모 (말풍선 표시)</label>
@@ -1925,6 +1945,13 @@
       textSpan.textContent = node.text;
       el.appendChild(textSpan);
 
+      if (node.oppose) {
+        var oppBadge = document.createElement('div');
+        oppBadge.className = 'oppose-badge';
+        oppBadge.textContent = '반대';
+        el.appendChild(oppBadge);
+      }
+
       if (node.collapsed && node.children.length > 0) {
         var cnt = countDescendants(map, nid);
         var badge = document.createElement('div');
@@ -2483,6 +2510,7 @@
   var editDragOffset = { x: 0, y: 0 };
   var inputNodeText = document.getElementById('input-node-text');
   var inputNodeMemo = document.getElementById('input-node-memo');
+  var inputNodeOppose = document.getElementById('input-node-oppose');
   var colorPalette = document.getElementById('color-palette');
   var photoPreviewWrap = document.getElementById('photo-preview-wrap');
   var photoPreviewImg = document.getElementById('photo-preview-img');
@@ -2610,6 +2638,7 @@
     inputNodeMemo.innerHTML = node.memoHtml
       ? sanitizeMemoHtml(node.memoHtml)
       : escapeHtml(node.memo || '').replace(/\n/g, '<br>');
+    inputNodeOppose.checked = !!node.oppose;
     selectedColor = node.color || COLORS[0];
     tempPhotoData = node.photo || null;
 
@@ -2945,6 +2974,7 @@
       map.title = newText;
     }
     node.color = selectedColor;
+    node.oppose = !!inputNodeOppose.checked;
     node.memo = newMemo;
     node.memoHtml = newMemoHtml;
     node.photo = tempPhotoData;
@@ -4359,7 +4389,7 @@
       var n = it.node;
       var indent = Math.min(it.depth * 18, 90);
       var fontSize = it.depth === 0 ? '15.5px' : (it.depth === 1 ? '14px' : '13px');
-      var labelPrefix = it.num ? (it.num + '. ') : '[중심 주제] ';
+      var labelPrefix = (it.num ? (it.num + '. ') : '[중심 주제] ') + (n.oppose ? '[반대] ' : '');
 
       html += '<div class="pdf-outline-item" style="margin-left:' + indent + 'px;">';
       html += '<div class="pdf-outline-head" style="font-size:' + fontSize + ';">';
