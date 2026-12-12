@@ -800,8 +800,8 @@
         "n_6q78nhe": {
           "id": "n_6q78nhe",
           "parentId": "n_gflz7ob",
-          "text": "새 항목",
-          "color": "#059669",
+          "text": "임원들 역할",
+          "color": "#dc2626",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -812,7 +812,9 @@
           "collapsed": false,
           "children": [],
           "x": -122,
-          "y": -82
+          "y": -82,
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -832,5 +834,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072753698
+  "updatedAt": 1797072769332
 }
