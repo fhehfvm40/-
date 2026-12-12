@@ -806,10 +806,10 @@
           "color": "#059669",
           "memo": "감당할만큼 ( 맡겨주신만큼)",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
-            "dx": 98,
-            "dy": 98
+            "dx": -7,
+            "dy": 163
           },
           "collapsed": false,
           "children": [],
@@ -832,8 +832,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -98,
-          "y": 38,
+          "x": -24,
+          "y": 95,
           "oppose": false,
           "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
         }
@@ -855,5 +855,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072913675
+  "updatedAt": 1797072918445
 }
