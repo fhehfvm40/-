@@ -648,18 +648,18 @@
     },
     {
       "id": "m_1797045079834",
-      "title": "새 마인드맵 3",
+      "title": "소방",
       "layout": "radial",
       "rootId": "n_nucu4by",
       "nodes": {
         "n_nucu4by": {
           "id": "n_nucu4by",
           "parentId": null,
-          "text": "새 마인드맵 3",
+          "text": "소방",
           "color": "#2563eb",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -671,7 +671,9 @@
             "n_u34pje2"
           ],
           "x": 0,
-          "y": 0
+          "y": 0,
+          "oppose": false,
+          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
         },
         "n_unfnwp0": {
           "id": "n_unfnwp0",
@@ -737,5 +739,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797045079834
+  "updatedAt": 1797045102386
 }
