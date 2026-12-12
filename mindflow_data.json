@@ -761,19 +761,19 @@
           "parentId": "n_o9gqsjb",
           "text": "출애굽기 18:18-20절",
           "color": "#059669",
-          "memo": "",
+          "memo": "상황 : 이스라엘의 불만",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 110,
-            "dy": -30
+            "dx": 108,
+            "dy": -75
           },
           "collapsed": false,
           "children": [],
           "x": -121,
           "y": -78,
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "상황 : 이스라엘의 불만"
         }
       },
       "folderId": null
@@ -793,5 +793,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072256151
+  "updatedAt": 1797072283457
 }
