@@ -732,7 +732,7 @@
     {
       "id": "m_1797071925364",
       "title": "새 마인드맵 4",
-      "layout": "radial",
+      "layout": "free",
       "rootId": "n_o9gqsjb",
       "nodes": {
         "n_o9gqsjb": {
@@ -753,8 +753,8 @@
             "n_8k5nswz",
             "n_pg9lr6t"
           ],
-          "x": 0,
-          "y": 0
+          "x": -119,
+          "y": 131
         },
         "n_s4nh9t9": {
           "id": "n_s4nh9t9",
@@ -770,8 +770,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": -34,
+          "x": 41,
+          "y": -36,
           "oppose": false,
           "memoHtml": ""
         },
@@ -789,8 +789,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -185,
-          "y": 0
+          "x": -304,
+          "y": 131
         },
         "n_pg9lr6t": {
           "id": "n_pg9lr6t",
@@ -806,8 +806,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": 34
+          "x": 66,
+          "y": 165
         }
       },
       "folderId": null
@@ -827,5 +827,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072097039
+  "updatedAt": 1797072124912
 }
