@@ -528,18 +528,18 @@
     },
     {
       "id": "m_1797039635487",
-      "title": "새 마인드맵 2",
+      "title": "소방",
       "layout": "radial",
       "rootId": "n_zjozou2",
       "nodes": {
         "n_zjozou2": {
           "id": "n_zjozou2",
           "parentId": null,
-          "text": "새 마인드맵 2",
+          "text": "소방",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "ㅋㅋㅋㅋㅋㅋ",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -551,7 +551,8 @@
             "n_v8d6fx2"
           ],
           "x": 0,
-          "y": 0
+          "y": 0,
+          "memoHtml": "ㅋㅋㅋㅋㅋㅋ"
         },
         "n_kctd9u0": {
           "id": "n_kctd9u0",
@@ -608,7 +609,7 @@
       "folderId": "f_1796527131364_2c1"
     }
   ],
-  "activeMapId": "m_1796222566040",
+  "activeMapId": "m_1797039635487",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
@@ -617,5 +618,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797044411507
+  "updatedAt": 1797044443568
 }
