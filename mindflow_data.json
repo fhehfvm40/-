@@ -770,7 +770,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_6q78nhe"
+            "n_6q78nhe",
+            "n_xce72dd"
           ],
           "x": -97,
           "y": -152,
@@ -816,6 +817,23 @@
           "y": -32,
           "oppose": false,
           "memoHtml": "감당할만큼 ( 맡겨주신만큼) "
+        },
+        "n_xce72dd": {
+          "id": "n_xce72dd",
+          "parentId": "n_s4nh9t9",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -98,
+          "y": 38
         }
       },
       "folderId": null
@@ -835,5 +853,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797072808166
+  "updatedAt": 1797072811244
 }
