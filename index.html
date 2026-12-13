@@ -4641,34 +4641,35 @@
     bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--text-sub); font-size:13px;">말씀을 불러오는 중입니다...</div>';
 
     if (isLocalPcMode) {
-      fetch('/api/bible?book=' + book.nr + '&chap=' + chap)
-        .then(function(res) {
-          if (!res.ok) throw new Error('로컬 성경 데이터 없음');
-          return res.json();
-        })
-        .then(function(data) {
-          var verses = data.verses || [];
+      ensureBibleFullLoaded().then(function(allData) {
+        if (allData && allData[book.nr] && allData[book.nr][chap]) {
+          var verses = allData[book.nr][chap].map(function(txt, idx) {
+            return { verse: idx + 1, text: txt };
+          });
           bibleCache[cacheKey] = verses;
           bibleStatus.style.color = 'var(--text-sub)';
           bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절 · 오프라인)';
           renderBibleVerses(book, chap, verses, hlStart, hlEnd);
-        })
-        .catch(function() {
-          fetch('https://api.getbible.net/v2/korean/' + book.nr + '/' + chap + '.json')
-            .then(function(res) { return res.json(); })
-            .then(function(data) {
-              var verses = data.verses || [];
-              bibleCache[cacheKey] = verses;
-              bibleStatus.style.color = 'var(--text-sub)';
-              bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절)';
-              renderBibleVerses(book, chap, verses, hlStart, hlEnd);
-            })
-            .catch(function(err) {
-              bibleStatus.style.color = 'var(--danger)';
-              bibleStatus.textContent = '불러오기 오류: ' + err.message;
-              bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--danger); font-size:13px;">성경 본문을 불러오지 못했습니다.</div>';
-            });
-        });
+          return;
+        }
+        return fetch('/api/bible?book=' + book.nr + '&chap=' + chap)
+          .then(function(res) {
+            if (!res.ok) throw new Error('로컬 성경 데이터 없음');
+            return res.json();
+          })
+          .then(function(data) {
+            var verses = data.verses || [];
+            bibleCache[cacheKey] = verses;
+            bibleStatus.style.color = 'var(--text-sub)';
+            bibleStatus.textContent = book.name + ' ' + chap + '장 (' + verses.length + '절 · 오프라인)';
+            renderBibleVerses(book, chap, verses, hlStart, hlEnd);
+          })
+          .catch(function(err) {
+            bibleStatus.style.color = 'var(--danger)';
+            bibleStatus.textContent = '오프라인 성경 불러오기 오류: ' + err.message;
+            bibleVersesBox.innerHTML = '<div style="padding:20px; text-align:center; color:var(--danger); font-size:13px;">성경 본문을 불러오지 못했습니다.</div>';
+          });
+      });
       return;
     }
 
