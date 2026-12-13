@@ -1776,6 +1776,51 @@
   var isLocalPcMode = (location.hostname === '127.0.0.1' && (location.port === '18888' || location.port === '18889' || location.port === '18890'));
   var ghAutoSaveTimer = null;
 
+  function storeDbPut(dataObj) {
+    if (!window.indexedDB || !dataObj) return;
+    try {
+      var req = indexedDB.open('mindflow_store_db', 1);
+      req.onupgradeneeded = function(e) {
+        var db = e.target.result;
+        if (!db.objectStoreNames.contains('data')) db.createObjectStore('data');
+      };
+      req.onsuccess = function(e) {
+        try {
+          var db = e.target.result;
+          var tx = db.transaction('data', 'readwrite');
+          tx.objectStore('data').put(dataObj, 'main');
+        } catch (err) {}
+      };
+    } catch (err) {}
+  }
+
+  function storeDbGet() {
+    return new Promise(function(resolve) {
+      if (!window.indexedDB) { resolve(null); return; }
+      try {
+        var req = indexedDB.open('mindflow_store_db', 1);
+        req.onupgradeneeded = function(e) {
+          var db = e.target.result;
+          if (!db.objectStoreNames.contains('data')) db.createObjectStore('data');
+        };
+        req.onsuccess = function(e) {
+          try {
+            var db = e.target.result;
+            var tx = db.transaction('data', 'readonly');
+            var getReq = tx.objectStore('data').get('main');
+            getReq.onsuccess = function() { resolve(getReq.result || null); };
+            getReq.onerror = function() { resolve(null); };
+          } catch (err) { resolve(null); }
+        };
+        req.onerror = function() { resolve(null); };
+      } catch (err) { resolve(null); }
+    });
+  }
+
+  if (navigator.storage && navigator.storage.persist) {
+    navigator.storage.persist().catch(function() {});
+  }
+
   function saveStore(skipAutoSync) {
     store.updatedAt = Date.now();
     var jsonStr = JSON.stringify(store);
@@ -1787,11 +1832,8 @@
       }).catch(function() {});
       try { localStorage.setItem(STORAGE_KEY, jsonStr); } catch (e) {}
     } else {
-      try {
-        localStorage.setItem(STORAGE_KEY, jsonStr);
-      } catch (e) {
-        alert('저장 공간이 부족합니다. 불필요한 사진 메모를 줄여주세요.');
-      }
+      storeDbPut(store);
+      try { localStorage.setItem(STORAGE_KEY, jsonStr); } catch (e) {}
     }
     if (!skipAutoSync && typeof scheduleGhAutoSave === 'function') {
       scheduleGhAutoSave();
@@ -1805,6 +1847,24 @@
     for (var i = 0; i < store.maps.length; i++) {
       if (typeof store.maps[i].folderId === 'undefined') store.maps[i].folderId = null;
     }
+  }
+
+  function syncFromIndexedDb() {
+    if (isLocalPcMode) return;
+    storeDbGet().then(function(dbStore) {
+      if (dbStore && Array.isArray(dbStore.maps) && dbStore.maps.length > 0) {
+        var curTs = store.updatedAt || 0;
+        var dbTs = dbStore.updatedAt || 0;
+        if (dbTs > curTs || (store.maps.length <= 1 && dbStore.maps.length > 1)) {
+          store = dbStore;
+          if (!getActiveMap()) store.activeMapId = store.maps[0].id;
+          ensureArchiveStructure();
+          selectedNodeId = getActiveMap().rootId;
+          render();
+          fitToScreen();
+        }
+      }
+    });
   }
 
   function loadStore() {
@@ -1831,6 +1891,7 @@
           store = parsed;
           ensureArchiveStructure();
           if (isLocalPcMode) saveStore();
+          else syncFromIndexedDb();
           return;
         }
       }
@@ -1838,7 +1899,8 @@
     var def = createDefaultMap('나의 마인드맵');
     def.folderId = null;
     store = { maps: [def], activeMapId: def.id, folders: [], files: [] };
-    saveStore();
+    saveStore(true);
+    syncFromIndexedDb();
   }
 
   function pushHistory() {
@@ -3879,9 +3941,6 @@
     var remaining = files.length;
     for (var i = 0; i < files.length; i++) {
       (function(file) {
-        if (!isLocalPcMode && file.size > 3 * 1024 * 1024) {
-          alert('"' + file.name + '" 파일이 3MB를 초과합니다. 브라우저 저장 공간 제한으로 인해 3MB 이하 파일만 보관을 권장합니다.');
-        }
         var reader = new FileReader();
         reader.onload = function(ev) {
           store.files.push({
