@@ -610,14 +610,14 @@
     },
     {
       "id": "m_1797125705993",
-      "title": "12/13  주일말씀",
+      "title": "주일말씀 12/13 (전신갑주)",
       "layout": "free",
       "rootId": "n_ngkayzi",
       "nodes": {
         "n_ngkayzi": {
           "id": "n_ngkayzi",
           "parentId": null,
-          "text": "12/13  주일말씀",
+          "text": "주일말씀 12/13 (전신갑주)",
           "color": "#2563eb",
           "memo": "",
           "photo": null,
@@ -980,5 +980,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797138617270
+  "updatedAt": 1797138641886
 }
