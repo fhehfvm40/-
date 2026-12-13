@@ -371,8 +371,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 70,
-            "dy": -32
+            "dx": -161,
+            "dy": -23
           },
           "collapsed": false,
           "children": [],
@@ -388,8 +388,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 57,
-            "dy": -19
+            "dx": -117,
+            "dy": -3
           },
           "collapsed": false,
           "children": [],
@@ -448,8 +448,8 @@
           "children": [
             "n_19kkzz5"
           ],
-          "x": -598,
-          "y": 619
+          "x": -520,
+          "y": 692
         },
         "n_19kkzz5": {
           "id": "n_19kkzz5",
@@ -467,8 +467,8 @@
           "children": [
             "n_575qn1r"
           ],
-          "x": -527,
-          "y": 744
+          "x": -449,
+          "y": 817
         },
         "n_3zd78jn": {
           "id": "n_3zd78jn",
@@ -503,8 +503,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -670,
-          "y": 739
+          "x": -592,
+          "y": 812
         },
         "n_wkpx1vy": {
           "id": "n_wkpx1vy",
@@ -966,7 +966,7 @@
       "folderId": "f_1796527131364_2c1"
     }
   ],
-  "activeMapId": "m_1797125705993",
+  "activeMapId": "m_1796222566040",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
@@ -980,5 +980,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797138641886
+  "updatedAt": 1797138676971
 }
