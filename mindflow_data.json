@@ -121,8 +121,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 351,
-          "y": -115
+          "x": 281,
+          "y": -87
         },
         "n_1dmd4ot": {
           "id": "n_1dmd4ot",
@@ -141,8 +141,8 @@
             "n_39sb2gs",
             "n_csr13la"
           ],
-          "x": 219,
-          "y": -94
+          "x": 149,
+          "y": -66
         },
         "n_eepqa4r": {
           "id": "n_eepqa4r",
@@ -157,11 +157,9 @@
             "dy": 38
           },
           "collapsed": false,
-          "children": [
-            "n_owwl963"
-          ],
-          "x": 470,
-          "y": -29
+          "children": [],
+          "x": 400,
+          "y": -1
         },
         "n_csr13la": {
           "id": "n_csr13la",
@@ -177,11 +175,10 @@
           },
           "collapsed": false,
           "children": [
-            "n_eepqa4r",
-            "n_yzv1r4q"
+            "n_eepqa4r"
           ],
-          "x": 350,
-          "y": -25
+          "x": 280,
+          "y": 3
         },
         "n_51uvtwf": {
           "id": "n_51uvtwf",
@@ -190,19 +187,17 @@
           "color": "#ea580c",
           "memo": "곁길로 인도",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
-            "dx": 57,
-            "dy": 97
+            "dx": 67,
+            "dy": 16
           },
           "collapsed": false,
           "children": [
             "n_ptif2lg"
           ],
-          "x": -25,
-          "y": -89,
-          "oppose": true,
-          "memoHtml": "곁길로 인도"
+          "x": -20,
+          "y": -103
         },
         "n_ptif2lg": {
           "id": "n_ptif2lg",
@@ -218,8 +213,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -17,
-          "y": 11
+          "x": -22,
+          "y": 13
         },
         "n_rstfqgm": {
           "id": "n_rstfqgm",
@@ -303,8 +298,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 65,
-            "dy": -3
+            "dx": 115,
+            "dy": -32
           },
           "collapsed": false,
           "children": [],
@@ -320,8 +315,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 62,
-            "dy": -15
+            "dx": 115,
+            "dy": -32
           },
           "collapsed": false,
           "children": [],
@@ -527,58 +522,24 @@
           "children": [],
           "x": -303,
           "y": 1149
-        },
-        "n_yzv1r4q": {
-          "id": "n_yzv1r4q",
-          "parentId": "n_csr13la",
-          "text": "새 항목",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 470,
-          "y": 41
-        },
-        "n_owwl963": {
-          "id": "n_owwl963",
-          "parentId": "n_eepqa4r",
-          "text": "새 아이디어",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 610,
-          "y": 31
         }
       },
       "folderId": "f_1796527131364_2c1"
     },
     {
       "id": "m_1797039635487",
-      "title": "새 마인드맵 2",
+      "title": "소방",
       "layout": "radial",
       "rootId": "n_zjozou2",
       "nodes": {
         "n_zjozou2": {
           "id": "n_zjozou2",
           "parentId": null,
-          "text": "새 마인드맵 2",
+          "text": "소방",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "ㅋㅋㅋㅋㅋㅋ",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -590,7 +551,8 @@
             "n_v8d6fx2"
           ],
           "x": 0,
-          "y": 0
+          "y": 0,
+          "memoHtml": "ㅋㅋㅋㅋㅋㅋ"
         },
         "n_kctd9u0": {
           "id": "n_kctd9u0",
@@ -647,239 +609,371 @@
       "folderId": "f_1796527131364_2c1"
     },
     {
-      "id": "m_1797045079834",
-      "title": "소방",
-      "layout": "radial",
-      "rootId": "n_nucu4by",
+      "id": "m_1797125705993",
+      "title": "12/13  주일말씀",
+      "layout": "free",
+      "rootId": "n_ngkayzi",
       "nodes": {
-        "n_nucu4by": {
-          "id": "n_nucu4by",
+        "n_ngkayzi": {
+          "id": "n_ngkayzi",
           "parentId": null,
-          "text": "소방",
+          "text": "12/13  주일말씀",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
-            "dx": 2,
-            "dy": 82
+            "dx": 79,
+            "dy": 70
           },
           "collapsed": false,
           "children": [
-            "n_unfnwp0",
-            "n_rb21wt9",
-            "n_u34pje2"
+            "n_lh3ve6j"
           ],
-          "x": 0,
-          "y": 0,
+          "x": -249,
+          "y": -2,
           "oppose": false,
-          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
+          "memoHtml": ""
         },
-        "n_unfnwp0": {
-          "id": "n_unfnwp0",
-          "parentId": "n_nucu4by",
-          "text": "핵심 아이디어 1",
-          "color": "#059669",
-          "memo": "",
+        "n_lh3ve6j": {
+          "id": "n_lh3ve6j",
+          "parentId": "n_ngkayzi",
+          "text": "구원'교회 (에배소서)",
+          "color": "#7c3aed",
+          "memo": "엡 6:10",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -284,
+            "dy": -83
+          },
+          "collapsed": false,
+          "children": [
+            "n_3bn5b3a",
+            "n_54lgz6d"
+          ],
+          "x": -97,
+          "y": -59,
+          "oppose": false,
+          "memoHtml": "엡 6:10"
+        },
+        "n_3bn5b3a": {
+          "id": "n_3bn5b3a",
+          "parentId": "n_lh3ve6j",
+          "text": "교회는 하나라",
+          "color": "#7c3aed",
+          "memo": "1장~3장",
           "photo": null,
           "memoOpen": false,
           "memoOffset": {
-            "dx": 110,
-            "dy": -30
+            "dx": 45,
+            "dy": -115
           },
           "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": -34
+          "x": 46,
+          "y": -120,
+          "oppose": false,
+          "memoHtml": "1장~3장"
         },
-        "n_rb21wt9": {
-          "id": "n_rb21wt9",
-          "parentId": "n_nucu4by",
-          "text": "실행 계획",
-          "color": "#ea580c",
-          "memo": "",
+        "n_54lgz6d": {
+          "id": "n_54lgz6d",
+          "parentId": "n_lh3ve6j",
+          "text": "힘써 지키라",
+          "color": "#7c3aed",
+          "memo": "4장~6장",
           "photo": null,
           "memoOpen": false,
           "memoOffset": {
-            "dx": 110,
-            "dy": -30
+            "dx": -103,
+            "dy": 47
           },
           "collapsed": false,
-          "children": [],
-          "x": -185,
-          "y": 0
+          "children": [
+            "n_s43gn3e"
+          ],
+          "x": 43,
+          "y": -8,
+          "oppose": false,
+          "memoHtml": "4장~6장"
         },
-        "n_u34pje2": {
-          "id": "n_u34pje2",
-          "parentId": "n_nucu4by",
-          "text": "참고 자료",
+        "n_s43gn3e": {
+          "id": "n_s43gn3e",
+          "parentId": "n_54lgz6d",
+          "text": "신앙생활 전쟁",
           "color": "#7c3aed",
           "memo": "",
           "photo": null,
           "memoOpen": false,
           "memoOffset": {
-            "dx": 110,
-            "dy": -30
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_9sg2hqz",
+            "n_gdpio5t"
+          ],
+          "x": 202,
+          "y": -4,
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_9sg2hqz": {
+          "id": "n_9sg2hqz",
+          "parentId": "n_s43gn3e",
+          "text": "사단, 마귀",
+          "color": "#7c3aed",
+          "memo": "주적은 사람이 아니다 (마귀 온천하 꾀함)",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": -210,
+            "dy": 86
+          },
+          "collapsed": false,
+          "children": [
+            "n_eb5kzr4",
+            "n_otqru8z",
+            "n_5jpiltj"
+          ],
+          "x": 323,
+          "y": -2,
+          "oppose": false,
+          "memoHtml": "주적은 사람이 아니다 (마귀 온천하 꾀함)"
+        },
+        "n_eb5kzr4": {
+          "id": "n_eb5kzr4",
+          "parentId": "n_9sg2hqz",
+          "text": "틈을 타다",
+          "color": "#7c3aed",
+          "memo": "성도교회의 틈\n 성도들간의 틈",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -38,
+            "dy": -156
           },
           "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": 34
-        }
-      },
-      "folderId": "f_1797045126615_bc7"
-    },
-    {
-      "id": "m_1797071925364",
-      "title": "12/12임원 모임( 정동규pa)",
-      "layout": "free",
-      "rootId": "n_o9gqsjb",
-      "nodes": {
-        "n_o9gqsjb": {
-          "id": "n_o9gqsjb",
-          "parentId": null,
-          "text": "12/12임원 모임( 정동규pa)",
+          "x": 478,
+          "y": -69,
+          "oppose": false,
+          "memoHtml": "성도교회의 틈<br> 성도들간의 틈"
+        },
+        "n_otqru8z": {
+          "id": "n_otqru8z",
+          "parentId": "n_9sg2hqz",
+          "text": "부지런하다",
+          "color": "#7c3aed",
+          "memo": "두루 돌아다님",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -48,
+            "dy": 36
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 487,
+          "y": 1,
+          "oppose": false,
+          "memoHtml": "두루 돌아다님"
+        },
+        "n_5jpiltj": {
+          "id": "n_5jpiltj",
+          "parentId": "n_9sg2hqz",
+          "text": "마귀 궤계",
+          "color": "#7c3aed",
+          "memo": "참소하는자 \n영혼 노략질",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 70,
+            "dy": -24
+          },
+          "collapsed": false,
+          "children": [
+            "n_r47bnof",
+            "n_5khmqlk"
+          ],
+          "x": 330,
+          "y": 195,
+          "oppose": false,
+          "memoHtml": "참소하는자 <br>영혼 노략질"
+        },
+        "n_r47bnof": {
+          "id": "n_r47bnof",
+          "parentId": "n_5jpiltj",
+          "text": "최초사람(하와)",
+          "color": "#7c3aed",
+          "memo": "하와의 틈- 아담(인정)",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 75,
+            "dy": -25
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 462,
+          "y": 195,
+          "oppose": false,
+          "memoHtml": "하와의 틈- 아담(인정)"
+        },
+        "n_5khmqlk": {
+          "id": "n_5khmqlk",
+          "parentId": "n_5jpiltj",
+          "text": "고린도교회",
+          "color": "#475569",
+          "memo": "고린도후시2:10절 \n\n용서 (사랑) \n용서 ⅹ마귀의 밥 \n마음을 지켜야 한다\n엡4:32",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 76,
+            "dy": -13
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 461,
+          "y": 319,
+          "oppose": false,
+          "memoHtml": "고린도후시2:10절 <br><br><span style=\"color:rgb(219, 39, 119);\">용서 </span>(사랑) <br>용서 ⅹ마귀의 밥 <br>마음을 지켜야 한다<br><span style=\"color:rgb(37, 99, 235);\">엡4:32</span>"
+        },
+        "n_gdpio5t": {
+          "id": "n_gdpio5t",
+          "parentId": "n_s43gn3e",
+          "text": "전신갑주(잠7:21)",
+          "color": "#475569",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_xqn4c6h",
+            "n_3ihoi7a",
+            "n_goko1aa"
+          ],
+          "x": 34,
+          "y": 143,
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_xqn4c6h": {
+          "id": "n_xqn4c6h",
+          "parentId": "n_gdpio5t",
+          "text": "환경조심해야함",
+          "color": "#475569",
+          "memo": "피해야 한다 \n다윗(유부남)-환경ⅹ //요셉-피했다",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -179,
+            "dy": -152
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -128,
+          "y": 261,
+          "oppose": false,
+          "memoHtml": "피해야 한다 <br>다윗(유부남)-환경ⅹ //요셉-피했다"
+        },
+        "n_3ihoi7a": {
+          "id": "n_3ihoi7a",
+          "parentId": "n_gdpio5t",
+          "text": "무리에 있어야함// 혼자x",
+          "color": "#475569",
+          "memo": "딤후2:22\n함께 연합(교제)",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -155,
+            "dy": 79
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 32,
+          "y": 265,
+          "oppose": false,
+          "memoHtml": "딤후2:22<br>함께 연합(교제)"
+        },
+        "n_goko1aa": {
+          "id": "n_goko1aa",
+          "parentId": "n_gdpio5t",
+          "text": "엡6:14~16",
+          "color": "#475569",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_721s2ex"
+          ],
+          "x": 193,
+          "y": 255,
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_721s2ex": {
+          "id": "n_721s2ex",
+          "parentId": "n_goko1aa",
+          "text": "하나님의 말씀-공방",
+          "color": "#dc2626",
+          "memo": "6가지x  = 하나의 말씀\n\n\n예수님-말씀으로 무장",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 48,
+            "dy": 57
+          },
+          "collapsed": false,
+          "children": [
+            "n_s1xqq74"
+          ],
+          "x": 195,
+          "y": 384,
+          "oppose": false,
+          "memoHtml": "6가지x  = 하나의 말씀<br><br><span style=\"color:rgb(220, 38, 38);\">예수님-말씀으로 무장</span>"
+        },
+        "n_s1xqq74": {
+          "id": "n_s1xqq74",
+          "parentId": "n_721s2ex",
+          "text": "말씀-실천,순종",
           "color": "#2563eb",
           "memo": "",
           "photo": null,
           "memoOpen": false,
           "memoOffset": {
-            "dx": 125,
-            "dy": -36
-          },
-          "collapsed": false,
-          "children": [
-            "n_gflz7ob"
-          ],
-          "x": -232,
-          "y": 88,
-          "oppose": false,
-          "memoHtml": ""
-        },
-        "n_s4nh9t9": {
-          "id": "n_s4nh9t9",
-          "parentId": "n_gflz7ob",
-          "text": "출애굽기 18:18-20절",
-          "color": "#059669",
-          "memo": "상황 : 이드로의 제안\n백성들 앞에 세움(1000/ 500/ 100/10부장)",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 70,
-            "dy": -139
-          },
-          "collapsed": false,
-          "children": [
-            "n_6q78nhe"
-          ],
-          "x": -83,
-          "y": -92,
-          "oppose": false,
-          "memoHtml": "상황 : 이드로의 제안<br>백성들 앞에 세움(1000/ 500/ 100/10부장)"
-        },
-        "n_gflz7ob": {
-          "id": "n_gflz7ob",
-          "parentId": "n_o9gqsjb",
-          "text": "이스라엘 불만",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_s4nh9t9"
-          ],
-          "x": -226,
-          "y": -8,
-          "oppose": false,
-          "memoHtml": ""
-        },
-        "n_6q78nhe": {
-          "id": "n_6q78nhe",
-          "parentId": "n_s4nh9t9",
-          "text": "임원들 역할",
-          "color": "#059669",
-          "memo": "감당할만큼 ( 맡겨주신만큼)",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": -7,
-            "dy": 163
-          },
-          "collapsed": false,
-          "children": [
-            "n_xce72dd",
-            "n_ktskn4p"
-          ],
-          "x": -81,
-          "y": 39,
-          "oppose": false,
-          "memoHtml": "감당할만큼 ( 맡겨주신만큼) "
-        },
-        "n_xce72dd": {
-          "id": "n_xce72dd",
-          "parentId": "n_6q78nhe",
-          "text": "말씀 가르침을 받아야함",
-          "color": "#059669",
-          "memo": "말씀 앞에 배우고 기준을 가지고 행동",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 60,
-            "dy": -52
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 69,
-          "y": 40,
-          "oppose": false,
-          "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">말씀</span> 앞에 배우고 <span style=\"color:rgb(219, 39, 119);\">기준</span>을 가지고 <span style=\"color:rgb(219, 39, 119);\">행동</span>"
-        },
-        "n_ktskn4p": {
-          "id": "n_ktskn4p",
-          "parentId": "n_6q78nhe",
-          "text": "(각 구역) 좋은 모습을 잘 배워야 한다",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
             "dx": 115,
             "dy": -32
           },
           "collapsed": false,
           "children": [],
-          "x": 70,
-          "y": 160,
+          "x": 316,
+          "y": 386,
           "oppose": false,
           "memoHtml": ""
         }
       },
-      "folderId": "f_1797073223005_qeq"
+      "folderId": null
     }
   ],
-  "activeMapId": "m_1797071925364",
+  "activeMapId": "m_1797125705993",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
       "name": "주일말씀",
       "parentId": null
-    },
-    {
-      "id": "f_1797045126615_bc7",
-      "name": "소방",
-      "parentId": null
-    },
-    {
-      "id": "f_1797073223005_qeq",
-      "name": "임원말씀",
-      "parentId": null
     }
   ],
   "files": [],
-  "updatedAt": 1797073798547
+  "updatedAt": 1797131681966
 }
