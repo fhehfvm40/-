@@ -294,6 +294,34 @@
     display: flex;
   }
 
+  .edge-label-pill {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.94);
+    border: 1.5px solid #cbd5e1;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text);
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+    white-space: nowrap;
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    z-index: 3;
+    pointer-events: auto;
+  }
+
+  .edge-label-pill.empty-hint {
+    border-style: dashed;
+    color: var(--text-sub);
+    font-size: 10.5px;
+    font-weight: 600;
+    opacity: 0.85;
+  }
+
   .mm-node.size-sm {
     font-size: 12px;
     padding: 6px 10px;
@@ -1408,6 +1436,11 @@
       </div>
       <input type="text" id="input-node-text" class="text-input" style="margin-top:5px;" placeholder="아이디어를 입력하거나 펜으로 적으세요" />
 
+      <div id="edge-label-field-wrap">
+        <label class="field-label" for="input-node-edge">연결선 글자 (선 위에 표시)</label>
+        <input type="text" id="input-node-edge" class="text-input" placeholder="연결선 위에 표시할 글자 (선택)" />
+      </div>
+
       <div class="pen-pad-wrap" id="pen-pad-wrap">
         <div class="pen-pad-toolbar">
           <div class="pen-colors">
@@ -1982,9 +2015,49 @@
           d = 'M ' + x1 + ' ' + y1 + ' C ' + midX + ' ' + y1 + ', ' + midX + ' ' + y2 + ', ' + x2 + ' ' + y2;
         }
         svgHtml += '<path d="' + d + '" fill="none" stroke="' + (child.color || '#94a3b8') + '" stroke-width="2.5" stroke-linecap="round" opacity="0.85" />';
+        var elPill = nodesLayer.querySelector('[data-edge-label-for="' + child.id + '"]');
+        if (elPill) {
+          elPill.style.left = ((x1 + x2) / 2) + 'px';
+          elPill.style.top = ((y1 + y2) / 2) + 'px';
+        }
       }
     });
     edgesSvg.innerHTML = svgHtml;
+  }
+
+  function renderEdgeLabels(map, visibleIds) {
+    visibleIds.forEach(function(nid) {
+      var node = map.nodes[nid];
+      if (!node || !node.parentId) return;
+      var parent = map.nodes[node.parentId];
+      if (!parent || !visibleIds.has(parent.id) || parent.collapsed) return;
+      var hasLabel = !!(node.edgeLabel && node.edgeLabel.trim());
+      if (!hasLabel && node.id !== selectedNodeId) return;
+
+      var pill = document.createElement('div');
+      pill.className = 'edge-label-pill' + (hasLabel ? '' : ' empty-hint');
+      pill.setAttribute('data-edge-label-for', node.id);
+      pill.style.left = ((parent.x + node.x) / 2) + 'px';
+      pill.style.top = ((parent.y + node.y) / 2) + 'px';
+      if (hasLabel) {
+        pill.style.borderColor = node.color || '#94a3b8';
+        pill.textContent = node.edgeLabel.trim();
+      } else {
+        pill.textContent = '+ 줄 글자';
+      }
+      pill.addEventListener('pointerdown', function(e) { e.stopPropagation(); });
+      pill.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var nextText = prompt('연결선에 표시할 글자를 입력하세요 (비우면 삭제):', node.edgeLabel || '');
+        if (nextText === null) return;
+        pushHistory();
+        node.edgeLabel = nextText.trim();
+        selectedNodeId = node.id;
+        saveStore();
+        render();
+      });
+      nodesLayer.appendChild(pill);
+    });
   }
 
   function getVisibleNodeIds(map) {
@@ -2161,6 +2234,7 @@
       }
     });
 
+    renderEdgeLabels(map, visibleIds);
     applyTransform();
   }
 
@@ -2728,6 +2802,8 @@
   var editPanel = editSheet.querySelector('.sheet-panel');
   var editDragOffset = { x: 0, y: 0 };
   var inputNodeText = document.getElementById('input-node-text');
+  var inputNodeEdge = document.getElementById('input-node-edge');
+  var edgeLabelFieldWrap = document.getElementById('edge-label-field-wrap');
   var inputNodeMemo = document.getElementById('input-node-memo');
   var inputNodeOppose = document.getElementById('input-node-oppose');
   var colorPalette = document.getElementById('color-palette');
@@ -2874,6 +2950,8 @@
     if (!node) return;
 
     inputNodeText.value = node.text;
+    inputNodeEdge.value = node.edgeLabel || '';
+    edgeLabelFieldWrap.style.display = node.id === map.rootId ? 'none' : 'block';
     inputNodeMemo.innerHTML = node.memoHtml
       ? sanitizeMemoHtml(node.memoHtml)
       : escapeHtml(node.memo || '').replace(/\n/g, '<br>');
@@ -3323,6 +3401,7 @@
     var newMemoHtml = newMemo ? sanitizeMemoHtml(inputNodeMemo.innerHTML) : '';
 
     node.text = newText;
+    node.edgeLabel = node.id === map.rootId ? '' : inputNodeEdge.value.trim();
     if (node.id === map.rootId) {
       map.title = newText;
     }
@@ -4805,7 +4884,7 @@
       var n = it.node;
       var indent = Math.min(it.depth * 18, 90);
       var fontSize = it.depth === 0 ? '15.5px' : (it.depth === 1 ? '14px' : '13px');
-      var labelPrefix = (it.num ? (it.num + '. ') : '[중심 주제] ') + (n.oppose ? '[반대] ' : '');
+      var labelPrefix = (it.num ? (it.num + '. ') : '[중심 주제] ') + (n.edgeLabel ? ('[' + n.edgeLabel + '] ') : '') + (n.oppose ? '[반대] ' : '');
 
       html += '<div class="pdf-outline-item" style="margin-left:' + indent + 'px;">';
       html += '<div class="pdf-outline-head" style="font-size:' + fontSize + ';">';
