@@ -630,8 +630,8 @@
           "children": [
             "n_lh3ve6j"
           ],
-          "x": -249,
-          "y": -2,
+          "x": -127,
+          "y": 9,
           "oppose": false,
           "memoHtml": ""
         },
@@ -652,8 +652,8 @@
             "n_3bn5b3a",
             "n_54lgz6d"
           ],
-          "x": -97,
-          "y": -59,
+          "x": 25,
+          "y": -48,
           "oppose": false,
           "memoHtml": "엡 6:10"
         },
@@ -671,8 +671,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 46,
-          "y": -120,
+          "x": 168,
+          "y": -109,
           "oppose": false,
           "memoHtml": "1장~3장"
         },
@@ -692,8 +692,8 @@
           "children": [
             "n_s43gn3e"
           ],
-          "x": 43,
-          "y": -8,
+          "x": 165,
+          "y": 3,
           "oppose": false,
           "memoHtml": "4장~6장"
         },
@@ -714,8 +714,8 @@
             "n_9sg2hqz",
             "n_gdpio5t"
           ],
-          "x": 202,
-          "y": -4,
+          "x": 324,
+          "y": 7,
           "oppose": false,
           "memoHtml": ""
         },
@@ -737,8 +737,8 @@
             "n_otqru8z",
             "n_5jpiltj"
           ],
-          "x": 323,
-          "y": -2,
+          "x": 445,
+          "y": 9,
           "oppose": false,
           "memoHtml": "주적은 사람이 아니다 (마귀 온천하 꾀함)"
         },
@@ -756,8 +756,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 478,
-          "y": -69,
+          "x": 600,
+          "y": -58,
           "oppose": false,
           "memoHtml": "성도교회의 틈<br> 성도들간의 틈"
         },
@@ -775,8 +775,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 487,
-          "y": 1,
+          "x": 609,
+          "y": 12,
           "oppose": false,
           "memoHtml": "두루 돌아다님"
         },
@@ -797,8 +797,8 @@
             "n_r47bnof",
             "n_5khmqlk"
           ],
-          "x": 330,
-          "y": 195,
+          "x": 452,
+          "y": 206,
           "oppose": false,
           "memoHtml": "참소하는자 <br>영혼 노략질"
         },
@@ -816,8 +816,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 462,
-          "y": 195,
+          "x": 584,
+          "y": 206,
           "oppose": false,
           "memoHtml": "하와의 틈- 아담(인정)"
         },
@@ -835,8 +835,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 461,
-          "y": 319,
+          "x": 583,
+          "y": 330,
           "oppose": false,
           "memoHtml": "고린도후시2:10절 <br><br><span style=\"color:rgb(219, 39, 119);\">용서 </span>(사랑) <br>용서 ⅹ마귀의 밥 <br>마음을 지켜야 한다<br><span style=\"color:rgb(37, 99, 235);\">엡4:32</span>"
         },
@@ -858,8 +858,8 @@
             "n_3ihoi7a",
             "n_goko1aa"
           ],
-          "x": 34,
-          "y": 143,
+          "x": 156,
+          "y": 154,
           "oppose": false,
           "memoHtml": ""
         },
@@ -877,8 +877,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -128,
-          "y": 261,
+          "x": -6,
+          "y": 272,
           "oppose": false,
           "memoHtml": "피해야 한다 <br>다윗(유부남)-환경ⅹ //요셉-피했다"
         },
@@ -896,8 +896,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 32,
-          "y": 265,
+          "x": 154,
+          "y": 276,
           "oppose": false,
           "memoHtml": "딤후2:22<br>함께 연합(교제)"
         },
@@ -917,8 +917,8 @@
           "children": [
             "n_721s2ex"
           ],
-          "x": 193,
-          "y": 255,
+          "x": 315,
+          "y": 266,
           "oppose": false,
           "memoHtml": ""
         },
@@ -938,8 +938,8 @@
           "children": [
             "n_s1xqq74"
           ],
-          "x": 195,
-          "y": 384,
+          "x": 317,
+          "y": 395,
           "oppose": false,
           "memoHtml": "6가지x  = 하나의 말씀<br><br><span style=\"color:rgb(220, 38, 38);\">예수님-말씀으로 무장</span>"
         },
@@ -957,8 +957,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 316,
-          "y": 386,
+          "x": 438,
+          "y": 397,
           "oppose": false,
           "memoHtml": ""
         }
@@ -975,5 +975,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797138461203
+  "updatedAt": 1797138474786
 }
