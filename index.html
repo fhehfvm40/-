@@ -1469,6 +1469,8 @@
 
       <label class="field-label">가지 색상</label>
       <div class="color-row" id="color-palette"></div>
+      <label class="field-label">노드 안 색 채우기</label>
+      <div class="color-row" id="fill-color-palette"></div>
       <label style="display:inline-flex; align-items:center; gap:6px; margin-top:10px; padding:6px 10px; border-radius:10px; border:1px solid #fecaca; background:#fef2f2; color:#dc2626; font-size:12.5px; font-weight:700; cursor:pointer;">
         <input type="checkbox" id="input-node-oppose" style="width:15px; height:15px; accent-color:#dc2626;" />
         <span>반대 표시</span>
@@ -2076,6 +2078,23 @@
     return visibleIds;
   }
 
+  var FILL_COLORS = [
+    '', '#dbeafe', '#dcfce7', '#fef9c3', '#fce7f3',
+    '#ede9fe', '#2563eb', '#059669', '#ea580c', '#334155'
+  ];
+
+  function getContrastTextColor(hex) {
+    if (!hex || hex.charAt(0) !== '#') return '#0f172a';
+    var h = hex.slice(1);
+    if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+    if (h.length !== 6) return '#0f172a';
+    var r = parseInt(h.slice(0, 2), 16);
+    var g = parseInt(h.slice(2, 4), 16);
+    var b = parseInt(h.slice(4, 6), 16);
+    var lum = (0.299 * r + 0.587 * g + 0.114 * b);
+    return lum < 155 ? '#ffffff' : '#0f172a';
+  }
+
   function render() {
     var map = getActiveMap();
     if (!selectedNodeId || !map.nodes[selectedNodeId]) {
@@ -2117,10 +2136,16 @@
       el.style.top = node.y + 'px';
 
       if (nid === map.rootId) {
-        el.style.backgroundColor = node.color || '#2563eb';
+        var rootBg = node.fillColor || node.color || '#2563eb';
+        el.style.backgroundColor = rootBg;
         el.style.borderColor = node.color || '#2563eb';
+        el.style.color = getContrastTextColor(rootBg);
       } else {
         el.style.borderColor = node.color || '#3b82f6';
+        if (node.fillColor) {
+          el.style.backgroundColor = node.fillColor;
+          el.style.color = getContrastTextColor(node.fillColor);
+        }
       }
 
       if (node.customW) {
@@ -2807,11 +2832,13 @@
   var inputNodeMemo = document.getElementById('input-node-memo');
   var inputNodeOppose = document.getElementById('input-node-oppose');
   var colorPalette = document.getElementById('color-palette');
+  var fillColorPalette = document.getElementById('fill-color-palette');
   var nodeShapeRow = document.getElementById('node-shape-row');
   var nodeSizeRow = document.getElementById('node-size-row');
   var photoPreviewWrap = document.getElementById('photo-preview-wrap');
   var photoPreviewImg = document.getElementById('photo-preview-img');
   var selectedColor = COLORS[0];
+  var selectedFillColor = '';
   var selectedShape = 'rounded';
   var selectedSize = 'md';
 
@@ -2957,6 +2984,7 @@
       : escapeHtml(node.memo || '').replace(/\n/g, '<br>');
     inputNodeOppose.checked = !!node.oppose;
     selectedColor = node.color || COLORS[0];
+    selectedFillColor = node.fillColor || '';
     selectedShape = node.shape || 'rounded';
     selectedSize = node.size || 'md';
     nodeShapeRow.querySelectorAll('.style-chip-btn').forEach(function(b) {
@@ -2982,6 +3010,27 @@
         chip.classList.add('active');
       });
       colorPalette.appendChild(chip);
+    });
+
+    fillColorPalette.innerHTML = '';
+    FILL_COLORS.forEach(function(fc) {
+      var fchip = document.createElement('button');
+      fchip.type = 'button';
+      fchip.className = 'color-chip' + (fc === selectedFillColor ? ' active' : '');
+      if (fc === '') {
+        fchip.style.backgroundColor = '#ffffff';
+        fchip.style.border = '1.5px dashed #94a3b8';
+        fchip.title = '채우기 없음 (흰색)';
+      } else {
+        fchip.style.backgroundColor = fc;
+      }
+      fchip.addEventListener('click', function() {
+        selectedFillColor = fc;
+        var all = fillColorPalette.querySelectorAll('.color-chip');
+        for (var j = 0; j < all.length; j++) all[j].classList.remove('active');
+        fchip.classList.add('active');
+      });
+      fillColorPalette.appendChild(fchip);
     });
 
     updatePhotoPreview();
@@ -3406,6 +3455,7 @@
       map.title = newText;
     }
     node.color = selectedColor;
+    node.fillColor = selectedFillColor;
     node.shape = selectedShape;
     if (node.size !== selectedSize) {
       delete node.customW;
