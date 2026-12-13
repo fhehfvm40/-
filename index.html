@@ -269,15 +269,29 @@
     padding: 12px;
   }
 
-  .mm-node.shape-underline {
-    border-top: none !important;
-    border-left: none !important;
-    border-right: none !important;
-    border-bottom-width: 3px !important;
-    border-radius: 0;
-    background: transparent !important;
-    box-shadow: none;
-    color: var(--text) !important;
+  .node-resize-handle {
+    position: absolute;
+    right: -9px;
+    bottom: -9px;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: var(--primary);
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    box-shadow: var(--shadow-sm);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: nwse-resize;
+    touch-action: none;
+    z-index: 12;
+  }
+
+  .mm-node.selected .node-resize-handle {
+    display: flex;
   }
 
   .mm-node.size-sm {
@@ -1433,7 +1447,6 @@
         <button type="button" class="style-chip-btn" data-shape="rect">사각형</button>
         <button type="button" class="style-chip-btn" data-shape="pill">타원형</button>
         <button type="button" class="style-chip-btn" data-shape="circle">원형</button>
-        <button type="button" class="style-chip-btn" data-shape="underline">밑줄형</button>
       </div>
 
       <label class="field-label">노드 크기</label>
@@ -2037,10 +2050,74 @@
         el.style.borderColor = node.color || '#3b82f6';
       }
 
+      if (node.customW) {
+        el.style.width = node.customW + 'px';
+        el.style.minWidth = node.customW + 'px';
+        el.style.maxWidth = node.customW + 'px';
+      }
+      if (node.customH) {
+        el.style.minHeight = node.customH + 'px';
+      }
+      if (node.customFontSize) {
+        el.style.fontSize = node.customFontSize + 'px';
+      }
+
       var textSpan = document.createElement('div');
       textSpan.className = 'mm-node-text';
       textSpan.textContent = node.text;
       el.appendChild(textSpan);
+
+      var resizeHandle = document.createElement('div');
+      resizeHandle.className = 'node-resize-handle';
+      resizeHandle.title = '드래그하여 크기 조절';
+      resizeHandle.textContent = '↘';
+      (function(targetEl, targetNode) {
+        var resizing = false;
+        var rStartX = 0, rStartY = 0, rOrigW = 0, rOrigH = 0;
+        resizeHandle.addEventListener('pointerdown', function(e) {
+          e.stopPropagation();
+          e.preventDefault();
+          resizing = true;
+          rStartX = e.clientX;
+          rStartY = e.clientY;
+          rOrigW = targetEl.offsetWidth || 100;
+          rOrigH = targetEl.offsetHeight || 40;
+          pushHistory();
+          if (resizeHandle.setPointerCapture) resizeHandle.setPointerCapture(e.pointerId);
+        });
+        resizeHandle.addEventListener('pointermove', function(e) {
+          if (!resizing) return;
+          e.stopPropagation();
+          var newW = Math.max(64, Math.min(440, Math.round(rOrigW + (e.clientX - rStartX) / view.scale)));
+          var newH = Math.max(34, Math.min(320, Math.round(rOrigH + (e.clientY - rStartY) / view.scale)));
+          var newFs = Math.max(12, Math.min(28, Math.round(13 + (newH - 38) * 0.14)));
+          targetNode.customW = newW;
+          targetNode.customH = newH;
+          targetNode.customFontSize = newFs;
+          if (targetNode.shape === 'circle') {
+            var side = Math.max(newW, newH);
+            targetNode.customW = side;
+            targetNode.customH = side;
+          }
+          targetEl.style.width = targetNode.customW + 'px';
+          targetEl.style.minWidth = targetNode.customW + 'px';
+          targetEl.style.maxWidth = targetNode.customW + 'px';
+          targetEl.style.minHeight = targetNode.customH + 'px';
+          targetEl.style.fontSize = targetNode.customFontSize + 'px';
+          renderEdgesOnly(map, visibleIds);
+        });
+        function stopResize(e) {
+          if (!resizing) return;
+          resizing = false;
+          if (resizeHandle.releasePointerCapture && e && e.pointerId !== undefined) {
+            try { resizeHandle.releasePointerCapture(e.pointerId); } catch (err) {}
+          }
+          saveStore();
+        }
+        resizeHandle.addEventListener('pointerup', stopResize);
+        resizeHandle.addEventListener('pointercancel', stopResize);
+      })(el, node);
+      el.appendChild(resizeHandle);
 
       if (node.oppose) {
         var oppBadge = document.createElement('div');
@@ -2332,7 +2409,7 @@
     }
 
     el.addEventListener('pointerdown', function(e) {
-      if (e.target.closest('.memo-badge-btn')) return;
+      if (e.target.closest('.memo-badge-btn') || e.target.closest('.node-resize-handle')) return;
       e.stopPropagation();
       isDraggingNode = true;
       moved = false;
@@ -3251,6 +3328,11 @@
     }
     node.color = selectedColor;
     node.shape = selectedShape;
+    if (node.size !== selectedSize) {
+      delete node.customW;
+      delete node.customH;
+      delete node.customFontSize;
+    }
     node.size = selectedSize;
     node.oppose = !!inputNodeOppose.checked;
     node.memo = newMemo;
