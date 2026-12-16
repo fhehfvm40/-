@@ -547,7 +547,6 @@
           "collapsed": false,
           "children": [
             "n_rqe0qds",
-            "n_dtml90e",
             "n_llohzgf"
           ],
           "x": -379,
@@ -573,7 +572,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_uv0ta46"
+            "n_uv0ta46",
+            "n_dtml90e"
           ],
           "x": -278,
           "y": 35,
@@ -635,9 +635,9 @@
         },
         "n_dtml90e": {
           "id": "n_dtml90e",
-          "parentId": "n_zjozou2",
+          "parentId": "n_rqe0qds",
           "text": "감지기 선 결선",
-          "color": "#65a30d",
+          "color": "#0891b2",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -647,8 +647,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -122,
-          "y": -85,
+          "x": -128,
+          "y": -76,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2000,5 +2000,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428920581
+  "updatedAt": 1797428929693
 }
