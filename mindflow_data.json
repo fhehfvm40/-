@@ -597,8 +597,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -151,
-          "y": 212,
+          "x": -236,
+          "y": 257,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "circle",
@@ -614,9 +614,9 @@
           "parentId": "n_v8d6fx2",
           "text": "호세아 1:2",
           "color": "#7c3aed",
-          "memo": "여호와께서 비로소 호세아로 말씀하시니라 여호와께서 호세아에게 이르시되 너는 가서 음란한 아내를 취하여 음란한 자식들을 낳으라 이 나라가 여호와를 떠나 크게 행음함이니라",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -627,10 +627,11 @@
           "y": -8,
           "customW": 137,
           "customH": 34,
-          "customFontSize": 12
+          "customFontSize": 12,
+          "memoHtml": ""
         }
       },
-      "folderId": "f_1797138585283_zak"
+      "folderId": "f_1797428099239_lkx"
     },
     {
       "id": "m_1797125705993",
@@ -1954,7 +1955,7 @@
       "folderId": "f_1797427188066_5wh"
     }
   ],
-  "activeMapId": "m_1797416872492",
+  "activeMapId": "m_1797039635487",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
@@ -1962,16 +1963,16 @@
       "parentId": null
     },
     {
-      "id": "f_1797138585283_zak",
-      "name": "소방",
-      "parentId": "f_1796527131364_2c1"
-    },
-    {
       "id": "f_1797427188066_5wh",
       "name": "수요말씀",
+      "parentId": null
+    },
+    {
+      "id": "f_1797428099239_lkx",
+      "name": "소방",
       "parentId": null
     }
   ],
   "files": [],
-  "updatedAt": 1797427756790
+  "updatedAt": 1797428181167
 }
