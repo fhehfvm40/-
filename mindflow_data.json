@@ -1422,7 +1422,7 @@
           "color": "#7c3aed",
           "memo": "심판에 대하여라 함은 이 세상 임금이 심판을 받았음이니라",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": -55,
             "dy": -37
@@ -1567,8 +1567,8 @@
           "children": [
             "n_ygl31g4"
           ],
-          "x": 910,
-          "y": 777,
+          "x": 1005,
+          "y": 925,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1590,8 +1590,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 1080,
-          "y": 838,
+          "x": 1175,
+          "y": 986,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1608,8 +1608,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -15,
-            "dy": 45
+            "dx": 10,
+            "dy": 43
           },
           "collapsed": false,
           "children": [
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427335469
+  "updatedAt": 1797427348087
 }
