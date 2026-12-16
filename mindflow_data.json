@@ -529,7 +529,7 @@
     {
       "id": "m_1797039635487",
       "title": "소방",
-      "layout": "radial",
+      "layout": "free",
       "rootId": "n_zjozou2",
       "nodes": {
         "n_zjozou2": {
@@ -537,61 +537,31 @@
           "parentId": null,
           "text": "소방",
           "color": "#2563eb",
-          "memo": "ㅋㅋㅋㅋㅋㅋ",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 125,
             "dy": -36
           },
           "collapsed": false,
           "children": [
-            "n_kctd9u0",
-            "n_y6p3kjn",
-            "n_v8d6fx2"
+            "n_v8d6fx2",
+            "n_gz8t69p"
           ],
-          "x": 0,
-          "y": 0,
-          "memoHtml": "ㅋㅋㅋㅋㅋㅋ"
-        },
-        "n_kctd9u0": {
-          "id": "n_kctd9u0",
-          "parentId": "n_zjozou2",
-          "text": "핵심 아이디어 1",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 185,
-          "y": -34
-        },
-        "n_y6p3kjn": {
-          "id": "n_y6p3kjn",
-          "parentId": "n_zjozou2",
-          "text": "실행 계획",
-          "color": "#ea580c",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -185,
-          "y": 0
+          "x": -312,
+          "y": 120,
+          "memoHtml": "",
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false
         },
         "n_v8d6fx2": {
           "id": "n_v8d6fx2",
           "parentId": "n_zjozou2",
-          "text": "참고 자료",
+          "text": "수신기",
           "color": "#7c3aed",
           "memo": "",
           "photo": null,
@@ -601,9 +571,63 @@
             "dy": -30
           },
           "collapsed": false,
+          "children": [
+            "n_ndf8byo"
+          ],
+          "x": -172,
+          "y": 115,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_gz8t69p": {
+          "id": "n_gz8t69p",
+          "parentId": "n_zjozou2",
+          "text": "감지기",
+          "color": "#2563eb",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": 34
+          "x": -151,
+          "y": 212,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "circle",
+          "size": "xl",
+          "oppose": false,
+          "memoHtml": "",
+          "customW": 183,
+          "customH": 183,
+          "customFontSize": 20
+        },
+        "n_ndf8byo": {
+          "id": "n_ndf8byo",
+          "parentId": "n_v8d6fx2",
+          "text": "호세아 1:2",
+          "color": "#7c3aed",
+          "memo": "여호와께서 비로소 호세아로 말씀하시니라 여호와께서 호세아에게 이르시되 너는 가서 음란한 아내를 취하여 음란한 자식들을 낳으라 이 나라가 여호와를 떠나 크게 행음함이니라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -236,
+          "y": -8,
+          "customW": 137,
+          "customH": 34,
+          "customFontSize": 12
         }
       },
       "folderId": "f_1797138585283_zak"
@@ -964,9 +988,973 @@
         }
       },
       "folderId": "f_1796527131364_2c1"
+    },
+    {
+      "id": "m_1797416872492",
+      "title": "수요말씀 (신용철)",
+      "layout": "free",
+      "rootId": "n_vhvoce7",
+      "nodes": {
+        "n_vhvoce7": {
+          "id": "n_vhvoce7",
+          "parentId": null,
+          "text": "수요말씀 (신용철)",
+          "color": "#2563eb",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 63,
+            "dy": 103
+          },
+          "collapsed": false,
+          "children": [
+            "n_1pko0u2",
+            "n_i1on3gz",
+            "n_kzyeyxh"
+          ],
+          "x": -213,
+          "y": -13,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_1pko0u2": {
+          "id": "n_1pko0u2",
+          "parentId": "n_vhvoce7",
+          "text": "마태12:22~37",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [
+            "n_cycghdk",
+            "n_2ya0b40"
+          ],
+          "x": -95,
+          "y": -103,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_cycghdk": {
+          "id": "n_cycghdk",
+          "parentId": "n_1pko0u2",
+          "text": "두가지의 나라",
+          "color": "#7c3aed",
+          "memo": "하나님의 관점",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": -67,
+            "dy": 136
+          },
+          "collapsed": false,
+          "children": [
+            "n_v2hn62g"
+          ],
+          "x": 78,
+          "y": -99,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "하나님의 관점"
+        },
+        "n_7txyk72": {
+          "id": "n_7txyk72",
+          "parentId": "n_v2hn62g",
+          "text": "누가복음 4:5",
+          "color": "#7c3aed",
+          "memo": "마귀가 또 예수를 이끌고 올라가서 순식간에 천하 만국을 보이며",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 76,
+            "dy": -110
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 523,
+          "y": -188
+        },
+        "n_v2hn62g": {
+          "id": "n_v2hn62g",
+          "parentId": "n_cycghdk",
+          "text": "마귀의 시험",
+          "color": "#7c3aed",
+          "memo": "이세상 임금 \n미혹하는자",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -256,
+            "dy": -139
+          },
+          "collapsed": false,
+          "children": [
+            "n_7txyk72",
+            "n_qszllxn"
+          ],
+          "x": 323,
+          "y": -160,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "이세상 임금 <br>미혹하는자"
+        },
+        "n_qszllxn": {
+          "id": "n_qszllxn",
+          "parentId": "n_v2hn62g",
+          "text": "요한일서 5:19",
+          "color": "#7c3aed",
+          "memo": "또 아는 것은 우리는 하나님께 속하고 온 세상은 악한 자 안에 처한 것이며",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 50,
+            "dy": -39
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 537,
+          "y": -100
+        },
+        "n_pdo5irg": {
+          "id": "n_pdo5irg",
+          "parentId": "n_2ya0b40",
+          "text": "하나님의 나라 로 옮김",
+          "color": "#7c3aed",
+          "memo": "진리롤 말씀하심",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": -187,
+            "dy": 34
+          },
+          "collapsed": false,
+          "children": [
+            "n_m8mekkm",
+            "n_aphrc57"
+          ],
+          "x": 462,
+          "y": 26,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "진리롤 말씀하심"
+        },
+        "n_aphrc57": {
+          "id": "n_aphrc57",
+          "parentId": "n_pdo5irg",
+          "text": "요한복음 18:36",
+          "color": "#7c3aed",
+          "memo": "예수께서 대답하시되 내 나라는 이 세상에 속한 것이 아니라 만일 내 나라가 이 세상에 속한 것이었더면 내 종들이 싸워 나로 유대인들에게 넘기우지 않게 하였으리라 이제 내 나라는 여기에 속한 것이 아니니라",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 74,
+            "dy": -75
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 664,
+          "y": -4
+        },
+        "n_m8mekkm": {
+          "id": "n_m8mekkm",
+          "parentId": "n_pdo5irg",
+          "text": "골로새서 1:13",
+          "color": "#7c3aed",
+          "memo": "그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 39,
+            "dy": -20
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 667,
+          "y": 78
+        },
+        "n_2ya0b40": {
+          "id": "n_2ya0b40",
+          "parentId": "n_1pko0u2",
+          "text": "하나님의 나라",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_pdo5irg",
+            "n_clwix2i",
+            "n_wo2he3y",
+            "n_1pqbwm4",
+            "n_0lxxs8b"
+          ],
+          "x": 184,
+          "y": 32,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_clwix2i": {
+          "id": "n_clwix2i",
+          "parentId": "n_2ya0b40",
+          "text": "성령을 힘입음",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 473,
+          "y": 135,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_wo2he3y": {
+          "id": "n_wo2he3y",
+          "parentId": "n_2ya0b40",
+          "text": "십자가 통해",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_3eyi1h1",
+            "n_kju10z4",
+            "n_0xj9j7e",
+            "n_wopo7b8"
+          ],
+          "x": 443,
+          "y": 250,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_icljma0": {
+          "id": "n_icljma0",
+          "parentId": "n_3eyi1h1",
+          "text": "모든죄 사하심",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 786,
+          "y": 200,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_3eyi1h1": {
+          "id": "n_3eyi1h1",
+          "parentId": "n_wo2he3y",
+          "text": "도말",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_icljma0"
+          ],
+          "x": 654,
+          "y": 201,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_kju10z4": {
+          "id": "n_kju10z4",
+          "parentId": "n_wo2he3y",
+          "text": "사단결박",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 657,
+          "y": 273,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_0xj9j7e": {
+          "id": "n_0xj9j7e",
+          "parentId": "n_wo2he3y",
+          "text": "성령을 주심",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_lzjld7n"
+          ],
+          "x": 647,
+          "y": 345,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_i1on3gz": {
+          "id": "n_i1on3gz",
+          "parentId": "n_vhvoce7",
+          "text": "이스라엘역사",
+          "color": "#059669",
+          "memo": "하나님과 마귀 전쟁",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -48,
+            "dy": 40
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -140,
+          "y": 87,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rect",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "하나님과 마귀 전쟁"
+        },
+        "n_wopo7b8": {
+          "id": "n_wopo7b8",
+          "parentId": "n_wo2he3y",
+          "text": "사단심판",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 661,
+          "y": 428,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_lzjld7n": {
+          "id": "n_lzjld7n",
+          "parentId": "n_0xj9j7e",
+          "text": "요한복음 16:11",
+          "color": "#7c3aed",
+          "memo": "심판에 대하여라 함은 이 세상 임금이 심판을 받았음이니라",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": -55,
+            "dy": -37
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 789,
+          "y": 361
+        },
+        "n_1pqbwm4": {
+          "id": "n_1pqbwm4",
+          "parentId": "n_2ya0b40",
+          "text": "영혼속 이뤼짐",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_nhn22iz",
+            "n_v7keuna"
+          ],
+          "x": 315,
+          "y": 489,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_nhn22iz": {
+          "id": "n_nhn22iz",
+          "parentId": "n_1pqbwm4",
+          "text": "하나님의 능력",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_97x4uw3"
+          ],
+          "x": 490,
+          "y": 501,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_97x4uw3": {
+          "id": "n_97x4uw3",
+          "parentId": "n_nhn22iz",
+          "text": "성령의 역사",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_pyc6wi0",
+            "n_ewfbh0g"
+          ],
+          "x": 645,
+          "y": 507,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_pyc6wi0": {
+          "id": "n_pyc6wi0",
+          "parentId": "n_97x4uw3",
+          "text": "고린도전서 2:4",
+          "color": "#7c3aed",
+          "memo": "내 말과 내 전도함이 지혜의 권하는 말로 하지 아니하고 다만 성령의 나타남과 능력으로 하여",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 77,
+            "dy": -75
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 870,
+          "y": 436
+        },
+        "n_v7keuna": {
+          "id": "n_v7keuna",
+          "parentId": "n_1pqbwm4",
+          "text": "빈집, 소개,수리",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_zbnq9vd"
+          ],
+          "x": 502,
+          "y": 662,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_4ou5mi1": {
+          "id": "n_4ou5mi1",
+          "parentId": "n_zbnq9vd",
+          "text": "주인없음",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_ygl31g4"
+          ],
+          "x": 910,
+          "y": 777,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_ygl31g4": {
+          "id": "n_ygl31g4",
+          "parentId": "n_4ou5mi1",
+          "text": "나중 더악해짐",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 1080,
+          "y": 838,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_zbnq9vd": {
+          "id": "n_zbnq9vd",
+          "parentId": "n_v7keuna",
+          "text": "마태복음 12:44",
+          "color": "#7c3aed",
+          "memo": "이에 가로되 내가 나온 집으로 돌아가리라 하고 와 보니 그 집이 비고 소제되고 수리되었거늘",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": -68,
+            "dy": 47
+          },
+          "collapsed": false,
+          "children": [
+            "n_4ou5mi1"
+          ],
+          "x": 724,
+          "y": 714
+        },
+        "n_ub1iapr": {
+          "id": "n_ub1iapr",
+          "parentId": "n_ewfbh0g",
+          "text": "마음에 임금 삼아 (주님을)",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_msccwlh"
+          ],
+          "x": 1015,
+          "y": 632,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "",
+          "customW": 96,
+          "customH": 36,
+          "customFontSize": 13
+        },
+        "n_kzyeyxh": {
+          "id": "n_kzyeyxh",
+          "parentId": "n_vhvoce7",
+          "text": "성령훼방",
+          "color": "#65a30d",
+          "memo": "사히심 얻지 못함",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -223,
+            "dy": -178
+          },
+          "collapsed": false,
+          "children": [
+            "n_83hxcxg",
+            "n_loaxw5j"
+          ],
+          "x": -371,
+          "y": 305,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "circle",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "사히심 얻지 못함"
+        },
+        "n_83hxcxg": {
+          "id": "n_83hxcxg",
+          "parentId": "n_kzyeyxh",
+          "text": "복음 대적",
+          "color": "#65a30d",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_kg9lstk",
+            "n_25f5qcn"
+          ],
+          "x": -203,
+          "y": 310,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_kg9lstk": {
+          "id": "n_kg9lstk",
+          "parentId": "n_83hxcxg",
+          "text": "히브리서 10:29",
+          "color": "#eab308",
+          "memo": "하물며 하나님 아들을 밟고 자기를 거룩하게 한 언약의 피를 부정한 것으로 여기고 은혜의 성령을 욕되게 하는 자의 당연히 받을 형벌이 얼마나 더 중하겠느냐 너희는 생각하라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": -42,
+            "dy": 47
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -79,
+          "y": 312
+        },
+        "n_25f5qcn": {
+          "id": "n_25f5qcn",
+          "parentId": "n_83hxcxg",
+          "text": "용서Ⅹ",
+          "color": "#65a30d",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -201,
+          "y": 510,
+          "edgeLabel": "반대하는자",
+          "fillColor": "#2563eb",
+          "shape": "pill",
+          "size": "lg",
+          "oppose": true,
+          "memoHtml": ""
+        },
+        "n_loaxw5j": {
+          "id": "n_loaxw5j",
+          "parentId": "n_kzyeyxh",
+          "text": "왜?",
+          "color": "#65a30d",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_4dnzhyg"
+          ],
+          "x": -433,
+          "y": 391,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_4dnzhyg": {
+          "id": "n_4dnzhyg",
+          "parentId": "n_loaxw5j",
+          "text": "성령에대한 경험Ⅹ",
+          "color": "#65a30d",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -429,
+          "y": 544,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_0lxxs8b": {
+          "id": "n_0lxxs8b",
+          "parentId": "n_2ya0b40",
+          "text": "모은자vs 헤치짜",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_rl55kdm",
+            "n_bs8lxru"
+          ],
+          "x": 298,
+          "y": 762,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_rl55kdm": {
+          "id": "n_rl55kdm",
+          "parentId": "n_0lxxs8b",
+          "text": "여러가지 모습",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_8d57ayj"
+          ],
+          "x": 454,
+          "y": 765,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_8d57ayj": {
+          "id": "n_8d57ayj",
+          "parentId": "n_rl55kdm",
+          "text": "메로스참여x",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_ritpaid"
+          ],
+          "x": 634,
+          "y": 797,
+          "edgeLabel": "저주",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_ritpaid": {
+          "id": "n_ritpaid",
+          "parentId": "n_8d57ayj",
+          "text": "사사기 5:23",
+          "color": "#7c3aed",
+          "memo": "여호와의 사자의 말씀에 메로스를 저주하라 너희가 거듭거듭 그 거민을 저주할 것은 그들이 와서 여호와를 돕지 아니하며 여호와를 도와 용사를 치지 아니함이니라 하시도다",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 69,
+            "dy": -26
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 672,
+          "y": 889
+        },
+        "n_bs8lxru": {
+          "id": "n_bs8lxru",
+          "parentId": "n_0lxxs8b",
+          "text": "내모습은?",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 296,
+          "y": 892,
+          "edgeLabel": "",
+          "fillColor": "#fef9c3",
+          "shape": "circle",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_ewfbh0g": {
+          "id": "n_ewfbh0g",
+          "parentId": "n_97x4uw3",
+          "text": "그리스도인",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [
+            "n_ub1iapr"
+          ],
+          "x": 830,
+          "y": 635,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_msccwlh": {
+          "id": "n_msccwlh",
+          "parentId": "n_ub1iapr",
+          "text": "주님을 임금X",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 1019,
+          "y": 753,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": true,
+          "memoHtml": ""
+        }
+      },
+      "folderId": "f_1797427188066_5wh"
     }
   ],
-  "activeMapId": "m_1796222566040",
+  "activeMapId": "m_1797416872492",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
@@ -977,8 +1965,13 @@
       "id": "f_1797138585283_zak",
       "name": "소방",
       "parentId": "f_1796527131364_2c1"
+    },
+    {
+      "id": "f_1797427188066_5wh",
+      "name": "수요말씀",
+      "parentId": null
     }
   ],
   "files": [],
-  "updatedAt": 1797138676971
+  "updatedAt": 1797427198564
 }
