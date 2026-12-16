@@ -546,7 +546,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_rqe0qds",
             "n_llohzgf"
           ],
           "x": -379,
@@ -560,9 +559,9 @@
         },
         "n_rqe0qds": {
           "id": "n_rqe0qds",
-          "parentId": "n_zjozou2",
+          "parentId": "n_llohzgf",
           "text": "감지기",
-          "color": "#0891b2",
+          "color": "#059669",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -575,8 +574,8 @@
             "n_uv0ta46",
             "n_dtml90e"
           ],
-          "x": -262,
-          "y": 38,
+          "x": -91,
+          "y": 94,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -598,8 +597,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -96,
-          "y": 36,
+          "x": 75,
+          "y": 92,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -619,13 +618,15 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -40,
-            "dy": 47
+            "dx": -75,
+            "dy": 41
           },
           "collapsed": false,
-          "children": [],
-          "x": -278,
-          "y": 214,
+          "children": [
+            "n_rqe0qds"
+          ],
+          "x": -267,
+          "y": 98,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -647,8 +648,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -112,
-          "y": -73,
+          "x": 59,
+          "y": -17,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2000,5 +2001,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428929693
+  "updatedAt": 1797428945123
 }
