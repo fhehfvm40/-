@@ -1183,7 +1183,7 @@
           "color": "#7c3aed",
           "memo": "그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 39,
             "dy": -20
@@ -1424,8 +1424,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -55,
-            "dy": -37
+            "dx": 49,
+            "dy": -138
           },
           "collapsed": false,
           "children": [],
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427348087
+  "updatedAt": 1797427352607
 }
