@@ -600,7 +600,7 @@
           "y": 36,
           "edgeLabel": "",
           "fillColor": "",
-          "shape": "rect",
+          "shape": "rounded",
           "size": "md",
           "oppose": false,
           "memoHtml": "<span style=\"color:rgb(5, 150, 105);\">회로+ /회로-</span> 빼고  <span style=\"color:rgb(219, 39, 119);\">종단 저항</span>에 체결",
@@ -1952,5 +1952,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428567565
+  "updatedAt": 1797428577777
 }
