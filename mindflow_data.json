@@ -571,8 +571,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_uv0ta46",
-            "n_dtml90e"
+            "n_uv0ta46"
           ],
           "x": -70,
           "y": 74,
@@ -633,32 +632,6 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "점검 전에 할것 <br>모든 동작을 잡아놔야 한다( 모터도 마찬가지임)"
-        },
-        "n_dtml90e": {
-          "id": "n_dtml90e",
-          "parentId": "n_rqe0qds",
-          "text": "감지기 선 결선",
-          "color": "#0891b2",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 66,
-          "y": -10,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": "",
-          "customW": 139,
-          "customH": 44,
-          "customFontSize": 14
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -2004,5 +1977,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428983607
+  "updatedAt": 1797429836190
 }
