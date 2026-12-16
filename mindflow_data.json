@@ -546,8 +546,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_v8d6fx2",
-            "n_gz8t69p"
+            "n_v8d6fx2"
           ],
           "x": -312,
           "y": 120,
@@ -582,32 +581,6 @@
           "size": "md",
           "oppose": false,
           "memoHtml": ""
-        },
-        "n_gz8t69p": {
-          "id": "n_gz8t69p",
-          "parentId": "n_zjozou2",
-          "text": "감지기",
-          "color": "#2563eb",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -236,
-          "y": 257,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "circle",
-          "size": "xl",
-          "oppose": false,
-          "memoHtml": "",
-          "customW": 183,
-          "customH": 183,
-          "customFontSize": 20
         },
         "n_ndf8byo": {
           "id": "n_ndf8byo",
@@ -1974,5 +1947,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428230600
+  "updatedAt": 1797428239210
 }
