@@ -1606,10 +1606,10 @@
           "color": "#7c3aed",
           "memo": "이에 가로되 내가 나온 집으로 돌아가리라 하고 와 보니 그 집이 비고 소제되고 수리되었거늘",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": -68,
-            "dy": 47
+            "dx": -15,
+            "dy": 45
           },
           "collapsed": false,
           "children": [
@@ -1871,8 +1871,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 69,
-            "dy": -26
+            "dx": -54,
+            "dy": 51
           },
           "collapsed": false,
           "children": [],
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427198564
+  "updatedAt": 1797427335469
 }
