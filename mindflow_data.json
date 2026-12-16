@@ -603,7 +603,10 @@
           "shape": "rect",
           "size": "md",
           "oppose": false,
-          "memoHtml": "<span style=\"color:rgb(5, 150, 105);\">회로+ /회로-</span> 빼고  <span style=\"color:rgb(219, 39, 119);\">종단 저항</span>에 체결"
+          "memoHtml": "<span style=\"color:rgb(5, 150, 105);\">회로+ /회로-</span> 빼고  <span style=\"color:rgb(219, 39, 119);\">종단 저항</span>에 체결",
+          "customW": 142,
+          "customH": 44,
+          "customFontSize": 14
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -1949,5 +1952,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428554910
+  "updatedAt": 1797428567565
 }
