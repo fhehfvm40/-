@@ -1080,10 +1080,10 @@
           "color": "#7c3aed",
           "memo": "마귀가 또 예수를 이끌고 올라가서 순식간에 천하 만국을 보이며",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 76,
-            "dy": -110
+            "dx": -151,
+            "dy": -203
           },
           "collapsed": false,
           "children": [],
@@ -1123,10 +1123,10 @@
           "color": "#7c3aed",
           "memo": "또 아는 것은 우리는 하나님께 속하고 온 세상은 악한 자 안에 처한 것이며",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 50,
-            "dy": -39
+            "dx": 52,
+            "dy": -183
           },
           "collapsed": false,
           "children": [],
@@ -1142,8 +1142,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -48,
-            "dy": 53
+            "dx": -251,
+            "dy": -128
           },
           "collapsed": false,
           "children": [
@@ -1168,8 +1168,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 69,
-            "dy": -198
+            "dx": 52,
+            "dy": -150
           },
           "collapsed": false,
           "children": [],
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427361944
+  "updatedAt": 1797427379752
 }
