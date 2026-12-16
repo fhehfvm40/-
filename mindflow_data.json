@@ -636,7 +636,7 @@
         "n_dtml90e": {
           "id": "n_dtml90e",
           "parentId": "n_zjozou2",
-          "text": "새 항목",
+          "text": "감지기 선 결선",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -647,8 +647,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -278,
-          "y": 105
+          "x": -122,
+          "y": -85,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -1994,5 +2000,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428912112
+  "updatedAt": 1797428920581
 }
