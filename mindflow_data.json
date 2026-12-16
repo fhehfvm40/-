@@ -1055,10 +1055,10 @@
           "color": "#7c3aed",
           "memo": "하나님의 관점",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": -67,
-            "dy": 136
+            "dx": -244,
+            "dy": -151
           },
           "collapsed": false,
           "children": [
@@ -1099,8 +1099,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -256,
-            "dy": -139
+            "dx": -209,
+            "dy": -160
           },
           "collapsed": false,
           "children": [
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427384972
+  "updatedAt": 1797427397749
 }
