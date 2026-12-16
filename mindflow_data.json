@@ -648,14 +648,17 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 34,
-          "y": -14,
+          "x": 66,
+          "y": -10,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 139,
+          "customH": 44,
+          "customFontSize": 14
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -2001,5 +2004,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428963346
+  "updatedAt": 1797428983607
 }
