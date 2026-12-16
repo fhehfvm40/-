@@ -1036,8 +1036,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_cycghdk",
-            "n_2ya0b40"
+            "n_cycghdk"
           ],
           "x": -95,
           "y": -103,
@@ -1062,7 +1061,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_v2hn62g"
+            "n_v2hn62g",
+            "n_2ya0b40"
           ],
           "x": 78,
           "y": -99,
@@ -1150,8 +1150,8 @@
             "n_m8mekkm",
             "n_aphrc57"
           ],
-          "x": 462,
-          "y": 26,
+          "x": 463,
+          "y": 55,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1173,8 +1173,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 664,
-          "y": -4
+          "x": 665,
+          "y": 25
         },
         "n_m8mekkm": {
           "id": "n_m8mekkm",
@@ -1190,12 +1190,12 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 667,
-          "y": 78
+          "x": 668,
+          "y": 107
         },
         "n_2ya0b40": {
           "id": "n_2ya0b40",
-          "parentId": "n_1pko0u2",
+          "parentId": "n_cycghdk",
           "text": "하나님의 나라",
           "color": "#7c3aed",
           "memo": "",
@@ -1213,8 +1213,8 @@
             "n_1pqbwm4",
             "n_0lxxs8b"
           ],
-          "x": 184,
-          "y": 32,
+          "x": 185,
+          "y": 61,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1236,8 +1236,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 473,
-          "y": 135,
+          "x": 474,
+          "y": 164,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1264,8 +1264,8 @@
             "n_0xj9j7e",
             "n_wopo7b8"
           ],
-          "x": 443,
-          "y": 250,
+          "x": 444,
+          "y": 279,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1287,8 +1287,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 786,
-          "y": 200,
+          "x": 787,
+          "y": 229,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1312,8 +1312,8 @@
           "children": [
             "n_icljma0"
           ],
-          "x": 654,
-          "y": 201,
+          "x": 655,
+          "y": 230,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1335,8 +1335,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 657,
-          "y": 273,
+          "x": 658,
+          "y": 302,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1360,8 +1360,8 @@
           "children": [
             "n_lzjld7n"
           ],
-          "x": 647,
-          "y": 345,
+          "x": 648,
+          "y": 374,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1406,8 +1406,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 661,
-          "y": 428,
+          "x": 662,
+          "y": 457,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1429,8 +1429,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 789,
-          "y": 361
+          "x": 790,
+          "y": 390
         },
         "n_1pqbwm4": {
           "id": "n_1pqbwm4",
@@ -1449,8 +1449,8 @@
             "n_nhn22iz",
             "n_v7keuna"
           ],
-          "x": 315,
-          "y": 489,
+          "x": 316,
+          "y": 518,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1474,8 +1474,8 @@
           "children": [
             "n_97x4uw3"
           ],
-          "x": 490,
-          "y": 501,
+          "x": 491,
+          "y": 530,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1500,8 +1500,8 @@
             "n_pyc6wi0",
             "n_ewfbh0g"
           ],
-          "x": 645,
-          "y": 507,
+          "x": 646,
+          "y": 536,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1523,8 +1523,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 870,
-          "y": 436
+          "x": 871,
+          "y": 465
         },
         "n_v7keuna": {
           "id": "n_v7keuna",
@@ -1542,8 +1542,8 @@
           "children": [
             "n_zbnq9vd"
           ],
-          "x": 502,
-          "y": 662,
+          "x": 503,
+          "y": 691,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1567,8 +1567,8 @@
           "children": [
             "n_ygl31g4"
           ],
-          "x": 1005,
-          "y": 925,
+          "x": 1006,
+          "y": 954,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1590,8 +1590,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 1175,
-          "y": 986,
+          "x": 1176,
+          "y": 1015,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1615,8 +1615,8 @@
           "children": [
             "n_4ou5mi1"
           ],
-          "x": 724,
-          "y": 714
+          "x": 725,
+          "y": 743
         },
         "n_ub1iapr": {
           "id": "n_ub1iapr",
@@ -1634,8 +1634,8 @@
           "children": [
             "n_msccwlh"
           ],
-          "x": 1015,
-          "y": 632,
+          "x": 1016,
+          "y": 661,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1803,8 +1803,8 @@
             "n_rl55kdm",
             "n_bs8lxru"
           ],
-          "x": 298,
-          "y": 762,
+          "x": 299,
+          "y": 791,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1828,8 +1828,8 @@
           "children": [
             "n_8d57ayj"
           ],
-          "x": 454,
-          "y": 765,
+          "x": 455,
+          "y": 794,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1853,8 +1853,8 @@
           "children": [
             "n_ritpaid"
           ],
-          "x": 634,
-          "y": 797,
+          "x": 635,
+          "y": 826,
           "edgeLabel": "저주",
           "fillColor": "",
           "shape": "rounded",
@@ -1876,8 +1876,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 672,
-          "y": 889
+          "x": 673,
+          "y": 918
         },
         "n_bs8lxru": {
           "id": "n_bs8lxru",
@@ -1893,8 +1893,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 296,
-          "y": 892,
+          "x": 297,
+          "y": 921,
           "edgeLabel": "",
           "fillColor": "#fef9c3",
           "shape": "circle",
@@ -1918,8 +1918,8 @@
           "children": [
             "n_ub1iapr"
           ],
-          "x": 830,
-          "y": 635,
+          "x": 831,
+          "y": 664,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1941,8 +1941,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 1019,
-          "y": 753,
+          "x": 1020,
+          "y": 782,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427401635
+  "updatedAt": 1797427421740
 }
