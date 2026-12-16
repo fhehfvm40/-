@@ -1140,7 +1140,7 @@
           "color": "#7c3aed",
           "memo": "진리롤 말씀하심",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": -187,
             "dy": 34
@@ -1166,10 +1166,10 @@
           "color": "#7c3aed",
           "memo": "예수께서 대답하시되 내 나라는 이 세상에 속한 것이 아니라 만일 내 나라가 이 세상에 속한 것이었더면 내 종들이 싸워 나로 유대인들에게 넘기우지 않게 하였으리라 이제 내 나라는 여기에 속한 것이 아니니라",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 74,
-            "dy": -75
+            "dx": 69,
+            "dy": -198
           },
           "collapsed": false,
           "children": [],
@@ -1185,8 +1185,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 39,
-            "dy": -20
+            "dx": 67,
+            "dy": -36
           },
           "collapsed": false,
           "children": [],
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427352607
+  "updatedAt": 1797427357194
 }
