@@ -1357,9 +1357,7 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [
-            "n_lzjld7n"
-          ],
+          "children": [],
           "x": 682,
           "y": 375,
           "edgeLabel": "",
@@ -1405,7 +1403,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_lzjld7n"
+          ],
           "x": 696,
           "y": 458,
           "edgeLabel": "",
@@ -1417,7 +1417,7 @@
         },
         "n_lzjld7n": {
           "id": "n_lzjld7n",
-          "parentId": "n_0xj9j7e",
+          "parentId": "n_wopo7b8",
           "text": "요한복음 16:11",
           "color": "#7c3aed",
           "memo": "심판에 대하여라 함은 이 세상 임금이 심판을 받았음이니라",
@@ -1429,8 +1429,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 824,
-          "y": 391
+          "x": 830,
+          "y": 373
         },
         "n_1pqbwm4": {
           "id": "n_1pqbwm4",
@@ -1973,5 +1973,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797427664840
+  "updatedAt": 1797427756790
 }
