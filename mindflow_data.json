@@ -547,6 +547,7 @@
           "collapsed": false,
           "children": [
             "n_rqe0qds",
+            "n_dtml90e",
             "n_llohzgf"
           ],
           "x": -379,
@@ -631,6 +632,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "점검 전에 할것 <br>모든 동작을 잡아놔야 한다( 모터도 마찬가지임)"
+        },
+        "n_dtml90e": {
+          "id": "n_dtml90e",
+          "parentId": "n_zjozou2",
+          "text": "새 항목",
+          "color": "#65a30d",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -278,
+          "y": 105
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -1976,5 +1994,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797428886128
+  "updatedAt": 1797428912112
 }
