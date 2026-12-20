@@ -2732,7 +2732,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_3nbwkmg"
+            "n_3nbwkmg",
+            "n_oen8bvh"
           ],
           "x": -59,
           "y": -189
@@ -2759,6 +2760,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "주님은 교회를 두셨다<br>교회는 주님의 몸이다"
+        },
+        "n_oen8bvh": {
+          "id": "n_oen8bvh",
+          "parentId": "n_j4mv4qj",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -70,
+          "y": -310
         }
       },
       "folderId": null
@@ -2783,5 +2801,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736470699
+  "updatedAt": 1797736475531
 }
