@@ -2264,11 +2264,11 @@
         "n_cit61q9": {
           "id": "n_cit61q9",
           "parentId": "n_faho5kl",
-          "text": "새 아이디어",
+          "text": "가룟 유다",
           "color": "#059669",
-          "memo": "",
+          "memo": "돈 // 돈",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2279,9 +2279,12 @@
           ],
           "x": 346,
           "y": 610,
-          "customW": 123,
-          "customH": 44,
-          "customFontSize": 14
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "lg",
+          "oppose": false,
+          "memoHtml": "돈 // 돈"
         },
         "n_d7tyrnz": {
           "id": "n_d7tyrnz",
@@ -2323,5 +2326,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733485395
+  "updatedAt": 1797733522755
 }
