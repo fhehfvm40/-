@@ -2816,7 +2816,7 @@
           "parentId": "n_j4mv4qj",
           "text": "영혼 전도",
           "color": "#059669",
-          "memo": "기쁨",
+          "memo": "기쁨/ 이땅에서만 가능",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
@@ -2832,7 +2832,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "기쁨"
+          "memoHtml": "기쁨/ 이땅에서만 가능"
         }
       },
       "folderId": null
@@ -2857,5 +2857,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736833006
+  "updatedAt": 1797736867903
 }
