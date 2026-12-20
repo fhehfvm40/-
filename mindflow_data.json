@@ -2055,11 +2055,11 @@
         "n_o66jmpf": {
           "id": "n_o66jmpf",
           "parentId": "n_tflp8xy",
-          "text": "새 아이디어",
+          "text": "구원과 보답",
           "color": "#059669",
-          "memo": "",
+          "memo": "영원한생명 / 영광",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2067,7 +2067,13 @@
           "collapsed": false,
           "children": [],
           "x": 222,
-          "y": 218
+          "y": 218,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "영원한생명 / 영광"
         }
       },
       "folderId": null
@@ -2092,5 +2098,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732306916
+  "updatedAt": 1797732336734
 }
