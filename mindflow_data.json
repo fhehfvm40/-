@@ -2001,9 +2001,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_g1grl07",
-            "n_c9o60if",
-            "n_7peo3y8"
+            "n_c9o60if"
           ],
           "x": 0,
           "y": 0,
@@ -2012,24 +2010,10 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
-        },
-        "n_g1grl07": {
-          "id": "n_g1grl07",
-          "parentId": "n_e95ro5h",
-          "text": "핵심 아이디어 1",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 185,
-          "y": -34
+          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "customW": 174,
+          "customH": 69,
+          "customFontSize": 17
         },
         "n_c9o60if": {
           "id": "n_c9o60if",
@@ -2047,23 +2031,6 @@
           "children": [],
           "x": -185,
           "y": 0
-        },
-        "n_7peo3y8": {
-          "id": "n_7peo3y8",
-          "parentId": "n_e95ro5h",
-          "text": "참고 자료",
-          "color": "#7c3aed",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 185,
-          "y": 34
         }
       },
       "folderId": null
@@ -2088,5 +2055,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732232423
+  "updatedAt": 1797732241872
 }
