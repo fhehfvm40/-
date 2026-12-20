@@ -2042,15 +2042,15 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -43,
-            "dy": 67
+            "dx": -209,
+            "dy": 53
           },
           "collapsed": false,
           "children": [
             "n_o66jmpf"
           ],
-          "x": 82,
-          "y": 158
+          "x": 84,
+          "y": 120
         },
         "n_o66jmpf": {
           "id": "n_o66jmpf",
@@ -2061,19 +2061,38 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -53,
+            "dy": 81
           },
           "collapsed": false,
-          "children": [],
-          "x": 222,
-          "y": 218,
+          "children": [
+            "n_u7f8twi"
+          ],
+          "x": 211,
+          "y": 72,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
           "memoHtml": "영원한생명 / 영광"
+        },
+        "n_u7f8twi": {
+          "id": "n_u7f8twi",
+          "parentId": "n_o66jmpf",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 351,
+          "y": 132
         }
       },
       "folderId": null
@@ -2098,5 +2117,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732336734
+  "updatedAt": 1797732350168
 }
