@@ -2629,7 +2629,7 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 64,
+            "dx": 63,
             "dy": 27
           },
           "collapsed": false,
@@ -2666,5 +2666,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735856316
+  "updatedAt": 1797735860488
 }
