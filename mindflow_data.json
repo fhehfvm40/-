@@ -2706,7 +2706,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_j4mv4qj"
+          ],
           "x": -85,
           "y": -76,
           "edgeLabel": "",
@@ -2715,6 +2717,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": ""
+        },
+        "n_j4mv4qj": {
+          "id": "n_j4mv4qj",
+          "parentId": "n_t8sdfcj",
+          "text": "골로새서 1:24",
+          "color": "#059669",
+          "memo": "내가 이제 너희를 위하여 받는 괴로움을 기뻐하고 그리스도의 남은 고난을 그의 몸된 교회를 위하여 내 육체에 채우노라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 55,
+          "y": -16
         }
       },
       "folderId": null
@@ -2739,5 +2758,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736288388
+  "updatedAt": 1797736342526
 }
