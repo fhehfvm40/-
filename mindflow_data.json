@@ -2814,11 +2814,11 @@
         "n_tb17ku3": {
           "id": "n_tb17ku3",
           "parentId": "n_j4mv4qj",
-          "text": "새 아이디어",
+          "text": "영혼 전도",
           "color": "#059669",
-          "memo": "",
+          "memo": "기쁨",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2826,7 +2826,13 @@
           "collapsed": false,
           "children": [],
           "x": 81,
-          "y": -129
+          "y": -129,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "기쁨"
         }
       },
       "folderId": null
@@ -2851,5 +2857,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736802972
+  "updatedAt": 1797736820057
 }
