@@ -2092,8 +2092,7 @@
           "collapsed": false,
           "children": [
             "n_1liddym",
-            "n_faho5kl",
-            "n_bt2vbry"
+            "n_faho5kl"
           ],
           "x": 289,
           "y": -46,
@@ -2160,7 +2159,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_2sdl62m"
+            "n_2sdl62m",
+            "n_bt2vbry"
           ],
           "x": 286,
           "y": 177,
@@ -2215,7 +2215,7 @@
         },
         "n_bt2vbry": {
           "id": "n_bt2vbry",
-          "parentId": "n_u7f8twi",
+          "parentId": "n_faho5kl",
           "text": "거라사인",
           "color": "#059669",
           "memo": "이세상 육신에 관심",
@@ -2227,8 +2227,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 356,
-          "y": 257,
+          "x": 427,
+          "y": 280,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2259,5 +2259,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733238954
+  "updatedAt": 1797733245863
 }
