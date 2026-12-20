@@ -2148,8 +2148,8 @@
             "n_j2rxdac",
             "n_cit61q9"
           ],
-          "x": 388,
-          "y": 219,
+          "x": 369,
+          "y": 207,
           "edgeLabel": "반대",
           "fillColor": "",
           "shape": "rounded",
@@ -2171,8 +2171,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 674,
-          "y": 234
+          "x": 655,
+          "y": 222
         },
         "n_2sdl62m": {
           "id": "n_2sdl62m",
@@ -2190,8 +2190,8 @@
           "children": [
             "n_26udlzq"
           ],
-          "x": 544,
-          "y": 228,
+          "x": 525,
+          "y": 216,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2213,8 +2213,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 529,
-          "y": 322,
+          "x": 510,
+          "y": 310,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2236,8 +2236,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 529,
-          "y": 436,
+          "x": 510,
+          "y": 424,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2262,8 +2262,8 @@
             "n_d7tyrnz",
             "n_wexcuui"
           ],
-          "x": 448,
-          "y": 652,
+          "x": 429,
+          "y": 640,
           "edgeLabel": "거듭남x",
           "fillColor": "#fce7f3",
           "shape": "circle",
@@ -2288,8 +2288,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 578,
-          "y": 656
+          "x": 559,
+          "y": 644
         },
         "n_knvsz3k": {
           "id": "n_knvsz3k",
@@ -2427,8 +2427,8 @@
           "children": [
             "n_pt033i7"
           ],
-          "x": 436,
-          "y": 883,
+          "x": 417,
+          "y": 871,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2450,8 +2450,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 434,
-          "y": 990
+          "x": 415,
+          "y": 978
         },
         "n_vufi2k8": {
           "id": "n_vufi2k8",
@@ -2574,5 +2574,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735503581
+  "updatedAt": 1797735507000
 }
