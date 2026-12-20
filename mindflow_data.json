@@ -2732,7 +2732,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_oen8bvh"
+            "n_oen8bvh",
+            "n_tb17ku3"
           ],
           "x": -59,
           "y": -189
@@ -2753,8 +2754,8 @@
           "children": [
             "n_k80sdrk"
           ],
-          "x": -193,
-          "y": -457,
+          "x": -366,
+          "y": -515,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2771,15 +2772,15 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 79,
-            "dy": -61
+            "dx": -46,
+            "dy": -135
           },
           "collapsed": false,
           "children": [
             "n_3nbwkmg"
           ],
-          "x": -70,
-          "y": -310,
+          "x": -243,
+          "y": -368,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2801,14 +2802,31 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -254,
-          "y": -562,
+          "x": -427,
+          "y": -620,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
           "memoHtml": "임금이 대답하여 가라사대 내가 진실로 너희에게 이르노니 너희가 여기 내 형제 중에 지극히 작은 자 하나에게 한 것이 곧 내게 한 것이니라 하시고<br><br>성도가 크다 "
+        },
+        "n_tb17ku3": {
+          "id": "n_tb17ku3",
+          "parentId": "n_j4mv4qj",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 81,
+          "y": -129
         }
       },
       "folderId": null
@@ -2833,5 +2851,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736768249
+  "updatedAt": 1797736802972
 }
