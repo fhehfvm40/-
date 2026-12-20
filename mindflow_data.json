@@ -2093,8 +2093,7 @@
           "children": [
             "n_1liddym",
             "n_faho5kl",
-            "n_knvsz3k",
-            "n_tsujq59"
+            "n_knvsz3k"
           ],
           "x": 274,
           "y": -54,
@@ -2320,7 +2319,8 @@
           "collapsed": false,
           "children": [
             "n_d4whr88",
-            "n_p54e9kz"
+            "n_p54e9kz",
+            "n_tsujq59"
           ],
           "x": 280,
           "y": -202,
@@ -2379,7 +2379,7 @@
         },
         "n_tsujq59": {
           "id": "n_tsujq59",
-          "parentId": "n_u7f8twi",
+          "parentId": "n_knvsz3k",
           "text": "형제 사랑",
           "color": "#059669",
           "memo": "",
@@ -2391,8 +2391,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 287,
-          "y": -221,
+          "x": 410,
+          "y": -383,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2423,5 +2423,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733998698
+  "updatedAt": 1797734004425
 }
