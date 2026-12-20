@@ -2320,7 +2320,12 @@
           "children": [],
           "x": 280,
           "y": -202,
-          "edgeLabel": "의미"
+          "edgeLabel": "의미",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "또<span style=\"color:rgb(220, 38, 38);\"> 새 영을</span> 너희 속에 두고<span style=\"color:rgb(220, 38, 38);\"> 새 마음을</span> 너희에게 주되 너희 육신에서 굳은 마음을 제하고 부드러운 마음을 줄 것이며"
         }
       },
       "folderId": null
@@ -2345,5 +2350,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733762585
+  "updatedAt": 1797733822557
 }
