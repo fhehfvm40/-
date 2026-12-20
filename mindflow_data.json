@@ -2050,8 +2050,8 @@
           "children": [
             "n_u7f8twi"
           ],
-          "x": 211,
-          "y": 72,
+          "x": 207,
+          "y": 110,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2077,8 +2077,8 @@
             "n_faho5kl",
             "n_knvsz3k"
           ],
-          "x": 274,
-          "y": -54,
+          "x": 270,
+          "y": -16,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2100,8 +2100,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 540,
-          "y": -50
+          "x": 536,
+          "y": -12
         },
         "n_1liddym": {
           "id": "n_1liddym",
@@ -2119,8 +2119,8 @@
           "children": [
             "n_cwnosc9"
           ],
-          "x": 408,
-          "y": -53,
+          "x": 404,
+          "y": -15,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2147,8 +2147,8 @@
             "n_j2rxdac",
             "n_cit61q9"
           ],
-          "x": 271,
-          "y": 169,
+          "x": 267,
+          "y": 207,
           "edgeLabel": "반대",
           "fillColor": "",
           "shape": "rounded",
@@ -2170,8 +2170,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 557,
-          "y": 184
+          "x": 553,
+          "y": 222
         },
         "n_2sdl62m": {
           "id": "n_2sdl62m",
@@ -2189,8 +2189,8 @@
           "children": [
             "n_26udlzq"
           ],
-          "x": 427,
-          "y": 178,
+          "x": 423,
+          "y": 216,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2212,8 +2212,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 412,
-          "y": 272,
+          "x": 408,
+          "y": 310,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2235,8 +2235,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 412,
-          "y": 386,
+          "x": 408,
+          "y": 424,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2261,8 +2261,8 @@
             "n_d7tyrnz",
             "n_wexcuui"
           ],
-          "x": 331,
-          "y": 602,
+          "x": 327,
+          "y": 640,
           "edgeLabel": "거듭남x",
           "fillColor": "#fce7f3",
           "shape": "circle",
@@ -2287,8 +2287,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 461,
-          "y": 606
+          "x": 457,
+          "y": 644
         },
         "n_knvsz3k": {
           "id": "n_knvsz3k",
@@ -2309,8 +2309,8 @@
             "n_tsujq59",
             "n_aknx1az"
           ],
-          "x": 280,
-          "y": -202,
+          "x": 276,
+          "y": -164,
           "edgeLabel": "의미",
           "fillColor": "",
           "shape": "rounded",
@@ -2332,8 +2332,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 195,
-          "y": -380,
+          "x": 191,
+          "y": -342,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2355,8 +2355,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 300,
-          "y": -382,
+          "x": 296,
+          "y": -344,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2378,8 +2378,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 410,
-          "y": -383,
+          "x": 406,
+          "y": -345,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2401,8 +2401,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 524,
-          "y": -384,
+          "x": 520,
+          "y": -346,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2426,8 +2426,8 @@
           "children": [
             "n_pt033i7"
           ],
-          "x": 319,
-          "y": 833,
+          "x": 315,
+          "y": 871,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2449,8 +2449,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 317,
-          "y": 940
+          "x": 313,
+          "y": 978
         }
       },
       "folderId": null
@@ -2475,5 +2475,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735084681
+  "updatedAt": 1797735155432
 }
