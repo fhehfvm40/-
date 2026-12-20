@@ -2623,19 +2623,25 @@
         "n_v32gv0b": {
           "id": "n_v32gv0b",
           "parentId": "n_fofr8y9",
-          "text": "새 아이디어",
+          "text": "롯과 데마",
           "color": "#059669",
-          "memo": "",
+          "memo": "보답못함",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 64,
+            "dy": 27
           },
           "collapsed": false,
           "children": [],
           "x": -49,
-          "y": 995
+          "y": 995,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "보답못함"
         }
       },
       "folderId": null
@@ -2660,5 +2666,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735815718
+  "updatedAt": 1797735856316
 }
