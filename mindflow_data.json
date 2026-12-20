@@ -2277,8 +2277,8 @@
           "children": [],
           "x": 346,
           "y": 610,
-          "customW": 141,
-          "customH": 43,
+          "customW": 123,
+          "customH": 44,
           "customFontSize": 14
         }
       },
@@ -2304,5 +2304,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733429913
+  "updatedAt": 1797733434158
 }
