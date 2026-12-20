@@ -2657,7 +2657,9 @@
             "dy": 54
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_tqyn956"
+          ],
           "x": -270,
           "y": 521,
           "edgeLabel": "",
@@ -2666,6 +2668,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "희생이 들어간다 "
+        },
+        "n_tqyn956": {
+          "id": "n_tqyn956",
+          "parentId": "n_8llau0k",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -130,
+          "y": 581
         }
       },
       "folderId": null
@@ -2690,5 +2709,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736043819
+  "updatedAt": 1797736052445
 }
