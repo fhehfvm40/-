@@ -2001,7 +2001,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_c9o60if"
+            "n_c9o60if",
+            "n_tflp8xy"
           ],
           "x": 0,
           "y": 0,
@@ -2031,6 +2032,23 @@
           "children": [],
           "x": -185,
           "y": 0
+        },
+        "n_tflp8xy": {
+          "id": "n_tflp8xy",
+          "parentId": "n_e95ro5h",
+          "text": "누가복음 23:32",
+          "color": "#059669",
+          "memo": "해골이라 하는 곳에 이르러 거기서 예수를 십자가에 못 박고 두 행악자도 그렇게 하니 하나는 우편에, 하나는 좌편에 있더라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 140,
+          "y": 60
         }
       },
       "folderId": null
@@ -2055,5 +2073,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732241872
+  "updatedAt": 1797732283641
 }
