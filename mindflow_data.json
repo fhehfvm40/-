@@ -2128,10 +2128,10 @@
           "color": "#059669",
           "memo": "예수님에대한 간절함",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
-            "dx": -55,
-            "dy": 46
+            "dx": -133,
+            "dy": 50
           },
           "collapsed": false,
           "children": [
@@ -2344,5 +2344,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733723800
+  "updatedAt": 1797733731080
 }
