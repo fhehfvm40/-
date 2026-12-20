@@ -2764,19 +2764,25 @@
         "n_oen8bvh": {
           "id": "n_oen8bvh",
           "parentId": "n_j4mv4qj",
-          "text": "새 항목",
+          "text": "형제우애",
           "color": "#059669",
-          "memo": "",
+          "memo": "형제 자매 편안한 생할을 하게 하는것",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -6,
+            "dy": -230
           },
           "collapsed": false,
           "children": [],
           "x": -70,
-          "y": -310
+          "y": -310,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "형제 자매 편안한 생할을 하게 하는것"
         }
       },
       "folderId": null
@@ -2801,5 +2807,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736475531
+  "updatedAt": 1797736570555
 }
