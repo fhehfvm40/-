@@ -2841,12 +2841,12 @@
           "parentId": "n_tb17ku3",
           "text": "주님의 마음을 아는성도",
           "color": "#059669",
-          "memo": "",
+          "memo": "10명 아들 이야기 (한아들 나감)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 62,
+            "dy": -82
           },
           "collapsed": false,
           "children": [],
@@ -2857,7 +2857,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "10명 아들 이야기 (한아들 나감)"
         }
       },
       "folderId": null
@@ -2882,5 +2882,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797737109439
+  "updatedAt": 1797737161266
 }
