@@ -2770,8 +2770,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 43,
-            "dy": -222
+            "dx": 170,
+            "dy": -207
           },
           "collapsed": false,
           "children": [],
@@ -2807,5 +2807,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736575526
+  "updatedAt": 1797736578851
 }
