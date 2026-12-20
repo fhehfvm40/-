@@ -2148,7 +2148,7 @@
         "n_faho5kl": {
           "id": "n_faho5kl",
           "parentId": "n_o66jmpf",
-          "text": "새 항목",
+          "text": "구원 기회x",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2159,8 +2159,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 289,
-          "y": 24
+          "x": 317,
+          "y": 112,
+          "edgeLabel": "반대",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2185,5 +2191,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732978148
+  "updatedAt": 1797733020876
 }
