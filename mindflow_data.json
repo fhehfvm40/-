@@ -2086,8 +2086,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 89,
-            "dy": -330
+            "dx": 92,
+            "dy": 36
           },
           "collapsed": false,
           "children": [
@@ -2318,8 +2318,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 414,
-          "y": 6
+          "x": 254,
+          "y": -225
         }
       },
       "folderId": null
@@ -2344,5 +2344,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733731080
+  "updatedAt": 1797733736172
 }
