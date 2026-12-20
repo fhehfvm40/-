@@ -2468,8 +2468,7 @@
           "collapsed": false,
           "children": [
             "n_e8gaqp7",
-            "n_fofr8y9",
-            "n_0541mmd"
+            "n_fofr8y9"
           ],
           "x": -25,
           "y": 521,
@@ -2591,13 +2590,15 @@
             "dy": -36
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_0541mmd"
+          ],
           "x": 84,
           "y": 776
         },
         "n_0541mmd": {
           "id": "n_0541mmd",
-          "parentId": "n_vufi2k8",
+          "parentId": "n_eha8qbv",
           "text": "예수님께 드리지 못함",
           "color": "#059669",
           "memo": "",
@@ -2609,8 +2610,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -47,
-          "y": 902,
+          "x": 84,
+          "y": 879,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2641,5 +2642,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735695317
+  "updatedAt": 1797735704070
 }
