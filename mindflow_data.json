@@ -2441,9 +2441,28 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_pt033i7"
+          ],
           "x": 319,
           "y": 833
+        },
+        "n_pt033i7": {
+          "id": "n_pt033i7",
+          "parentId": "n_wexcuui",
+          "text": "요한복음 13:1",
+          "color": "#059669",
+          "memo": "유월절 전에 예수께서 자기가 세상을 떠나 아버지께로 돌아가실 때가 이른 줄 아시고 세상에 있는 자기 사람들을 사랑하시되 끝까지 사랑하시니라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 459,
+          "y": 893
         }
       },
       "folderId": null
@@ -2468,5 +2487,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797734621538
+  "updatedAt": 1797734691136
 }
