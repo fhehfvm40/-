@@ -2733,8 +2733,7 @@
           "collapsed": false,
           "children": [
             "n_oen8bvh",
-            "n_tb17ku3",
-            "n_t9fi2y7"
+            "n_tb17ku3"
           ],
           "x": -59,
           "y": -189
@@ -2825,7 +2824,9 @@
             "dy": -20
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_t9fi2y7"
+          ],
           "x": 18,
           "y": -286,
           "edgeLabel": "",
@@ -2837,8 +2838,8 @@
         },
         "n_t9fi2y7": {
           "id": "n_t9fi2y7",
-          "parentId": "n_j4mv4qj",
-          "text": "새 항목",
+          "parentId": "n_tb17ku3",
+          "text": "주님의 마음을 아는성도",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2849,8 +2850,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 18,
-          "y": -216
+          "x": 41,
+          "y": -314,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2875,5 +2882,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736892945
+  "updatedAt": 1797736910876
 }
