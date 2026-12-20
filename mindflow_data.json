@@ -2161,7 +2161,8 @@
           "children": [
             "n_2sdl62m",
             "n_bt2vbry",
-            "n_j2rxdac"
+            "n_j2rxdac",
+            "n_cit61q9"
           ],
           "x": 286,
           "y": 177,
@@ -2259,6 +2260,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "유전 / 자기 의 /사람의 영광"
+        },
+        "n_cit61q9": {
+          "id": "n_cit61q9",
+          "parentId": "n_faho5kl",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 426,
+          "y": 237
         }
       },
       "folderId": null
@@ -2283,5 +2301,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733383592
+  "updatedAt": 1797733400760
 }
