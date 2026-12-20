@@ -1992,9 +1992,9 @@
           "parentId": null,
           "text": "두가지 기회",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": -47,
             "dy": 128
@@ -2011,7 +2011,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memoHtml": "",
           "customW": 174,
           "customH": 69,
           "customFontSize": 17
@@ -2047,8 +2047,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 140,
-          "y": 60
+          "x": 162,
+          "y": -104
         }
       },
       "folderId": null
@@ -2073,5 +2073,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732283641
+  "updatedAt": 1797732290748
 }
