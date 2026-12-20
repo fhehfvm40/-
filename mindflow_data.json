@@ -2380,7 +2380,7 @@
         "n_tsujq59": {
           "id": "n_tsujq59",
           "parentId": "n_u7f8twi",
-          "text": "새 항목",
+          "text": "형제 사랑",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2391,8 +2391,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 280,
-          "y": -132
+          "x": 287,
+          "y": -221,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2417,5 +2423,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733984074
+  "updatedAt": 1797733998698
 }
