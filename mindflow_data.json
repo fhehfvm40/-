@@ -2683,8 +2683,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -130,
-          "y": 581,
+          "x": -267,
+          "y": 630,
           "edgeLabel": "상대방 입장",
           "fillColor": "",
           "shape": "rounded",
@@ -2715,5 +2715,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736106409
+  "updatedAt": 1797736115353
 }
