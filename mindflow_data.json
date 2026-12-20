@@ -2686,8 +2686,8 @@
           "x": -267,
           "y": 630,
           "edgeLabel": "상대방 입장",
-          "fillColor": "",
-          "shape": "rounded",
+          "fillColor": "#dcfce7",
+          "shape": "pill",
           "size": "md",
           "oppose": false,
           "memoHtml": ""
@@ -2715,5 +2715,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736115353
+  "updatedAt": 1797736139393
 }
