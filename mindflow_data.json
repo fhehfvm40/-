@@ -2313,8 +2313,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 58,
-            "dy": -27
+            "dx": 85,
+            "dy": -119
           },
           "collapsed": false,
           "children": [
@@ -2332,7 +2332,7 @@
         "n_d4whr88": {
           "id": "n_d4whr88",
           "parentId": "n_knvsz3k",
-          "text": "새 아이디어",
+          "text": "하나님 말씀 순종",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2344,7 +2344,13 @@
           "collapsed": false,
           "children": [],
           "x": 420,
-          "y": -142
+          "y": -142,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2369,5 +2375,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733904054
+  "updatedAt": 1797733924721
 }
