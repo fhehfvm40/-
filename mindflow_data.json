@@ -1983,21 +1983,21 @@
     },
     {
       "id": "m_1797732170549",
-      "title": "새 마인드맵 5",
+      "title": "두가지 기회",
       "layout": "free",
       "rootId": "n_e95ro5h",
       "nodes": {
         "n_e95ro5h": {
           "id": "n_e95ro5h",
           "parentId": null,
-          "text": "새 마인드맵 5",
+          "text": "두가지 기회",
           "color": "#2563eb",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 125,
-            "dy": -36
+            "dx": -47,
+            "dy": 128
           },
           "collapsed": false,
           "children": [
@@ -2006,7 +2006,13 @@
             "n_7peo3y8"
           ],
           "x": 0,
-          "y": 0
+          "y": 0,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
         },
         "n_g1grl07": {
           "id": "n_g1grl07",
@@ -2082,5 +2088,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732212654
+  "updatedAt": 1797732232423
 }
