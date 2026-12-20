@@ -2732,7 +2732,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_3nbwkmg",
             "n_oen8bvh"
           ],
           "x": -59,
@@ -2740,20 +2739,20 @@
         },
         "n_3nbwkmg": {
           "id": "n_3nbwkmg",
-          "parentId": "n_j4mv4qj",
+          "parentId": "n_oen8bvh",
           "text": "교회를 사랑",
           "color": "#059669",
           "memo": "주님은 교회를 두셨다\n교회는 주님의 몸이다",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -50,
+            "dy": -168
           },
           "collapsed": false,
           "children": [],
-          "x": -231,
-          "y": -438,
+          "x": -236,
+          "y": -436,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2770,11 +2769,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 170,
-            "dy": -207
+            "dx": 78,
+            "dy": -63
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_3nbwkmg"
+          ],
           "x": -70,
           "y": -310,
           "edgeLabel": "",
@@ -2807,5 +2808,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736578851
+  "updatedAt": 1797736590775
 }
