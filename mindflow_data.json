@@ -2240,11 +2240,11 @@
         "n_j2rxdac": {
           "id": "n_j2rxdac",
           "parentId": "n_u7f8twi",
-          "text": "새 항목",
+          "text": "종교가들",
           "color": "#059669",
-          "memo": "",
+          "memo": "유전 / 자기 의 /사람의 영광",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2252,7 +2252,13 @@
           "collapsed": false,
           "children": [],
           "x": 286,
-          "y": 247
+          "y": 247,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "유전 / 자기 의 /사람의 영광"
         }
       },
       "folderId": null
@@ -2277,5 +2283,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733274191
+  "updatedAt": 1797733307112
 }
