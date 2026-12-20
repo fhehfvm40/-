@@ -2049,8 +2049,7 @@
           "collapsed": false,
           "children": [
             "n_u7f8twi",
-            "n_vufi2k8",
-            "n_fofr8y9"
+            "n_vufi2k8"
           ],
           "x": 207,
           "y": 110,
@@ -2468,7 +2467,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_e8gaqp7"
+            "n_e8gaqp7",
+            "n_fofr8y9"
           ],
           "x": -25,
           "y": 521,
@@ -2554,8 +2554,8 @@
         },
         "n_fofr8y9": {
           "id": "n_fofr8y9",
-          "parentId": "n_o66jmpf",
-          "text": "새 항목",
+          "parentId": "n_vufi2k8",
+          "text": "보답 기회 x",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2566,8 +2566,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -25,
-          "y": 591
+          "x": -21,
+          "y": 537,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": true,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2592,5 +2598,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735557229
+  "updatedAt": 1797735584035
 }
