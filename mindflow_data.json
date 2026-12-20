@@ -2159,9 +2159,7 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [
-            "n_26udlzq"
-          ],
+          "children": [],
           "x": 286,
           "y": 177,
           "edgeLabel": "반대",
@@ -2173,20 +2171,20 @@
         },
         "n_26udlzq": {
           "id": "n_26udlzq",
-          "parentId": "n_faho5kl",
+          "parentId": "n_2sdl62m",
           "text": "누가복음 18:23",
           "color": "#059669",
           "memo": "그 사람이 큰 부자인고로 이 말씀을 듣고 심히 근심하더라",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -42,
-            "dy": 51
+            "dx": 79,
+            "dy": 82
           },
           "collapsed": false,
           "children": [],
-          "x": 423,
-          "y": 194
+          "x": 473,
+          "y": 319
         },
         "n_2sdl62m": {
           "id": "n_2sdl62m",
@@ -2197,11 +2195,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 354,
+            "dy": -65
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_26udlzq"
+          ],
           "x": 286,
           "y": 247,
           "edgeLabel": "",
@@ -2234,5 +2234,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733113840
+  "updatedAt": 1797733126825
 }
