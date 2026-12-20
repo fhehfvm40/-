@@ -2285,7 +2285,10 @@
           "shape": "circle",
           "size": "lg",
           "oppose": false,
-          "memoHtml": "예수님 따랏지만  육신적 계산 <br>마음 /생활 변화 xx"
+          "memoHtml": "예수님 따랏지만  육신적 계산 <br>마음 /생활 변화 xx",
+          "customW": 108,
+          "customH": 108,
+          "customFontSize": 22
         },
         "n_d7tyrnz": {
           "id": "n_d7tyrnz",
@@ -2447,5 +2450,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797734517130
+  "updatedAt": 1797734522057
 }
