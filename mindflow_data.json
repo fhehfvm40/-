@@ -2492,8 +2492,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_0fghc2m",
-            "n_8q27aec"
+            "n_0fghc2m"
           ],
           "x": 121,
           "y": 520,
@@ -2517,7 +2516,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_8q27aec"
+          ],
           "x": 250,
           "y": 525,
           "edgeLabel": "",
@@ -2529,7 +2530,7 @@
         },
         "n_8q27aec": {
           "id": "n_8q27aec",
-          "parentId": "n_e8gaqp7",
+          "parentId": "n_0fghc2m",
           "text": "예수님 복음과 함께 기념",
           "color": "#059669",
           "memo": "",
@@ -2541,8 +2542,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 281,
-          "y": 648,
+          "x": 390,
+          "y": 515,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2573,5 +2574,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735456857
+  "updatedAt": 1797735466772
 }
