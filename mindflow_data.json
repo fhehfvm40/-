@@ -2649,9 +2649,9 @@
           "parentId": "n_vufi2k8",
           "text": "제대로 보답",
           "color": "#059669",
-          "memo": "",
+          "memo": "희생이 들어간다",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2665,7 +2665,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "희생이 들어간다 "
         }
       },
       "folderId": null
@@ -2690,5 +2690,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735889112
+  "updatedAt": 1797736037523
 }
