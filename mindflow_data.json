@@ -2005,8 +2005,8 @@
             "n_t8sdfcj",
             "n_lc1u76n"
           ],
-          "x": -68,
-          "y": 93,
+          "x": -108,
+          "y": 120,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2033,8 +2033,8 @@
           "children": [
             "n_o66jmpf"
           ],
-          "x": 98,
-          "y": 109
+          "x": 58,
+          "y": 136
         },
         "n_o66jmpf": {
           "id": "n_o66jmpf",
@@ -2053,8 +2053,8 @@
             "n_u7f8twi",
             "n_vufi2k8"
           ],
-          "x": 221,
-          "y": 99,
+          "x": 181,
+          "y": 126,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2080,8 +2080,8 @@
             "n_faho5kl",
             "n_knvsz3k"
           ],
-          "x": 405,
-          "y": -15,
+          "x": 365,
+          "y": 12,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2103,8 +2103,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 671,
-          "y": -11
+          "x": 631,
+          "y": 16
         },
         "n_1liddym": {
           "id": "n_1liddym",
@@ -2122,8 +2122,8 @@
           "children": [
             "n_cwnosc9"
           ],
-          "x": 539,
-          "y": -14,
+          "x": 499,
+          "y": 13,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2150,8 +2150,8 @@
             "n_j2rxdac",
             "n_cit61q9"
           ],
-          "x": 383,
-          "y": 196,
+          "x": 343,
+          "y": 223,
           "edgeLabel": "반대",
           "fillColor": "",
           "shape": "rounded",
@@ -2173,8 +2173,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 669,
-          "y": 211
+          "x": 629,
+          "y": 238
         },
         "n_2sdl62m": {
           "id": "n_2sdl62m",
@@ -2192,8 +2192,8 @@
           "children": [
             "n_26udlzq"
           ],
-          "x": 539,
-          "y": 205,
+          "x": 499,
+          "y": 232,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2215,8 +2215,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 524,
-          "y": 299,
+          "x": 484,
+          "y": 326,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2238,8 +2238,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 524,
-          "y": 413,
+          "x": 484,
+          "y": 440,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2264,8 +2264,8 @@
             "n_d7tyrnz",
             "n_wexcuui"
           ],
-          "x": 443,
-          "y": 629,
+          "x": 403,
+          "y": 656,
           "edgeLabel": "거듭남x",
           "fillColor": "#fce7f3",
           "shape": "circle",
@@ -2290,8 +2290,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 573,
-          "y": 633
+          "x": 533,
+          "y": 660
         },
         "n_knvsz3k": {
           "id": "n_knvsz3k",
@@ -2312,8 +2312,8 @@
             "n_tsujq59",
             "n_aknx1az"
           ],
-          "x": 411,
-          "y": -163,
+          "x": 371,
+          "y": -136,
           "edgeLabel": "의미",
           "fillColor": "",
           "shape": "rounded",
@@ -2335,8 +2335,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 326,
-          "y": -341,
+          "x": 286,
+          "y": -314,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2358,8 +2358,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 431,
-          "y": -343,
+          "x": 391,
+          "y": -316,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2381,8 +2381,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 541,
-          "y": -344,
+          "x": 501,
+          "y": -317,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2404,8 +2404,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 655,
-          "y": -345,
+          "x": 615,
+          "y": -318,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2429,8 +2429,8 @@
           "children": [
             "n_pt033i7"
           ],
-          "x": 431,
-          "y": 860,
+          "x": 391,
+          "y": 887,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2452,8 +2452,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 429,
-          "y": 967
+          "x": 389,
+          "y": 994
         },
         "n_vufi2k8": {
           "id": "n_vufi2k8",
@@ -2473,8 +2473,8 @@
             "n_fofr8y9",
             "n_8llau0k"
           ],
-          "x": -11,
-          "y": 510,
+          "x": -51,
+          "y": 537,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2498,8 +2498,8 @@
           "children": [
             "n_0fghc2m"
           ],
-          "x": 68,
-          "y": 619,
+          "x": 28,
+          "y": 646,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2523,8 +2523,8 @@
           "children": [
             "n_8q27aec"
           ],
-          "x": 197,
-          "y": 624,
+          "x": 157,
+          "y": 651,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2546,8 +2546,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 321,
-          "y": 621,
+          "x": 281,
+          "y": 648,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2572,8 +2572,8 @@
             "n_eha8qbv",
             "n_v32gv0b"
           ],
-          "x": -23,
-          "y": 752,
+          "x": -63,
+          "y": 779,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2597,8 +2597,8 @@
           "children": [
             "n_0541mmd"
           ],
-          "x": 112,
-          "y": 735
+          "x": 72,
+          "y": 762
         },
         "n_0541mmd": {
           "id": "n_0541mmd",
@@ -2614,8 +2614,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 112,
-          "y": 838,
+          "x": 72,
+          "y": 865,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2637,8 +2637,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -35,
-          "y": 984,
+          "x": -75,
+          "y": 1011,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2662,8 +2662,8 @@
           "children": [
             "n_tqyn956"
           ],
-          "x": -256,
-          "y": 510,
+          "x": -296,
+          "y": 537,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2685,8 +2685,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -253,
-          "y": 619,
+          "x": -293,
+          "y": 646,
           "edgeLabel": "상대방 입장",
           "fillColor": "#dcfce7",
           "shape": "pill",
@@ -2710,8 +2710,8 @@
           "children": [
             "n_j4mv4qj"
           ],
-          "x": -52,
-          "y": -68,
+          "x": -92,
+          "y": -41,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2736,8 +2736,8 @@
             "n_oen8bvh",
             "n_tb17ku3"
           ],
-          "x": -59,
-          "y": -189
+          "x": -99,
+          "y": -162
         },
         "n_3nbwkmg": {
           "id": "n_3nbwkmg",
@@ -2755,8 +2755,8 @@
           "children": [
             "n_k80sdrk"
           ],
-          "x": -311,
-          "y": -442,
+          "x": -351,
+          "y": -415,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2780,8 +2780,8 @@
           "children": [
             "n_3nbwkmg"
           ],
-          "x": -188,
-          "y": -295,
+          "x": -228,
+          "y": -268,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2803,8 +2803,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -372,
-          "y": -547,
+          "x": -412,
+          "y": -520,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2828,8 +2828,8 @@
           "children": [
             "n_t9fi2y7"
           ],
-          "x": 18,
-          "y": -286,
+          "x": -22,
+          "y": -259,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2851,8 +2851,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 55,
-          "y": -410,
+          "x": 15,
+          "y": -383,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2874,8 +2874,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -299,
-          "y": 104,
+          "x": -339,
+          "y": 131,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2906,5 +2906,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797737324690
+  "updatedAt": 1797737327997
 }
