@@ -2085,7 +2085,7 @@
           "color": "#059669",
           "memo": "누가복음 23:42 예수께서 이르시되 내가 진실로 네게 이르노니 오늘 네가 나와 함께 낙원에 있으리라 하시니라",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 1,
             "dy": -177
@@ -2159,8 +2159,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 317,
-          "y": 112,
+          "x": 297,
+          "y": -53,
           "edgeLabel": "반대",
           "fillColor": "",
           "shape": "rounded",
@@ -2191,5 +2191,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733020876
+  "updatedAt": 1797733024859
 }
