@@ -2152,7 +2152,7 @@
           "color": "#059669",
           "memo": "이세상것 관심 ..",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2283,5 +2283,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733372763
+  "updatedAt": 1797733383592
 }
