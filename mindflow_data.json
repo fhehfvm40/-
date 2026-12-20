@@ -2279,7 +2279,7 @@
           ],
           "x": 346,
           "y": 610,
-          "edgeLabel": "",
+          "edgeLabel": "거듭남x",
           "fillColor": "",
           "shape": "rounded",
           "size": "lg",
@@ -2326,5 +2326,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733613493
+  "updatedAt": 1797733628368
 }
