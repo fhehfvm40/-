@@ -2191,11 +2191,11 @@
         "n_2sdl62m": {
           "id": "n_2sdl62m",
           "parentId": "n_u7f8twi",
-          "text": "새 항목",
+          "text": "청년 부자",
           "color": "#059669",
-          "memo": "",
+          "memo": "영생보다 재물을 소중히",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2203,7 +2203,13 @@
           "collapsed": false,
           "children": [],
           "x": 286,
-          "y": 247
+          "y": 247,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "영생보다 재물을 소중히"
         }
       },
       "folderId": null
@@ -2228,5 +2234,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733092005
+  "updatedAt": 1797733113840
 }
