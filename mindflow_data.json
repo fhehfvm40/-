@@ -2066,7 +2066,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_u7f8twi"
+            "n_u7f8twi",
+            "n_faho5kl"
           ],
           "x": 211,
           "y": 72,
@@ -2128,8 +2129,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -45,
-            "dy": 83
+            "dx": -55,
+            "dy": 46
           },
           "collapsed": false,
           "children": [
@@ -2143,6 +2144,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "예수님에대한 간절함"
+        },
+        "n_faho5kl": {
+          "id": "n_faho5kl",
+          "parentId": "n_o66jmpf",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 289,
+          "y": 24
         }
       },
       "folderId": null
@@ -2167,5 +2185,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732810563
+  "updatedAt": 1797732978148
 }
