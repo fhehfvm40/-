@@ -2093,8 +2093,7 @@
           "children": [
             "n_1liddym",
             "n_faho5kl",
-            "n_knvsz3k",
-            "n_p54e9kz"
+            "n_knvsz3k"
           ],
           "x": 274,
           "y": -54,
@@ -2319,7 +2318,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_d4whr88"
+            "n_d4whr88",
+            "n_p54e9kz"
           ],
           "x": 280,
           "y": -202,
@@ -2344,8 +2344,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 342,
-          "y": -358,
+          "x": 310,
+          "y": -359,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2355,7 +2355,7 @@
         },
         "n_p54e9kz": {
           "id": "n_p54e9kz",
-          "parentId": "n_u7f8twi",
+          "parentId": "n_knvsz3k",
           "text": "죄 - 괴로움 (즐김x)",
           "color": "#059669",
           "memo": "",
@@ -2367,8 +2367,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 287,
-          "y": -197,
+          "x": 421,
+          "y": -284,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2399,5 +2399,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733962555
+  "updatedAt": 1797733970181
 }
