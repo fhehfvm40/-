@@ -2601,12 +2601,12 @@
           "parentId": "n_eha8qbv",
           "text": "예수님께 드리지 못함",
           "color": "#059669",
-          "memo": "",
+          "memo": "예수님 부활함",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 52,
+            "dy": 58
           },
           "collapsed": false,
           "children": [],
@@ -2617,7 +2617,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "예수님 부활함"
         }
       },
       "folderId": null
@@ -2642,5 +2642,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735704070
+  "updatedAt": 1797735724691
 }
