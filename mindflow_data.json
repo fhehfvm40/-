@@ -2059,7 +2059,7 @@
           "color": "#059669",
           "memo": "영원한생명 / 영광",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": -53,
             "dy": 81
@@ -2080,7 +2080,7 @@
         "n_u7f8twi": {
           "id": "n_u7f8twi",
           "parentId": "n_o66jmpf",
-          "text": "새 아이디어",
+          "text": "구원",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2091,8 +2091,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 351,
-          "y": 132
+          "x": 299,
+          "y": -18,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2117,5 +2123,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732350168
+  "updatedAt": 1797732361059
 }
