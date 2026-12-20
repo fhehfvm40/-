@@ -2433,9 +2433,9 @@
           "parentId": "n_cit61q9",
           "text": "예수님 사랑",
           "color": "#059669",
-          "memo": "",
+          "memo": "예수님 드러내지 않음 / 제자들도 , 유다도 몰랐다 유다가 구원 아닌것을 ...",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2451,7 +2451,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "예수님 드러내지 않음 / 제자들도 , 유다도 몰랐다 유다가 구원 아닌것을 ... "
         },
         "n_pt033i7": {
           "id": "n_pt033i7",
@@ -2493,5 +2493,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797734798680
+  "updatedAt": 1797734902653
 }
