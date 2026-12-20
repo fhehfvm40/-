@@ -2150,9 +2150,9 @@
           "parentId": "n_u7f8twi",
           "text": "구원 기회x",
           "color": "#059669",
-          "memo": "",
+          "memo": "이세상것 관심 ..",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2170,7 +2170,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "이세상것 관심 .."
         },
         "n_26udlzq": {
           "id": "n_26udlzq",
@@ -2283,5 +2283,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733351290
+  "updatedAt": 1797733372763
 }
