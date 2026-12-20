@@ -2275,8 +2275,11 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 426,
-          "y": 237
+          "x": 342,
+          "y": 606,
+          "customW": 149,
+          "customH": 106,
+          "customFontSize": 23
         }
       },
       "folderId": null
@@ -2301,5 +2304,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733400760
+  "updatedAt": 1797733425780
 }
