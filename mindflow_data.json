@@ -1984,7 +1984,7 @@
     {
       "id": "m_1797732170549",
       "title": "새 마인드맵 5",
-      "layout": "radial",
+      "layout": "free",
       "rootId": "n_e95ro5h",
       "nodes": {
         "n_e95ro5h": {
@@ -2082,5 +2082,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732170549
+  "updatedAt": 1797732212654
 }
