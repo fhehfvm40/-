@@ -2356,7 +2356,7 @@
         "n_p54e9kz": {
           "id": "n_p54e9kz",
           "parentId": "n_u7f8twi",
-          "text": "새 항목",
+          "text": "죄 - 괴로움 (즐김x)",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2367,8 +2367,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 280,
-          "y": -132
+          "x": 287,
+          "y": -197,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2393,5 +2399,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733936606
+  "updatedAt": 1797733962555
 }
