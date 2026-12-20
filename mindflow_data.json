@@ -2084,7 +2084,7 @@
           "color": "#059669",
           "memo": "누가복음 23:42 예수께서 이르시되 내가 진실로 네게 이르노니 오늘 네가 나와 함께 낙원에 있으리라 하시니라",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 1,
             "dy": -177
@@ -2094,8 +2094,8 @@
             "n_1liddym",
             "n_faho5kl"
           ],
-          "x": 289,
-          "y": -46,
+          "x": 274,
+          "y": -54,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2117,8 +2117,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 555,
-          "y": -42
+          "x": 540,
+          "y": -50
         },
         "n_1liddym": {
           "id": "n_1liddym",
@@ -2136,8 +2136,8 @@
           "children": [
             "n_cwnosc9"
           ],
-          "x": 423,
-          "y": -45,
+          "x": 408,
+          "y": -53,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2164,8 +2164,8 @@
             "n_j2rxdac",
             "n_cit61q9"
           ],
-          "x": 286,
-          "y": 177,
+          "x": 271,
+          "y": 169,
           "edgeLabel": "반대",
           "fillColor": "",
           "shape": "rounded",
@@ -2187,8 +2187,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 572,
-          "y": 192
+          "x": 557,
+          "y": 184
         },
         "n_2sdl62m": {
           "id": "n_2sdl62m",
@@ -2206,8 +2206,8 @@
           "children": [
             "n_26udlzq"
           ],
-          "x": 442,
-          "y": 186,
+          "x": 427,
+          "y": 178,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2229,8 +2229,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 427,
-          "y": 280,
+          "x": 412,
+          "y": 272,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2252,8 +2252,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 427,
-          "y": 394,
+          "x": 412,
+          "y": 386,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2277,8 +2277,8 @@
           "children": [
             "n_d7tyrnz"
           ],
-          "x": 346,
-          "y": 610,
+          "x": 331,
+          "y": 602,
           "edgeLabel": "거듭남x",
           "fillColor": "",
           "shape": "rounded",
@@ -2300,8 +2300,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 476,
-          "y": 614
+          "x": 461,
+          "y": 606
         }
       },
       "folderId": null
@@ -2326,5 +2326,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733628368
+  "updatedAt": 1797733668645
 }
