@@ -2030,7 +2030,8 @@
           "collapsed": false,
           "children": [
             "n_o66jmpf",
-            "n_vufi2k8"
+            "n_vufi2k8",
+            "n_e8gaqp7"
           ],
           "x": 84,
           "y": 120
@@ -2475,6 +2476,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "마가복음 14:3 예수께서 베다니 문둥이 시몬의 집에서 식사하실 때에 한 여자가 매우 값진 향유 곧 순전한 나드 한 옥합을 가지고 와서 그 옥합을 깨뜨리고 예수의 머리에 부으니"
+        },
+        "n_e8gaqp7": {
+          "id": "n_e8gaqp7",
+          "parentId": "n_tflp8xy",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 173,
+          "y": 347
         }
       },
       "folderId": null
@@ -2499,5 +2517,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735269322
+  "updatedAt": 1797735275046
 }
