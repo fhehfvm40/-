@@ -2001,7 +2001,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_c9o60if",
             "n_tflp8xy"
           ],
           "x": -68,
@@ -2015,23 +2014,6 @@
           "customW": 174,
           "customH": 69,
           "customFontSize": 17
-        },
-        "n_c9o60if": {
-          "id": "n_c9o60if",
-          "parentId": "n_e95ro5h",
-          "text": "실행 계획",
-          "color": "#ea580c",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -253,
-          "y": 93
         },
         "n_tflp8xy": {
           "id": "n_tflp8xy",
@@ -2493,5 +2475,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797734902653
+  "updatedAt": 1797735058925
 }
