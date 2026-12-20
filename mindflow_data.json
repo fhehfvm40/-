@@ -2093,8 +2093,7 @@
           "children": [
             "n_1liddym",
             "n_faho5kl",
-            "n_knvsz3k",
-            "n_aknx1az"
+            "n_knvsz3k"
           ],
           "x": 274,
           "y": -54,
@@ -2321,7 +2320,8 @@
           "children": [
             "n_d4whr88",
             "n_p54e9kz",
-            "n_tsujq59"
+            "n_tsujq59",
+            "n_aknx1az"
           ],
           "x": 280,
           "y": -202,
@@ -2403,8 +2403,8 @@
         },
         "n_aknx1az": {
           "id": "n_aknx1az",
-          "parentId": "n_u7f8twi",
-          "text": "새 항목",
+          "parentId": "n_knvsz3k",
+          "text": "영혼 전도",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2415,8 +2415,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 280,
-          "y": -132
+          "x": 496,
+          "y": -348,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2441,5 +2447,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797734061544
+  "updatedAt": 1797734073406
 }
