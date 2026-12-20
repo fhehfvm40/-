@@ -2223,8 +2223,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 109,
+            "dy": 82
           },
           "collapsed": false,
           "children": [],
@@ -2244,7 +2244,7 @@
           "color": "#059669",
           "memo": "유전 / 자기 의 /사람의 영광",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2283,5 +2283,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733330968
+  "updatedAt": 1797733332764
 }
