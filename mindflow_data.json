@@ -2467,8 +2467,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_e8gaqp7",
-            "n_0fghc2m"
+            "n_e8gaqp7"
           ],
           "x": 42,
           "y": 411,
@@ -2492,7 +2491,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_0fghc2m"
+          ],
           "x": 183,
           "y": 414,
           "edgeLabel": "",
@@ -2504,8 +2505,8 @@
         },
         "n_0fghc2m": {
           "id": "n_0fghc2m",
-          "parentId": "n_vufi2k8",
-          "text": "새 항목",
+          "parentId": "n_e8gaqp7",
+          "text": "예수님 죽으심을 알고 있음",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2516,8 +2517,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 183,
-          "y": 484
+          "x": 195,
+          "y": 411,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2542,5 +2549,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735332912
+  "updatedAt": 1797735362771
 }
