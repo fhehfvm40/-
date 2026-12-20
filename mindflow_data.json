@@ -2030,8 +2030,7 @@
           "collapsed": false,
           "children": [
             "n_o66jmpf",
-            "n_vufi2k8",
-            "n_e8gaqp7"
+            "n_vufi2k8"
           ],
           "x": 84,
           "y": 120
@@ -2463,13 +2462,15 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 70,
-            "dy": -49
+            "dx": 103,
+            "dy": -206
           },
           "collapsed": false,
-          "children": [],
-          "x": 173,
-          "y": 277,
+          "children": [
+            "n_e8gaqp7"
+          ],
+          "x": 42,
+          "y": 411,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2479,7 +2480,7 @@
         },
         "n_e8gaqp7": {
           "id": "n_e8gaqp7",
-          "parentId": "n_tflp8xy",
+          "parentId": "n_vufi2k8",
           "text": "마리아  (향유)",
           "color": "#059669",
           "memo": "",
@@ -2491,8 +2492,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 214,
-          "y": 330,
+          "x": 183,
+          "y": 414,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2523,5 +2524,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735290533
+  "updatedAt": 1797735306160
 }
