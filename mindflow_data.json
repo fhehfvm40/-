@@ -2092,8 +2092,7 @@
           "collapsed": false,
           "children": [
             "n_1liddym",
-            "n_faho5kl",
-            "n_j2rxdac"
+            "n_faho5kl"
           ],
           "x": 289,
           "y": -46,
@@ -2161,7 +2160,8 @@
           "collapsed": false,
           "children": [
             "n_2sdl62m",
-            "n_bt2vbry"
+            "n_bt2vbry",
+            "n_j2rxdac"
           ],
           "x": 286,
           "y": 177,
@@ -2239,7 +2239,7 @@
         },
         "n_j2rxdac": {
           "id": "n_j2rxdac",
-          "parentId": "n_u7f8twi",
+          "parentId": "n_faho5kl",
           "text": "종교가들",
           "color": "#059669",
           "memo": "유전 / 자기 의 /사람의 영광",
@@ -2251,8 +2251,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 286,
-          "y": 247,
+          "x": 426,
+          "y": 499,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2283,5 +2283,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733307112
+  "updatedAt": 1797733322985
 }
