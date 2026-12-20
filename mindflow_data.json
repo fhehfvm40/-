@@ -2281,8 +2281,8 @@
           "x": 331,
           "y": 602,
           "edgeLabel": "거듭남x",
-          "fillColor": "",
-          "shape": "rounded",
+          "fillColor": "#fce7f3",
+          "shape": "circle",
           "size": "lg",
           "oppose": false,
           "memoHtml": "예수님 따랏지만  육신적 계산 <br>마음 /생활 변화 xx"
@@ -2447,5 +2447,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797734510477
+  "updatedAt": 1797734517130
 }
