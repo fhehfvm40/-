@@ -2746,11 +2746,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -50,
-            "dy": -168
+            "dx": -116,
+            "dy": 249
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_k80sdrk"
+          ],
           "x": -193,
           "y": -457,
           "edgeLabel": "",
@@ -2769,8 +2771,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 78,
-            "dy": -63
+            "dx": 79,
+            "dy": -61
           },
           "collapsed": false,
           "children": [
@@ -2784,6 +2786,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "형제 자매 편안한 생할을 하게 하는것"
+        },
+        "n_k80sdrk": {
+          "id": "n_k80sdrk",
+          "parentId": "n_3nbwkmg",
+          "text": "마태복음 25:40",
+          "color": "#059669",
+          "memo": "임금이 대답하여 가라사대 내가 진실로 너희에게 이르노니 너희가 여기 내 형제 중에 지극히 작은 자 하나에게 한 것이 곧 내게 한 것이니라 하시고",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 86,
+            "dy": -132
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -254,
+          "y": -562
         }
       },
       "folderId": null
@@ -2808,5 +2827,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736612710
+  "updatedAt": 1797736694779
 }
