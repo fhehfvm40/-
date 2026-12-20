@@ -2111,13 +2111,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 54,
+            "dy": -42
           },
           "collapsed": false,
           "children": [],
-          "x": 525,
-          "y": -21
+          "x": 546,
+          "y": -50
         },
         "n_1liddym": {
           "id": "n_1liddym",
@@ -2167,5 +2167,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732711442
+  "updatedAt": 1797732718331
 }
