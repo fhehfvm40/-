@@ -2002,7 +2002,8 @@
           "collapsed": false,
           "children": [
             "n_tflp8xy",
-            "n_t8sdfcj"
+            "n_t8sdfcj",
+            "n_lc1u76n"
           ],
           "x": -68,
           "y": 93,
@@ -2858,6 +2859,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "10명 아들 이야기 (한아들 나감)"
+        },
+        "n_lc1u76n": {
+          "id": "n_lc1u76n",
+          "parentId": "n_e95ro5h",
+          "text": "새 아이디어",
+          "color": "#65a30d",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 72,
+          "y": 153
         }
       },
       "folderId": null
@@ -2882,5 +2900,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797737175173
+  "updatedAt": 1797737286897
 }
