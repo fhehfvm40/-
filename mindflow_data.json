@@ -2092,7 +2092,8 @@
           "collapsed": false,
           "children": [
             "n_1liddym",
-            "n_faho5kl"
+            "n_faho5kl",
+            "n_bt2vbry"
           ],
           "x": 289,
           "y": -46,
@@ -2211,6 +2212,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "영생보다 재물을 소중히"
+        },
+        "n_bt2vbry": {
+          "id": "n_bt2vbry",
+          "parentId": "n_u7f8twi",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 286,
+          "y": 247
         }
       },
       "folderId": null
@@ -2235,5 +2253,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733145678
+  "updatedAt": 1797733200381
 }
