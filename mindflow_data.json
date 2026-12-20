@@ -2733,7 +2733,8 @@
           "collapsed": false,
           "children": [
             "n_oen8bvh",
-            "n_tb17ku3"
+            "n_tb17ku3",
+            "n_t9fi2y7"
           ],
           "x": -59,
           "y": -189
@@ -2833,6 +2834,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "기쁨/ 이땅에서만 가능"
+        },
+        "n_t9fi2y7": {
+          "id": "n_t9fi2y7",
+          "parentId": "n_j4mv4qj",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 18,
+          "y": -216
         }
       },
       "folderId": null
@@ -2857,5 +2875,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736888932
+  "updatedAt": 1797736892945
 }
