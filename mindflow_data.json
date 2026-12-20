@@ -2307,14 +2307,14 @@
         "n_knvsz3k": {
           "id": "n_knvsz3k",
           "parentId": "n_u7f8twi",
-          "text": "에스겔 36:26",
+          "text": "에스겔 36:26-28",
           "color": "#059669",
           "memo": "또 새 영을 너희 속에 두고 새 마음을 너희에게 주되 너희 육신에서 굳은 마음을 제하고 부드러운 마음을 줄 것이며",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 78,
-            "dy": -91
+            "dx": 58,
+            "dy": -27
           },
           "collapsed": false,
           "children": [],
@@ -2350,5 +2350,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733859918
+  "updatedAt": 1797733899617
 }
