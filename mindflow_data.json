@@ -2066,8 +2066,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_u7f8twi",
-            "n_faho5kl"
+            "n_u7f8twi"
           ],
           "x": 211,
           "y": 72,
@@ -2092,7 +2091,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_1liddym"
+            "n_1liddym",
+            "n_faho5kl"
           ],
           "x": 289,
           "y": -46,
@@ -2147,7 +2147,7 @@
         },
         "n_faho5kl": {
           "id": "n_faho5kl",
-          "parentId": "n_o66jmpf",
+          "parentId": "n_u7f8twi",
           "text": "구원 기회x",
           "color": "#059669",
           "memo": "",
@@ -2159,8 +2159,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 297,
-          "y": -53,
+          "x": 286,
+          "y": 177,
           "edgeLabel": "반대",
           "fillColor": "",
           "shape": "rounded",
@@ -2191,5 +2191,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733024859
+  "updatedAt": 1797733032490
 }
