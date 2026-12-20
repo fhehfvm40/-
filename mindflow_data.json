@@ -2565,7 +2565,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_eha8qbv"
+          ],
           "x": -37,
           "y": 763,
           "edgeLabel": "",
@@ -2574,6 +2576,23 @@
           "size": "md",
           "oppose": true,
           "memoHtml": ""
+        },
+        "n_eha8qbv": {
+          "id": "n_eha8qbv",
+          "parentId": "n_fofr8y9",
+          "text": "누가복음 23:55",
+          "color": "#059669",
+          "memo": "돌아가 향품과 향유를 예비하더라 계명을 좇아 안식일에 쉬더라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 56,
+          "y": 784
         }
       },
       "folderId": null
@@ -2598,5 +2617,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797735587427
+  "updatedAt": 1797735636292
 }
