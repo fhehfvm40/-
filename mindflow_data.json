@@ -2317,7 +2317,9 @@
             "dy": -27
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_d4whr88"
+          ],
           "x": 280,
           "y": -202,
           "edgeLabel": "의미",
@@ -2326,6 +2328,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "또<span style=\"color:rgb(220, 38, 38);\"> 새 영을</span> 너희 속에 두고<span style=\"color:rgb(220, 38, 38);\"> 새 마음을</span> 너희에게 주되 너희 육신에서 굳은 마음을 제하고 부드러운 마음을 줄 것이며"
+        },
+        "n_d4whr88": {
+          "id": "n_d4whr88",
+          "parentId": "n_knvsz3k",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 420,
+          "y": -142
         }
       },
       "folderId": null
@@ -2350,5 +2369,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733899617
+  "updatedAt": 1797733904054
 }
