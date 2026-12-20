@@ -2727,8 +2727,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 113,
-            "dy": -130
+            "dx": 84,
+            "dy": 16
           },
           "collapsed": false,
           "children": [
@@ -2820,13 +2820,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 60,
+            "dy": -20
           },
           "collapsed": false,
           "children": [],
-          "x": -11,
-          "y": -377,
+          "x": 12,
+          "y": -303,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2857,5 +2857,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736828485
+  "updatedAt": 1797736833006
 }
