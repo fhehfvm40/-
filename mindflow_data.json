@@ -2319,7 +2319,8 @@
           "collapsed": false,
           "children": [],
           "x": 280,
-          "y": -202
+          "y": -202,
+          "edgeLabel": "의미"
         }
       },
       "folderId": null
@@ -2344,5 +2345,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797733739969
+  "updatedAt": 1797733762585
 }
