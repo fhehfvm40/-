@@ -2696,7 +2696,7 @@
         "n_t8sdfcj": {
           "id": "n_t8sdfcj",
           "parentId": "n_e95ro5h",
-          "text": "새 아이디어",
+          "text": "어떻게 해야..",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2707,8 +2707,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 72,
-          "y": 153
+          "x": -87,
+          "y": -57,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2733,5 +2739,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797736262507
+  "updatedAt": 1797736283081
 }
