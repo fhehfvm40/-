@@ -2042,13 +2042,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -43,
+            "dy": 67
           },
           "collapsed": false,
           "children": [],
-          "x": 94,
-          "y": -11
+          "x": 82,
+          "y": 158
         }
       },
       "folderId": null
@@ -2073,5 +2073,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732293655
+  "updatedAt": 1797732301776
 }
