@@ -2863,7 +2863,7 @@
         "n_lc1u76n": {
           "id": "n_lc1u76n",
           "parentId": "n_e95ro5h",
-          "text": "새 아이디어",
+          "text": "주일말씀 (김대현pa) 12.20",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -2874,8 +2874,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 72,
-          "y": 153
+          "x": -299,
+          "y": 104,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2900,5 +2906,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797737286897
+  "updatedAt": 1797737324690
 }
