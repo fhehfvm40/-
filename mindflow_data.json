@@ -2124,12 +2124,12 @@
           "parentId": "n_u7f8twi",
           "text": "혈루증 여인",
           "color": "#059669",
-          "memo": "",
+          "memo": "예수님에대한 간절함",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -45,
+            "dy": 83
           },
           "collapsed": false,
           "children": [
@@ -2142,7 +2142,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "예수님에대한 간절함"
         }
       },
       "folderId": null
@@ -2167,5 +2167,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797732722257
+  "updatedAt": 1797732810563
 }
