@@ -3032,7 +3032,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_vsoa9kx"
+          ],
           "x": 249,
           "y": -3,
           "edgeLabel": "새로운 피조물",
@@ -3041,6 +3043,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": ""
+        },
+        "n_vsoa9kx": {
+          "id": "n_vsoa9kx",
+          "parentId": "n_uyf6z60",
+          "text": "고린도후서 6:17",
+          "color": "#059669",
+          "memo": "그러므로 주께서 말씀하시기를 너희는 저희 중에서 나와서 따로 있고 부정한 것을 만지지 말라 내가 너희를 영접하여",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 389,
+          "y": 57
         }
       },
       "folderId": null
@@ -3065,5 +3084,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024318466
+  "updatedAt": 1798024391629
 }
