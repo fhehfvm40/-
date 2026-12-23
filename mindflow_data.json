@@ -2934,7 +2934,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_fz66oh3"
+            "n_8nmmkt7"
           ],
           "x": 51,
           "y": -134,
@@ -2947,9 +2947,9 @@
         },
         "n_fz66oh3": {
           "id": "n_fz66oh3",
-          "parentId": "n_azcgwa9",
+          "parentId": "n_8nmmkt7",
           "text": "바울 -본",
-          "color": "#7c3aed",
+          "color": "#059669",
           "memo": "그리스도 본받음 ( 고난 흔적)",
           "photo": null,
           "memoOpen": false,
@@ -2958,11 +2958,9 @@
             "dy": 164
           },
           "collapsed": false,
-          "children": [
-            "n_8nmmkt7"
-          ],
-          "x": 251,
-          "y": -142,
+          "children": [],
+          "x": 272,
+          "y": -122,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2972,9 +2970,9 @@
         },
         "n_8nmmkt7": {
           "id": "n_8nmmkt7",
-          "parentId": "n_fz66oh3",
+          "parentId": "n_azcgwa9",
           "text": "예수님 십자가",
-          "color": "#7c3aed",
+          "color": "#059669",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -2983,9 +2981,11 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
-          "x": 206,
-          "y": -57,
+          "children": [
+            "n_fz66oh3"
+          ],
+          "x": 160,
+          "y": -129,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3016,5 +3016,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024142238
+  "updatedAt": 1798024158633
 }
