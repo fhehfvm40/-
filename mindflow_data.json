@@ -3393,13 +3393,19 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 50,
-            "dy": -6
+            "dx": 56,
+            "dy": -9
           },
           "collapsed": false,
           "children": [],
           "x": 594,
-          "y": 646
+          "y": 646,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "모든 은혜의 하나님 곧 그리스도 안에서 너희를 부르사 자기의 <span style=\"color:rgb(219, 39, 119);\">영원한 영광에</span> 들어가게 하신 이가 <span style=\"color:rgb(219, 39, 119);\">잠간 고난을</span> 받은 너희를 친히 온전케 하시며 굳게 하시며 강하게 하시며 터를 견고케 하시리라"
         }
       },
       "folderId": null
@@ -3424,5 +3430,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025761512
+  "updatedAt": 1798025799499
 }
