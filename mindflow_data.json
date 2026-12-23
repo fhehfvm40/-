@@ -3105,7 +3105,9 @@
             "dy": 57
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_j2r5dfo"
+          ],
           "x": 563,
           "y": 3,
           "edgeLabel": "",
@@ -3114,6 +3116,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "우리도 닮아 가야 한다 (신의 성품)"
+        },
+        "n_j2r5dfo": {
+          "id": "n_j2r5dfo",
+          "parentId": "n_f5u7e2e",
+          "text": "고린도후서 7:1",
+          "color": "#059669",
+          "memo": "그런즉 사랑하는 자들아 이 약속을 가진 우리가 하나님을 두려워하는 가운데서 거룩함을 온전히 이루어 육과 영의 온갖 더러운 것에서 자신을 깨끗케 하자",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 703,
+          "y": 63
         }
       },
       "folderId": null
@@ -3138,5 +3157,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024720183
+  "updatedAt": 1798024760493
 }
