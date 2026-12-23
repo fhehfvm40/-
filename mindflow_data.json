@@ -3424,15 +3424,15 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -124,
-            "dy": 173
+            "dx": -42,
+            "dy": 46
           },
           "collapsed": false,
           "children": [
             "n_m3bejwo"
           ],
-          "x": 407,
-          "y": 667,
+          "x": 449,
+          "y": 666,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3449,13 +3449,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -195,
+            "dy": 64
           },
           "collapsed": false,
           "children": [],
-          "x": 291,
-          "y": 664
+          "x": 333,
+          "y": 663
         }
       },
       "folderId": null
@@ -3480,5 +3480,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798026096981
+  "updatedAt": 1798026105282
 }
