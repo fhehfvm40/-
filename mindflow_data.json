@@ -2889,7 +2889,7 @@
     {
       "id": "m_1798023770464",
       "title": "수요말씀 ( 12/22) 이요한pa",
-      "layout": "radial",
+      "layout": "free",
       "rootId": "n_shklxzu",
       "nodes": {
         "n_shklxzu": {
@@ -2897,12 +2897,12 @@
           "parentId": null,
           "text": "수요말씀 ( 12/22) 이요한pa",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
-            "dx": 125,
-            "dy": -36
+            "dx": -70,
+            "dy": 169
           },
           "collapsed": false,
           "children": [
@@ -2910,14 +2910,14 @@
             "n_etqn2en",
             "n_azcgwa9"
           ],
-          "x": 0,
-          "y": 0,
+          "x": -102,
+          "y": -135,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "pill",
           "size": "md",
           "oppose": false,
-          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
+          "memoHtml": ""
         },
         "n_4881pe5": {
           "id": "n_4881pe5",
@@ -2933,8 +2933,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": -34
+          "x": 83,
+          "y": -169
         },
         "n_etqn2en": {
           "id": "n_etqn2en",
@@ -2950,8 +2950,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -185,
-          "y": 0
+          "x": -287,
+          "y": -135
         },
         "n_azcgwa9": {
           "id": "n_azcgwa9",
@@ -2967,8 +2967,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 185,
-          "y": 34
+          "x": 83,
+          "y": -101
         }
       },
       "folderId": null
@@ -2993,5 +2993,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798023811725
+  "updatedAt": 1798023827942
 }
