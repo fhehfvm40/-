@@ -3401,8 +3401,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_68t95r0",
-            "n_hr3phyx"
+            "n_68t95r0"
           ],
           "x": 607,
           "y": 668,
@@ -3441,23 +3440,6 @@
           "oppose": false,
           "memoHtml": "온전하게 되기위함이다"
         },
-        "n_hr3phyx": {
-          "id": "n_hr3phyx",
-          "parentId": "n_ptqfjca",
-          "text": "새 항목",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 407,
-          "y": 737
-        },
         "n_m3bejwo": {
           "id": "n_m3bejwo",
           "parentId": "n_68t95r0",
@@ -3472,8 +3454,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 561,
-          "y": 819
+          "x": 291,
+          "y": 664
         }
       },
       "folderId": null
@@ -3498,5 +3480,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798026090102
+  "updatedAt": 1798026096981
 }
