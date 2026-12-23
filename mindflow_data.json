@@ -3131,8 +3131,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_9oxhz10",
-            "n_z9lbl6v"
+            "n_9oxhz10"
           ],
           "x": 705,
           "y": 3,
@@ -3156,9 +3155,11 @@
             "dy": -25
           },
           "collapsed": false,
-          "children": [],
-          "x": 702,
-          "y": -165,
+          "children": [
+            "n_z9lbl6v"
+          ],
+          "x": 704,
+          "y": -105,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3168,7 +3169,7 @@
         },
         "n_z9lbl6v": {
           "id": "n_z9lbl6v",
-          "parentId": "n_j2r5dfo",
+          "parentId": "n_9oxhz10",
           "text": "아나니아 삽비라",
           "color": "#059669",
           "memo": "예루살렘 망한다 \n자기것을 내줌\n\n\n성령을 속임 -죽음",
@@ -3180,8 +3181,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 702,
-          "y": -95,
+          "x": 853,
+          "y": -165,
           "edgeLabel": "예)",
           "fillColor": "",
           "shape": "rounded",
@@ -3212,5 +3213,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024989012
+  "updatedAt": 1798025000186
 }
