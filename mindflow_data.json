@@ -3417,19 +3417,25 @@
         "n_68t95r0": {
           "id": "n_68t95r0",
           "parentId": "n_p5kzhdl",
-          "text": "새 항목",
+          "text": "고난은 좋은것",
           "color": "#059669",
-          "memo": "",
+          "memo": "온전하게 되기위함이다",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
           },
           "collapsed": false,
           "children": [],
-          "x": 592,
-          "y": 564
+          "x": 563,
+          "y": 582,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "온전하게 되기위함이다"
         }
       },
       "folderId": null
@@ -3454,5 +3460,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025878776
+  "updatedAt": 1798025911634
 }
