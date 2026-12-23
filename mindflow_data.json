@@ -2935,8 +2935,7 @@
           "collapsed": false,
           "children": [
             "n_8nmmkt7",
-            "n_no1ozs7",
-            "n_uyf6z60"
+            "n_no1ozs7"
           ],
           "x": 51,
           "y": -134,
@@ -3008,7 +3007,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_uyf6z60"
+          ],
           "x": 52,
           "y": -3,
           "edgeLabel": "",
@@ -3020,7 +3021,7 @@
         },
         "n_uyf6z60": {
           "id": "n_uyf6z60",
-          "parentId": "n_azcgwa9",
+          "parentId": "n_no1ozs7",
           "text": "구별된 삶 (진리)",
           "color": "#059669",
           "memo": "",
@@ -3032,8 +3033,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 52,
-          "y": 67,
+          "x": 183,
+          "y": -2,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3064,5 +3065,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024267057
+  "updatedAt": 1798024276948
 }
