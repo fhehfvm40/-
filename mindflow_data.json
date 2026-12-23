@@ -3275,15 +3275,15 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -41,
-            "dy": 48
+            "dx": -84,
+            "dy": 126
           },
           "collapsed": false,
           "children": [
             "n_p5kzhdl"
           ],
-          "x": 381,
-          "y": 205,
+          "x": 354,
+          "y": 234,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3305,8 +3305,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 521,
-          "y": 265
+          "x": 494,
+          "y": 294
         }
       },
       "folderId": null
@@ -3331,5 +3331,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025464078
+  "updatedAt": 1798025469570
 }
