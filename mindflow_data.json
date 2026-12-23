@@ -3056,13 +3056,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -52,
-            "dy": 44
+            "dx": -247,
+            "dy": 141
           },
           "collapsed": false,
           "children": [],
-          "x": 389,
-          "y": 127,
+          "x": 251,
+          "y": 214,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3287,5 +3287,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025325435
+  "updatedAt": 1798025359792
 }
