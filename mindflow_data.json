@@ -3151,8 +3151,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 62,
-            "dy": -25
+            "dx": 77,
+            "dy": -51
           },
           "collapsed": false,
           "children": [
@@ -3176,8 +3176,8 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 65,
-            "dy": -52
+            "dx": 67,
+            "dy": -42
           },
           "collapsed": false,
           "children": [],
@@ -3213,5 +3213,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025005800
+  "updatedAt": 1798025022001
 }
