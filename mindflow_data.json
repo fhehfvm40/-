@@ -3221,12 +3221,12 @@
           "parentId": "n_46m2pbl",
           "text": "불의의 제물로 친구",
           "color": "#059669",
-          "memo": "",
+          "memo": "귀하 재물",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -31,
+            "dy": 32
           },
           "collapsed": false,
           "children": [],
@@ -3237,7 +3237,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "귀하 재물"
         }
       },
       "folderId": null
@@ -3262,5 +3262,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025209978
+  "updatedAt": 1798025230274
 }
