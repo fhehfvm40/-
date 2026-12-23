@@ -2950,9 +2950,9 @@
           "parentId": "n_azcgwa9",
           "text": "바울 -본",
           "color": "#7c3aed",
-          "memo": "",
+          "memo": "그리스도 본받음 ( 고난 흔적)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -2966,7 +2966,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "그리스도 본받음 ( 고난 흔적)"
         }
       },
       "folderId": null
@@ -2991,5 +2991,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798023960891
+  "updatedAt": 1798024007445
 }
