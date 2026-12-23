@@ -3269,11 +3269,11 @@
         "n_dknz7rq": {
           "id": "n_dknz7rq",
           "parentId": "n_no1ozs7",
-          "text": "새 항목",
+          "text": "마음의주인",
           "color": "#059669",
-          "memo": "",
+          "memo": "주님",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -3281,7 +3281,13 @@
           "collapsed": false,
           "children": [],
           "x": 394,
-          "y": 70
+          "y": 70,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "주님 "
         }
       },
       "folderId": null
@@ -3306,5 +3312,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025387328
+  "updatedAt": 1798025420463
 }
