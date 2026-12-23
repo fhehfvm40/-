@@ -3304,8 +3304,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_cgw304w",
-            "n_ptqfjca"
+            "n_cgw304w"
           ],
           "x": 568,
           "y": 383
@@ -3348,7 +3347,9 @@
             "dy": -46
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_ptqfjca"
+          ],
           "x": 592,
           "y": 494
         },
@@ -3379,20 +3380,20 @@
         },
         "n_ptqfjca": {
           "id": "n_ptqfjca",
-          "parentId": "n_p5kzhdl",
+          "parentId": "n_cgw304w",
           "text": "베드로전서 5:10",
           "color": "#059669",
           "memo": "모든 은혜의 하나님 곧 그리스도 안에서 너희를 부르사 자기의 영원한 영광에 들어가게 하신 이가 잠간 고난을 받은 너희를 친히 온전케 하시며 굳게 하시며 강하게 하시며 터를 견고케 하시리라",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -102,
-            "dy": 160
+            "dx": 55,
+            "dy": -19
           },
           "collapsed": false,
           "children": [],
-          "x": 612,
-          "y": 628
+          "x": 594,
+          "y": 646
         }
       },
       "folderId": null
@@ -3417,5 +3418,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025713932
+  "updatedAt": 1798025722168
 }
