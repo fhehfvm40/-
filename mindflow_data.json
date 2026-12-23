@@ -2997,7 +2997,7 @@
         "n_no1ozs7": {
           "id": "n_no1ozs7",
           "parentId": "n_shklxzu",
-          "text": "새 항목",
+          "text": "그리스도의 생활",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -3008,8 +3008,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 51,
-          "y": -64
+          "x": 48,
+          "y": -97,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3034,5 +3040,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024202980
+  "updatedAt": 1798024216524
 }
