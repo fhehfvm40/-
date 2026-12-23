@@ -3355,7 +3355,7 @@
         "n_bvgeyfs": {
           "id": "n_bvgeyfs",
           "parentId": "n_no1ozs7",
-          "text": "새 항목",
+          "text": "예수님 생각",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -3367,7 +3367,13 @@
           "collapsed": false,
           "children": [],
           "x": 394,
-          "y": 70
+          "y": 70,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3392,5 +3398,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025609189
+  "updatedAt": 1798025621604
 }
