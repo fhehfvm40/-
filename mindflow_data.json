@@ -3035,7 +3035,6 @@
           "collapsed": false,
           "children": [
             "n_vsoa9kx",
-            "n_3gnt9dq",
             "n_f5u7e2e"
           ],
           "x": 394,
@@ -3060,7 +3059,9 @@
             "dy": 141
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_3gnt9dq"
+          ],
           "x": 251,
           "y": 214,
           "edgeLabel": "",
@@ -3072,7 +3073,7 @@
         },
         "n_3gnt9dq": {
           "id": "n_3gnt9dq",
-          "parentId": "n_uyf6z60",
+          "parentId": "n_vsoa9kx",
           "text": "데살로니가",
           "color": "#059669",
           "memo": "",
@@ -3084,8 +3085,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 389,
-          "y": 197,
+          "x": 257,
+          "y": 292,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3287,5 +3288,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025359792
+  "updatedAt": 1798025367054
 }
