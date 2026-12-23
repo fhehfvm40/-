@@ -3429,7 +3429,9 @@
             "dy": 173
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_m3bejwo"
+          ],
           "x": 407,
           "y": 667,
           "edgeLabel": "",
@@ -3452,15 +3454,13 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [
-            "n_m3bejwo"
-          ],
+          "children": [],
           "x": 407,
           "y": 737
         },
         "n_m3bejwo": {
           "id": "n_m3bejwo",
-          "parentId": "n_hr3phyx",
+          "parentId": "n_68t95r0",
           "text": "시편 73:24",
           "color": "#059669",
           "memo": "주의 교훈으로 나를 인도하시고 후에는 영광으로 나를 영접하시리니",
@@ -3472,8 +3472,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 547,
-          "y": 797
+          "x": 561,
+          "y": 819
         }
       },
       "folderId": null
@@ -3498,5 +3498,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798026083062
+  "updatedAt": 1798026090102
 }
