@@ -3139,11 +3139,11 @@
         "n_9oxhz10": {
           "id": "n_9oxhz10",
           "parentId": "n_j2r5dfo",
-          "text": "새 항목",
+          "text": "하나님 두려워 해야함",
           "color": "#059669",
-          "memo": "",
+          "memo": "징계가 있다( 심하면 죽음)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -3151,7 +3151,13 @@
           "collapsed": false,
           "children": [],
           "x": 702,
-          "y": -165
+          "y": -165,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "징계가 있다( 심하면 죽음)"
         }
       },
       "folderId": null
@@ -3176,5 +3182,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024803817
+  "updatedAt": 1798024850046
 }
