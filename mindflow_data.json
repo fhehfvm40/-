@@ -2947,7 +2947,7 @@
         "n_fz66oh3": {
           "id": "n_fz66oh3",
           "parentId": "n_shklxzu",
-          "text": "새 항목",
+          "text": "바울 -본",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2958,8 +2958,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 56,
-          "y": -68
+          "x": 77,
+          "y": -129,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2984,5 +2990,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798023921362
+  "updatedAt": 1798023949446
 }
