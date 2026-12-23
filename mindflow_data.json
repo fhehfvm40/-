@@ -3009,8 +3009,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_uyf6z60",
-            "n_dknz7rq"
+            "n_uyf6z60"
           ],
           "x": 52,
           "y": -3,
@@ -3036,7 +3035,8 @@
           "collapsed": false,
           "children": [
             "n_vsoa9kx",
-            "n_f5u7e2e"
+            "n_f5u7e2e",
+            "n_dknz7rq"
           ],
           "x": 394,
           "y": 0,
@@ -3268,7 +3268,7 @@
         },
         "n_dknz7rq": {
           "id": "n_dknz7rq",
-          "parentId": "n_no1ozs7",
+          "parentId": "n_uyf6z60",
           "text": "마음의주인",
           "color": "#059669",
           "memo": "주님",
@@ -3280,8 +3280,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 394,
-          "y": 70,
+          "x": 370,
+          "y": 233,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3312,5 +3312,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025420463
+  "updatedAt": 1798025428575
 }
