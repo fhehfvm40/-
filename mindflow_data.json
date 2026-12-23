@@ -3218,7 +3218,7 @@
         "n_yx52jm8": {
           "id": "n_yx52jm8",
           "parentId": "n_shklxzu",
-          "text": "새 항목",
+          "text": "불의의 제물로 친구",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -3229,8 +3229,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -225,
-          "y": 51
+          "x": -226,
+          "y": -34,
+          "edgeLabel": "의미",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3255,5 +3261,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025166318
+  "updatedAt": 1798025202294
 }
