@@ -3071,7 +3071,7 @@
         "n_3gnt9dq": {
           "id": "n_3gnt9dq",
           "parentId": "n_uyf6z60",
-          "text": "새 항목",
+          "text": "데살로니가",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -3083,7 +3083,13 @@
           "collapsed": false,
           "children": [],
           "x": 389,
-          "y": 197
+          "y": 197,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3108,5 +3114,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024551905
+  "updatedAt": 1798024567013
 }
