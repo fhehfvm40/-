@@ -3229,7 +3229,9 @@
             "dy": 31
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_46p5lcl"
+          ],
           "x": -219,
           "y": 93,
           "edgeLabel": "의미",
@@ -3238,6 +3240,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "귀하 재물"
+        },
+        "n_46p5lcl": {
+          "id": "n_46p5lcl",
+          "parentId": "n_yx52jm8",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -79,
+          "y": 153
         }
       },
       "folderId": null
@@ -3262,5 +3281,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025233914
+  "updatedAt": 1798025255632
 }
