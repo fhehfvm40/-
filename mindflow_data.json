@@ -2885,9 +2885,90 @@
         }
       },
       "folderId": "f_1796527131364_2c1"
+    },
+    {
+      "id": "m_1798023770464",
+      "title": "새 마인드맵 6",
+      "layout": "radial",
+      "rootId": "n_shklxzu",
+      "nodes": {
+        "n_shklxzu": {
+          "id": "n_shklxzu",
+          "parentId": null,
+          "text": "새 마인드맵 6",
+          "color": "#2563eb",
+          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 125,
+            "dy": -36
+          },
+          "collapsed": false,
+          "children": [
+            "n_4881pe5",
+            "n_etqn2en",
+            "n_azcgwa9"
+          ],
+          "x": 0,
+          "y": 0
+        },
+        "n_4881pe5": {
+          "id": "n_4881pe5",
+          "parentId": "n_shklxzu",
+          "text": "핵심 아이디어 1",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 185,
+          "y": -34
+        },
+        "n_etqn2en": {
+          "id": "n_etqn2en",
+          "parentId": "n_shklxzu",
+          "text": "실행 계획",
+          "color": "#ea580c",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -185,
+          "y": 0
+        },
+        "n_azcgwa9": {
+          "id": "n_azcgwa9",
+          "parentId": "n_shklxzu",
+          "text": "참고 자료",
+          "color": "#7c3aed",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 110,
+            "dy": -30
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 185,
+          "y": 34
+        }
+      },
+      "folderId": null
     }
   ],
-  "activeMapId": "m_1797732170549",
+  "activeMapId": "m_1798023770464",
   "folders": [
     {
       "id": "f_1796527131364_2c1",
@@ -2906,5 +2987,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1797767103160
+  "updatedAt": 1798023770464
 }
