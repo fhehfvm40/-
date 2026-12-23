@@ -2912,7 +2912,7 @@
           "y": -135,
           "edgeLabel": "",
           "fillColor": "",
-          "shape": "rect",
+          "shape": "rounded",
           "size": "sm",
           "oppose": false,
           "memoHtml": ""
@@ -2957,5 +2957,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798023847390
+  "updatedAt": 1798023852829
 }
