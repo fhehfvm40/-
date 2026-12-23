@@ -2952,7 +2952,7 @@
           "color": "#7c3aed",
           "memo": "그리스도 본받음 ( 고난 흔적)",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
             "dx": -82,
             "dy": 164
@@ -2961,8 +2961,8 @@
           "children": [
             "n_8nmmkt7"
           ],
-          "x": 223,
-          "y": -139,
+          "x": 198,
+          "y": -142,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2984,8 +2984,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 183,
-          "y": -126,
+          "x": 153,
+          "y": -57,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3016,5 +3016,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024131317
+  "updatedAt": 1798024140233
 }
