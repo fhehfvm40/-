@@ -3279,7 +3279,9 @@
             "dy": 48
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_p5kzhdl"
+          ],
           "x": 381,
           "y": 205,
           "edgeLabel": "",
@@ -3288,6 +3290,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "주님 "
+        },
+        "n_p5kzhdl": {
+          "id": "n_p5kzhdl",
+          "parentId": "n_dknz7rq",
+          "text": "히브리서 3:1",
+          "color": "#059669",
+          "memo": "그러므로 함께 하늘의 부르심을 입은 거룩한 형제들아 우리의 믿는 도리의 사도시며 대제사장이신 예수를 깊이 생각하라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 521,
+          "y": 265
         }
       },
       "folderId": null
@@ -3312,5 +3331,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025434913
+  "updatedAt": 1798025464078
 }
