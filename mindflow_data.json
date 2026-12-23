@@ -3357,7 +3357,10 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">푯대를 향하여</span> 그리스도 예수 안에서 하나님이 위에서 부르신 부름의 상을 위하여 좇아가노라"
+          "memoHtml": "<span style=\"color:rgb(219, 39, 119);\">푯대를 향하여</span> 그리스도 예수 안에서 하나님이 위에서 부르신 부름의 상을 위하여 좇아가노라",
+          "customW": 116,
+          "customH": 67,
+          "customFontSize": 17
         },
         "n_bvgeyfs": {
           "id": "n_bvgeyfs",
@@ -3433,5 +3436,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025857374
+  "updatedAt": 1798025864127
 }
