@@ -3401,7 +3401,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_68t95r0"
+            "n_68t95r0",
+            "n_mjecsv0"
           ],
           "x": 607,
           "y": 668,
@@ -3456,6 +3457,23 @@
           "children": [],
           "x": 333,
           "y": 663
+        },
+        "n_mjecsv0": {
+          "id": "n_mjecsv0",
+          "parentId": "n_ptqfjca",
+          "text": "고린도전서 6:11",
+          "color": "#059669",
+          "memo": "너희 중에 이와 같은 자들이 있더니 주 예수 그리스도의 이름과 우리 하나님의 성령 안에서 씻음과 거룩함과 의롭다 하심을 얻었느니라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 747,
+          "y": 728
         }
       },
       "folderId": null
@@ -3480,5 +3498,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798026105282
+  "updatedAt": 1798026164055
 }
