@@ -3169,11 +3169,11 @@
         "n_z9lbl6v": {
           "id": "n_z9lbl6v",
           "parentId": "n_j2r5dfo",
-          "text": "새 항목",
+          "text": "아나니아 삽비라",
           "color": "#059669",
-          "memo": "",
+          "memo": "예루살렘 망한다 \n자기것을 내줌\n\n\n성령을 속임 -죽음",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -3181,7 +3181,13 @@
           "collapsed": false,
           "children": [],
           "x": 702,
-          "y": -95
+          "y": -95,
+          "edgeLabel": "예)",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "예루살렘 망한다 <br>자기것을 내줌<br><br>성령을 속임 -죽음"
         }
       },
       "folderId": null
@@ -3206,5 +3212,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024886299
+  "updatedAt": 1798024989012
 }
