@@ -3280,9 +3280,7 @@
             "dy": 31
           },
           "collapsed": false,
-          "children": [
-            "n_cgw304w"
-          ],
+          "children": [],
           "x": 372,
           "y": 330,
           "edgeLabel": "",
@@ -3305,7 +3303,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_cgw304w"
+          ],
           "x": 500,
           "y": 275
         },
@@ -3336,7 +3336,7 @@
         },
         "n_cgw304w": {
           "id": "n_cgw304w",
-          "parentId": "n_dknz7rq",
+          "parentId": "n_p5kzhdl",
           "text": "빌립보서 3:14",
           "color": "#059669",
           "memo": "푯대를 향하여 그리스도 예수 안에서 하나님이 위에서 부르신 부름의 상을 위하여 좇아가노라",
@@ -3348,8 +3348,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 536,
-          "y": 324
+          "x": 597,
+          "y": 440
         }
       },
       "folderId": null
@@ -3374,5 +3374,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025589292
+  "updatedAt": 1798025594793
 }
