@@ -2906,8 +2906,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_4881pe5",
-            "n_etqn2en",
             "n_azcgwa9"
           ],
           "x": -102,
@@ -2918,40 +2916,6 @@
           "size": "md",
           "oppose": false,
           "memoHtml": ""
-        },
-        "n_4881pe5": {
-          "id": "n_4881pe5",
-          "parentId": "n_shklxzu",
-          "text": "핵심 아이디어 1",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 83,
-          "y": -169
-        },
-        "n_etqn2en": {
-          "id": "n_etqn2en",
-          "parentId": "n_shklxzu",
-          "text": "실행 계획",
-          "color": "#ea580c",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -287,
-          "y": -135
         },
         "n_azcgwa9": {
           "id": "n_azcgwa9",
@@ -2967,8 +2931,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 83,
-          "y": -101
+          "x": 94,
+          "y": -227
         }
       },
       "folderId": null
@@ -2993,5 +2957,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798023827942
+  "updatedAt": 1798023837861
 }
