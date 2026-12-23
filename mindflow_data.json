@@ -3009,8 +3009,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_uyf6z60",
-            "n_bvgeyfs"
+            "n_uyf6z60"
           ],
           "x": 52,
           "y": -3,
@@ -3038,7 +3037,8 @@
             "n_vsoa9kx",
             "n_f5u7e2e",
             "n_p5kzhdl",
-            "n_shfowff"
+            "n_shfowff",
+            "n_bvgeyfs"
           ],
           "x": 394,
           "y": 0,
@@ -3354,7 +3354,7 @@
         },
         "n_bvgeyfs": {
           "id": "n_bvgeyfs",
-          "parentId": "n_no1ozs7",
+          "parentId": "n_uyf6z60",
           "text": "예수님 생각",
           "color": "#059669",
           "memo": "",
@@ -3366,8 +3366,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 394,
-          "y": 70,
+          "x": 477,
+          "y": 202,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3398,5 +3398,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025621604
+  "updatedAt": 1798025626197
 }
