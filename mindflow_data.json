@@ -2907,8 +2907,7 @@
           "collapsed": false,
           "children": [
             "n_azcgwa9",
-            "n_46m2pbl",
-            "n_yx52jm8"
+            "n_46m2pbl"
           ],
           "x": -102,
           "y": -135,
@@ -3205,7 +3204,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_yx52jm8"
+          ],
           "x": -225,
           "y": -19,
           "edgeLabel": "",
@@ -3217,9 +3218,9 @@
         },
         "n_yx52jm8": {
           "id": "n_yx52jm8",
-          "parentId": "n_shklxzu",
+          "parentId": "n_46m2pbl",
           "text": "불의의 제물로 친구",
-          "color": "#65a30d",
+          "color": "#059669",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -3229,8 +3230,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -226,
-          "y": -34,
+          "x": -219,
+          "y": 93,
           "edgeLabel": "의미",
           "fillColor": "",
           "shape": "rounded",
@@ -3261,5 +3262,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025202294
+  "updatedAt": 1798025209978
 }
