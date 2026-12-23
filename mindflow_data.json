@@ -2906,8 +2906,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_azcgwa9",
-            "n_no1ozs7"
+            "n_azcgwa9"
           ],
           "x": -102,
           "y": -135,
@@ -2935,7 +2934,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_8nmmkt7"
+            "n_8nmmkt7",
+            "n_no1ozs7"
           ],
           "x": 51,
           "y": -134,
@@ -2996,7 +2996,7 @@
         },
         "n_no1ozs7": {
           "id": "n_no1ozs7",
-          "parentId": "n_shklxzu",
+          "parentId": "n_azcgwa9",
           "text": "그리스도의 생활",
           "color": "#059669",
           "memo": "",
@@ -3008,8 +3008,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 48,
-          "y": -97,
+          "x": 50,
+          "y": -35,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3040,5 +3040,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024216524
+  "updatedAt": 1798024222262
 }
