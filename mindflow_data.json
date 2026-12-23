@@ -2906,7 +2906,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_8nmmkt7",
             "n_azcgwa9"
           ],
           "x": -102,
@@ -2959,7 +2958,9 @@
             "dy": 164
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_8nmmkt7"
+          ],
           "x": 187,
           "y": -144,
           "edgeLabel": "",
@@ -2971,9 +2972,9 @@
         },
         "n_8nmmkt7": {
           "id": "n_8nmmkt7",
-          "parentId": "n_shklxzu",
+          "parentId": "n_fz66oh3",
           "text": "예수님 십자가",
-          "color": "#059669",
+          "color": "#7c3aed",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -2983,8 +2984,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 39,
-          "y": -20,
+          "x": 147,
+          "y": -131,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3015,5 +3016,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024111342
+  "updatedAt": 1798024117598
 }
