@@ -2953,7 +2953,7 @@
           "color": "#059669",
           "memo": "그리스도 본받음 ( 고난 흔적)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": -82,
             "dy": 164
@@ -3033,7 +3033,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_vsoa9kx"
+            "n_vsoa9kx",
+            "n_3gnt9dq"
           ],
           "x": 394,
           "y": 0,
@@ -3066,6 +3067,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "그러므로 주께서 말씀하시기를 너희는 저희 중에서 나와서 <span style=\"color:rgb(219, 39, 119);\">따로 있고</span> 부정한 것을 만지지 말라 내가 너희를 영접하여"
+        },
+        "n_3gnt9dq": {
+          "id": "n_3gnt9dq",
+          "parentId": "n_uyf6z60",
+          "text": "새 항목",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 389,
+          "y": 197
         }
       },
       "folderId": null
@@ -3090,5 +3108,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024483131
+  "updatedAt": 1798024551905
 }
