@@ -3304,8 +3304,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_cgw304w",
-            "n_68t95r0"
+            "n_cgw304w"
           ],
           "x": 568,
           "y": 383
@@ -3401,7 +3400,9 @@
             "dy": -7
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_68t95r0"
+          ],
           "x": 607,
           "y": 668,
           "edgeLabel": "",
@@ -3416,20 +3417,20 @@
         },
         "n_68t95r0": {
           "id": "n_68t95r0",
-          "parentId": "n_p5kzhdl",
+          "parentId": "n_ptqfjca",
           "text": "고난은 좋은것",
           "color": "#059669",
           "memo": "온전하게 되기위함이다",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -52,
+            "dy": 53
           },
           "collapsed": false,
           "children": [],
-          "x": 563,
-          "y": 582,
+          "x": 407,
+          "y": 667,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3460,5 +3461,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025911634
+  "updatedAt": 1798025925175
 }
