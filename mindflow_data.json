@@ -3059,7 +3059,13 @@
           "collapsed": false,
           "children": [],
           "x": 396,
-          "y": 89
+          "y": 89,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "그러므로 주께서 말씀하시기를 너희는 저희 중에서 나와서 <span style=\"color:rgb(219, 39, 119);\">따로 있고</span> 부정한 것을 만지지 말라 내가 너희를 영접하여"
         }
       },
       "folderId": null
@@ -3084,5 +3090,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024438804
+  "updatedAt": 1798024462482
 }
