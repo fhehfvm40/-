@@ -3021,7 +3021,7 @@
         "n_uyf6z60": {
           "id": "n_uyf6z60",
           "parentId": "n_azcgwa9",
-          "text": "새 항목",
+          "text": "구별된 삶 (진리)",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -3033,7 +3033,13 @@
           "collapsed": false,
           "children": [],
           "x": 52,
-          "y": 67
+          "y": 67,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3058,5 +3064,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024247740
+  "updatedAt": 1798024267057
 }
