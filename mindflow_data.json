@@ -2906,8 +2906,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_azcgwa9",
-            "n_fz66oh3"
+            "n_azcgwa9"
           ],
           "x": -102,
           "y": -135,
@@ -2934,7 +2933,9 @@
             "dy": -30
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_fz66oh3"
+          ],
           "x": 56,
           "y": -138,
           "edgeLabel": "",
@@ -2946,9 +2947,9 @@
         },
         "n_fz66oh3": {
           "id": "n_fz66oh3",
-          "parentId": "n_shklxzu",
+          "parentId": "n_azcgwa9",
           "text": "바울 -본",
-          "color": "#059669",
+          "color": "#7c3aed",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -2958,8 +2959,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 77,
-          "y": -129,
+          "x": 167,
+          "y": -128,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2990,5 +2991,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798023949446
+  "updatedAt": 1798023954935
 }
