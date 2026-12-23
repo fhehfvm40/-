@@ -3194,7 +3194,7 @@
         "n_46m2pbl": {
           "id": "n_46m2pbl",
           "parentId": "n_shklxzu",
-          "text": "새 아이디어",
+          "text": "재물 -허망함",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -3205,8 +3205,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 38,
-          "y": -75
+          "x": -211,
+          "y": -23,
+          "edgeLabel": "",
+          "fillColor": "#ede9fe",
+          "shape": "pill",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3231,5 +3237,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025130604
+  "updatedAt": 1798025152392
 }
