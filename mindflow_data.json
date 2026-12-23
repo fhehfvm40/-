@@ -3008,8 +3008,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_uyf6z60",
-            "n_f5u7e2e"
+            "n_uyf6z60"
           ],
           "x": 52,
           "y": -3,
@@ -3035,7 +3034,8 @@
           "collapsed": false,
           "children": [
             "n_vsoa9kx",
-            "n_3gnt9dq"
+            "n_3gnt9dq",
+            "n_f5u7e2e"
           ],
           "x": 394,
           "y": 0,
@@ -3094,7 +3094,7 @@
         },
         "n_f5u7e2e": {
           "id": "n_f5u7e2e",
-          "parentId": "n_no1ozs7",
+          "parentId": "n_uyf6z60",
           "text": "아버지 거룩 (하나님)",
           "color": "#059669",
           "memo": "우리도 닮아 가야 한다 (신의 성품)",
@@ -3106,8 +3106,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 455,
-          "y": 39,
+          "x": 550,
+          "y": -7,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3138,5 +3138,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024701141
+  "updatedAt": 1798024707924
 }
