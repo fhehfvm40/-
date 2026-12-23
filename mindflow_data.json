@@ -3035,8 +3035,8 @@
           "children": [
             "n_vsoa9kx"
           ],
-          "x": 249,
-          "y": -3,
+          "x": 309,
+          "y": 0,
           "edgeLabel": "새로운 피조물",
           "fillColor": "",
           "shape": "rounded",
@@ -3058,8 +3058,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 389,
-          "y": 57
+          "x": 335,
+          "y": 85
         }
       },
       "folderId": null
@@ -3084,5 +3084,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024407702
+  "updatedAt": 1798024422601
 }
