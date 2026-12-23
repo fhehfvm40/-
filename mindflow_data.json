@@ -3244,7 +3244,7 @@
         "n_46p5lcl": {
           "id": "n_46p5lcl",
           "parentId": "n_yx52jm8",
-          "text": "새 아이디어",
+          "text": "주님 앞에 드러남 ( 물질 / 희생)",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -3256,7 +3256,13 @@
           "collapsed": false,
           "children": [],
           "x": -79,
-          "y": 153
+          "y": 153,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3281,5 +3287,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025255632
+  "updatedAt": 1798025303741
 }
