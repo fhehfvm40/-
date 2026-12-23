@@ -3255,11 +3255,11 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -210,
-          "y": 286,
+          "x": -211,
+          "y": 322,
           "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
+          "fillColor": "#059669",
+          "shape": "circle",
           "size": "md",
           "oppose": false,
           "memoHtml": ""
@@ -3287,5 +3287,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798025312753
+  "updatedAt": 1798025325435
 }
