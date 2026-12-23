@@ -3095,19 +3095,25 @@
         "n_f5u7e2e": {
           "id": "n_f5u7e2e",
           "parentId": "n_no1ozs7",
-          "text": "새 항목",
+          "text": "아버지 거룩 (하나님)",
           "color": "#059669",
-          "memo": "",
+          "memo": "우리도 닮아 가야 한다 (신의 성품)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
           },
           "collapsed": false,
           "children": [],
-          "x": 394,
-          "y": 70
+          "x": 455,
+          "y": 39,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "우리도 닮아 가야 한다 (신의 성품)"
         }
       },
       "folderId": null
@@ -3132,5 +3138,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798024652070
+  "updatedAt": 1798024701141
 }
