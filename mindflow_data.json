@@ -546,8 +546,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_llohzgf",
-            "n_kzbvli3"
+            "n_llohzgf"
           ],
           "x": -379,
           "y": 81,
@@ -620,12 +619,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -116,
-            "dy": 68
+            "dx": -169,
+            "dy": 125
           },
           "collapsed": false,
           "children": [
-            "n_rqe0qds"
+            "n_rqe0qds",
+            "n_kzbvli3"
           ],
           "x": -244,
           "y": 78,
@@ -684,7 +684,7 @@
         },
         "n_kzbvli3": {
           "id": "n_kzbvli3",
-          "parentId": "n_zjozou2",
+          "parentId": "n_llohzgf",
           "text": "출력(기동) 입력 (확인)",
           "color": "#059669",
           "memo": "",
@@ -696,8 +696,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -244,
-          "y": 148,
+          "x": -105,
+          "y": 118,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2781,5 +2781,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798581949633
+  "updatedAt": 1798581956981
 }
