@@ -674,9 +674,9 @@
           "children": [],
           "x": -231,
           "y": -202,
-          "customW": 102,
-          "customH": 93,
-          "customFontSize": 21
+          "customW": 169,
+          "customH": 41,
+          "customFontSize": 13
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -2754,5 +2754,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798581859469
+  "updatedAt": 1798581865624
 }
