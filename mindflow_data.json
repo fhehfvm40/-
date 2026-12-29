@@ -546,7 +546,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_llohzgf"
+            "n_llohzgf",
+            "n_kzbvli3"
           ],
           "x": -379,
           "y": 81,
@@ -674,6 +675,29 @@
           "children": [],
           "x": -248,
           "y": -127,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
+        },
+        "n_kzbvli3": {
+          "id": "n_kzbvli3",
+          "parentId": "n_zjozou2",
+          "text": "출력(기동) 입력 (확인)",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -244,
+          "y": 148,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2757,5 +2781,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798581887957
+  "updatedAt": 1798581949633
 }
