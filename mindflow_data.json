@@ -661,7 +661,7 @@
         "n_lb6oanl": {
           "id": "n_lb6oanl",
           "parentId": "n_rqe0qds",
-          "text": "새 항목",
+          "text": "축적 //비축적",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -674,9 +674,12 @@
           "children": [],
           "x": -231,
           "y": -202,
-          "customW": 169,
-          "customH": 41,
-          "customFontSize": 13
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": "f_1797428099239_lkx"
@@ -2754,5 +2757,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798581865624
+  "updatedAt": 1798581883758
 }
