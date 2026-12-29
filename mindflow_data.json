@@ -625,8 +625,7 @@
           "collapsed": false,
           "children": [
             "n_rqe0qds",
-            "n_kzbvli3",
-            "n_n2tnszd"
+            "n_kzbvli3"
           ],
           "x": -244,
           "y": 78,
@@ -696,7 +695,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_n2tnszd"
+          ],
           "x": -105,
           "y": 118,
           "edgeLabel": "",
@@ -708,7 +709,7 @@
         },
         "n_n2tnszd": {
           "id": "n_n2tnszd",
-          "parentId": "n_llohzgf",
+          "parentId": "n_kzbvli3",
           "text": "저항의 역할",
           "color": "#059669",
           "memo": "●단선 \n● 확인에는 무조건 있어아 한다",
@@ -720,8 +721,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -100,
-          "y": 184,
+          "x": -108,
+          "y": 245,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2805,5 +2806,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798582016174
+  "updatedAt": 1798582020723
 }
