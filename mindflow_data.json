@@ -2896,7 +2896,7 @@
         "n_0kz1k8v": {
           "id": "n_0kz1k8v",
           "parentId": "n_s4er4gj",
-          "text": "새 항목",
+          "text": "하나님vs 사람의 교훈 (윤리/철학)",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -2907,8 +2907,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 57,
-          "y": 242,
+          "x": 70,
+          "y": 283,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2942,5 +2942,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771555955
+  "updatedAt": 1798771567363
 }
