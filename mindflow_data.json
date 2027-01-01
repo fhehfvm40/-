@@ -2907,14 +2907,17 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 138,
-          "y": 177,
-          "edgeLabel": "하나님vs 사람의 교훈 (윤리/철학)",
+          "x": 57,
+          "y": 242,
+          "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 91,
+          "customH": 99,
+          "customFontSize": 22
         }
       },
       "folderId": null
@@ -2939,5 +2942,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771534301
+  "updatedAt": 1798771555955
 }
