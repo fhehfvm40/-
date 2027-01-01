@@ -2806,9 +2806,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_zef3wrs",
-            "n_yg3jzp7",
-            "n_7qe9ph7"
+            "n_zef3wrs"
           ],
           "x": 0,
           "y": 0,
@@ -2838,40 +2836,6 @@
           "children": [],
           "x": 185,
           "y": -34
-        },
-        "n_yg3jzp7": {
-          "id": "n_yg3jzp7",
-          "parentId": "n_s4er4gj",
-          "text": "실행 계획",
-          "color": "#ea580c",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -185,
-          "y": 0
-        },
-        "n_7qe9ph7": {
-          "id": "n_7qe9ph7",
-          "parentId": "n_s4er4gj",
-          "text": "참고 자료",
-          "color": "#7c3aed",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 185,
-          "y": 34
         }
       },
       "folderId": null
@@ -2896,5 +2860,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770131451
+  "updatedAt": 1798770136233
 }
