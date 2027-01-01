@@ -3059,7 +3059,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_kob16qw"
+          ],
           "x": -157,
           "y": 246,
           "edgeLabel": "",
@@ -3088,6 +3090,23 @@
           "children": [],
           "x": -328,
           "y": 328
+        },
+        "n_kob16qw": {
+          "id": "n_kob16qw",
+          "parentId": "n_wdjkdu4",
+          "text": "요한복음 14:26",
+          "color": "#65a30d",
+          "memo": "보혜사 곧 아버지께서 내 이름으로 보내실 성령 그가 너희에게 모든 것을 가르치시고 내가 너희에게 말한 모든 것을 생각나게 하시리라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -77,
+          "y": 320
         }
       },
       "folderId": null
@@ -3112,5 +3131,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789576576
+  "updatedAt": 1798789617348
 }
