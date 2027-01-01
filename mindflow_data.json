@@ -3303,7 +3303,7 @@
           "children": [],
           "x": 31,
           "y": -514,
-          "edgeLabel": "",
+          "edgeLabel": "자기때를 인지",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
@@ -3333,5 +3333,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793207427
+  "updatedAt": 1798793245567
 }
