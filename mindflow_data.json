@@ -3359,7 +3359,10 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "고린도전서 3:12 만일 누구든지 금이나 은이나 보석이나 나무나 풀이나 짚으로 이 터 위에 세우면<br><br>●예수님은 건축을 하신다<br>● 재료는 내가 준비 한다 ( 나무 /금속 돌) <br>●내가 작품 vs 그냥...  (<span style=\"color:rgb(219, 39, 119);\">재료에 따라)</span>"
+          "memoHtml": "고린도전서 3:12 만일 누구든지 금이나 은이나 보석이나 나무나 풀이나 짚으로 이 터 위에 세우면<br><br>●예수님은 건축을 하신다<br>● 재료는 내가 준비 한다 ( 나무 /금속 돌) <br>●내가 작품 vs 그냥...  (<span style=\"color:rgb(219, 39, 119);\">재료에 따라)</span>",
+          "customW": 111,
+          "customH": 51,
+          "customFontSize": 15
         }
       },
       "folderId": null
@@ -3384,5 +3387,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798794037120
+  "updatedAt": 1798794042618
 }
