@@ -2971,19 +2971,25 @@
         "n_qxr1dvu": {
           "id": "n_qxr1dvu",
           "parentId": "n_dtqkkhm",
-          "text": "새 아이디어",
+          "text": "창세기 1장( 천지창조)",
           "color": "#059669",
-          "memo": "",
+          "memo": "1.빛 \n2.궁창 :두들겨 패다 /견고하다 \n  물과 물 사이에 궁창 \n3.뭍 : 구원의 의미\n4.해/달/별\n5.번성하라 - 생명 풍성\n6.사람 - 몸: 흙    /  영 : 창조",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": 57,
+            "dy": -29
           },
           "collapsed": false,
           "children": [],
           "x": 278,
-          "y": 167
+          "y": 167,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "1.빛 <br>2.궁창 :두들겨 패다 /견고하다 <br>  물과 물 사이에 궁창 <br>3.뭍 : 구원의 의미<br>4.해/달/별<br>5.번성하라 - 생명 풍성<br>6.사람 - 몸: 흙    /<span style=\"color:rgb(219, 39, 119);\">  영 : 창조</span>"
         }
       },
       "folderId": null
@@ -3008,5 +3014,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798788065336
+  "updatedAt": 1798789245827
 }
