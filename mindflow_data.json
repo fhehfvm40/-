@@ -2813,8 +2813,8 @@
             "n_7qt1eqd",
             "n_m2ja3he"
           ],
-          "x": 0,
-          "y": 0,
+          "x": -89,
+          "y": -19,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2841,8 +2841,8 @@
           "children": [
             "n_q9jqus7"
           ],
-          "x": 139,
-          "y": -162,
+          "x": -64,
+          "y": -184,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -2864,8 +2864,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 222,
-          "y": -246,
+          "x": 19,
+          "y": -268,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2890,8 +2890,8 @@
             "n_0kz1k8v",
             "n_qxr1dvu"
           ],
-          "x": 138,
-          "y": 107,
+          "x": 49,
+          "y": 88,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rect",
@@ -2915,8 +2915,8 @@
           "children": [
             "n_wwhcme8"
           ],
-          "x": 146,
-          "y": 316,
+          "x": 57,
+          "y": 297,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2943,8 +2943,8 @@
           "children": [
             "n_8t2yimn"
           ],
-          "x": 177,
-          "y": 437
+          "x": 88,
+          "y": 418
         },
         "n_8t2yimn": {
           "id": "n_8t2yimn",
@@ -2960,8 +2960,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 398,
-          "y": 438,
+          "x": 309,
+          "y": 419,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2986,8 +2986,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 287,
-          "y": 180,
+          "x": 198,
+          "y": 161,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3016,8 +3016,8 @@
             "n_wdjkdu4",
             "n_3rqpchb"
           ],
-          "x": -146,
-          "y": 100,
+          "x": -235,
+          "y": 81,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -3041,8 +3041,8 @@
           "children": [
             "n_t5nt2qv"
           ],
-          "x": -327,
-          "y": 247,
+          "x": -416,
+          "y": 228,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3066,8 +3066,8 @@
           "children": [
             "n_kob16qw"
           ],
-          "x": -168,
-          "y": 256,
+          "x": -257,
+          "y": 237,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3092,8 +3092,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -332,
-          "y": 339
+          "x": -421,
+          "y": 320
         },
         "n_kob16qw": {
           "id": "n_kob16qw",
@@ -3109,8 +3109,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -176,
-          "y": 334
+          "x": -265,
+          "y": 315
         },
         "n_3rqpchb": {
           "id": "n_3rqpchb",
@@ -3126,8 +3126,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -16,
-          "y": 249,
+          "x": -105,
+          "y": 230,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3154,8 +3154,8 @@
           "children": [
             "n_i1eie9f"
           ],
-          "x": -140,
-          "y": -133,
+          "x": -229,
+          "y": -152,
           "edgeLabel": "",
           "fillColor": "#fce7f3",
           "shape": "rect",
@@ -3179,8 +3179,8 @@
           "children": [
             "n_vpoyp8a"
           ],
-          "x": 388,
-          "y": -182,
+          "x": 299,
+          "y": -201,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -3204,8 +3204,8 @@
           "children": [
             "n_1qkaugp"
           ],
-          "x": 383,
-          "y": -33,
+          "x": 294,
+          "y": -52,
           "edgeLabel": "동일",
           "fillColor": "",
           "shape": "rounded",
@@ -3229,8 +3229,8 @@
           "children": [
             "n_y8uocdf"
           ],
-          "x": 526,
-          "y": -44,
+          "x": 437,
+          "y": -63,
           "edgeLabel": "동일",
           "fillColor": "",
           "shape": "rounded",
@@ -3252,8 +3252,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 666,
-          "y": 16,
+          "x": 577,
+          "y": -3,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3279,8 +3279,8 @@
             "n_t3do48w",
             "n_92q7ygt"
           ],
-          "x": 29,
-          "y": -352,
+          "x": -60,
+          "y": -371,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -3305,8 +3305,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 0,
-          "y": -559,
+          "x": -89,
+          "y": -578,
           "edgeLabel": "재림의 때",
           "fillColor": "",
           "shape": "rounded",
@@ -3328,8 +3328,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -178,
-          "y": -567,
+          "x": -267,
+          "y": -586,
           "edgeLabel": "에수님 때문에",
           "fillColor": "",
           "shape": "rounded",
@@ -3354,8 +3354,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 177,
-          "y": -557,
+          "x": 88,
+          "y": -576,
           "edgeLabel": "작품 만드심",
           "fillColor": "",
           "shape": "rounded",
@@ -3370,7 +3370,7 @@
           "id": "n_i1eie9f",
           "parentId": "n_pgx7v60",
           "text": "성령충만시..",
-          "color": "#eab308",
+          "color": "#dc2626",
           "memo": "신명기 10:12 이스라엘아 네 하나님 여호와께서 네게 요구하시는 것이 무엇이냐 곧 네 하나님 여호와를 경외하여 그 모든 도를 행하고 그를 사랑하며 마음을 다하고 성품을 다하여 네 하나님 여호와를 섬기고",
           "photo": null,
           "memoOpen": true,
@@ -3380,10 +3380,10 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -311,
-          "y": -137,
+          "x": -400,
+          "y": -156,
           "edgeLabel": "",
-          "fillColor": "#dbeafe",
+          "fillColor": "#059669",
           "shape": "circle",
           "size": "md",
           "oppose": false,
@@ -3415,5 +3415,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798794185823
+  "updatedAt": 1798794208802
 }
