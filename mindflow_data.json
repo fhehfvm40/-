@@ -2809,7 +2809,8 @@
             "n_zef3wrs",
             "n_dtqkkhm",
             "n_ndssfal",
-            "n_pgx7v60"
+            "n_pgx7v60",
+            "n_7qt1eqd"
           ],
           "x": 0,
           "y": 0,
@@ -3158,6 +3159,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "●마음을 드린다 ---&gt;<span style=\"color:rgb(219, 39, 119);\">변화가 있다</span><br>●나는성경안에서 얼마나 <span style=\"color:rgb(219, 39, 119);\">예수님을 생각?</span>"
+        },
+        "n_7qt1eqd": {
+          "id": "n_7qt1eqd",
+          "parentId": "n_s4er4gj",
+          "text": "새 아이디어",
+          "color": "#ea580c",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 140,
+          "y": 60
         }
       },
       "folderId": null
@@ -3182,5 +3200,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792242728
+  "updatedAt": 1798792260378
 }
