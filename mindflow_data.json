@@ -3143,10 +3143,10 @@
           "color": "#eab308",
           "memo": "●마음을 드린다 --->변화가 있다\n●나는성경안에서 얼마나 예수님을 생각?",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -139,
+            "dy": -179
           },
           "collapsed": false,
           "children": [],
@@ -3182,5 +3182,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792220001
+  "updatedAt": 1798792222840
 }
