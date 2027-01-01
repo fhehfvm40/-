@@ -2883,7 +2883,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_0kz1k8v"
+            "n_0kz1k8v",
+            "n_qxr1dvu"
           ],
           "x": 138,
           "y": 107,
@@ -2966,6 +2967,23 @@
           "customW": 113,
           "customH": 69,
           "customFontSize": 17
+        },
+        "n_qxr1dvu": {
+          "id": "n_qxr1dvu",
+          "parentId": "n_dtqkkhm",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 278,
+          "y": 167
         }
       },
       "folderId": null
@@ -2990,5 +3008,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798788039446
+  "updatedAt": 1798788065336
 }
