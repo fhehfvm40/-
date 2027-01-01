@@ -3201,8 +3201,8 @@
           "children": [
             "n_1qkaugp"
           ],
-          "x": 401,
-          "y": -34,
+          "x": 383,
+          "y": -33,
           "edgeLabel": "동일",
           "fillColor": "",
           "shape": "rounded",
@@ -3224,9 +3224,9 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 552,
-          "y": -36,
-          "edgeLabel": "",
+          "x": 383,
+          "y": 65,
+          "edgeLabel": "동일",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
@@ -3256,5 +3256,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792533650
+  "updatedAt": 1798792546585
 }
