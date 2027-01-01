@@ -2823,7 +2823,7 @@
         "n_zef3wrs": {
           "id": "n_zef3wrs",
           "parentId": "n_s4er4gj",
-          "text": "핵심 아이디어 1",
+          "text": "정월 초하루",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2834,8 +2834,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 18,
-          "y": -179
+          "x": 87,
+          "y": -141,
+          "edgeLabel": "",
+          "fillColor": "#dbeafe",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2860,5 +2866,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770140384
+  "updatedAt": 1798770168695
 }
