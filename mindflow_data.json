@@ -2908,8 +2908,7 @@
           },
           "collapsed": false,
           "children": [
-            "n_wwhcme8",
-            "n_8t2yimn"
+            "n_wwhcme8"
           ],
           "x": 139,
           "y": 255,
@@ -2936,14 +2935,16 @@
             "dy": 39
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_8t2yimn"
+          ],
           "x": 170,
           "y": 376
         },
         "n_8t2yimn": {
           "id": "n_8t2yimn",
-          "parentId": "n_0kz1k8v",
-          "text": "새 아이디어",
+          "parentId": "n_wwhcme8",
+          "text": "입술로만 존경/ 찬양",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2954,8 +2955,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 279,
-          "y": 315
+          "x": 325,
+          "y": 389,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2980,5 +2987,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771717005
+  "updatedAt": 1798771747662
 }
