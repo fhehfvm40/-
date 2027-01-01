@@ -3035,8 +3035,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -275,
-          "y": 175,
+          "x": -323,
+          "y": 236,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3047,7 +3047,7 @@
         "n_wdjkdu4": {
           "id": "n_wdjkdu4",
           "parentId": "n_ndssfal",
-          "text": "새 아이디어",
+          "text": "성령이 생각(인도) 하심아 있너야 함",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -3058,8 +3058,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -6,
-          "y": 160
+          "x": -160,
+          "y": 244,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3084,5 +3090,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789408853
+  "updatedAt": 1798789446127
 }
