@@ -2931,13 +2931,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": -56,
-            "dy": 50
+            "dx": -44,
+            "dy": 39
           },
           "collapsed": false,
           "children": [],
-          "x": 187,
-          "y": 349
+          "x": 170,
+          "y": 376
         }
       },
       "folderId": null
@@ -2962,5 +2962,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771680602
+  "updatedAt": 1798771686770
 }
