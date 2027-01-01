@@ -3325,14 +3325,17 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 152,
-          "y": -331,
+          "x": -41,
+          "y": -529,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 128,
+          "customH": 68,
+          "customFontSize": 17
         }
       },
       "folderId": null
@@ -3357,5 +3360,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793449148
+  "updatedAt": 1798793460343
 }
