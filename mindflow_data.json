@@ -2806,7 +2806,6 @@
           },
           "collapsed": false,
           "children": [
-            "n_zef3wrs",
             "n_q9jqus7"
           ],
           "x": 0,
@@ -2823,7 +2822,7 @@
         },
         "n_zef3wrs": {
           "id": "n_zef3wrs",
-          "parentId": "n_s4er4gj",
+          "parentId": "n_q9jqus7",
           "text": "정월 초하루",
           "color": "#059669",
           "memo": "",
@@ -2835,8 +2834,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 87,
-          "y": -141,
+          "x": 12,
+          "y": -74,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -2847,7 +2846,7 @@
         "n_q9jqus7": {
           "id": "n_q9jqus7",
           "parentId": "n_s4er4gj",
-          "text": "새 항목",
+          "text": "성경가운데 예시",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2857,9 +2856,17 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
-          "x": 87,
-          "y": -71
+          "children": [
+            "n_zef3wrs"
+          ],
+          "x": 178,
+          "y": -87,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2884,5 +2891,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770175904
+  "updatedAt": 1798770190508
 }
