@@ -2946,12 +2946,12 @@
           "parentId": "n_wwhcme8",
           "text": "입술로만 존경/ 찬양",
           "color": "#059669",
-          "memo": "",
+          "memo": "●마음이 없다\n●변화가 없다",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -47,
+            "dy": 50
           },
           "collapsed": false,
           "children": [],
@@ -2962,7 +2962,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "",
+          "memoHtml": "●마음이 없다<br>●변화가 없다",
           "customW": 113,
           "customH": 69,
           "customFontSize": 17
@@ -2990,5 +2990,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771786537
+  "updatedAt": 1798771841970
 }
