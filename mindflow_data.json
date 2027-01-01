@@ -3139,7 +3139,7 @@
         "n_pgx7v60": {
           "id": "n_pgx7v60",
           "parentId": "n_s4er4gj",
-          "text": "새 아이디어",
+          "text": "생각",
           "color": "#eab308",
           "memo": "",
           "photo": null,
@@ -3150,8 +3150,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 140,
-          "y": 60
+          "x": -31,
+          "y": -11,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3176,5 +3182,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792005974
+  "updatedAt": 1798792014539
 }
