@@ -3297,13 +3297,13 @@
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
-            "dx": 152,
-            "dy": -138
+            "dx": -49,
+            "dy": -258
           },
           "collapsed": false,
           "children": [],
-          "x": 88,
-          "y": -564,
+          "x": 0,
+          "y": -559,
           "edgeLabel": "재림의 때",
           "fillColor": "",
           "shape": "rounded",
@@ -3325,8 +3325,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -146,
-          "y": -500,
+          "x": -178,
+          "y": -567,
           "edgeLabel": "에수님 때문에",
           "fillColor": "",
           "shape": "rounded",
@@ -3360,5 +3360,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793699321
+  "updatedAt": 1798793708220
 }
