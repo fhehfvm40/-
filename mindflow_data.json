@@ -2982,17 +2982,17 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 278,
-          "y": 167,
+          "x": 288,
+          "y": 108,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
           "memoHtml": "1.빛 <br>2.궁창 :두들겨 패다 /견고하다 <br>  물과 물 사이에 궁창 <br>3.뭍 : 구원의 의미<br>4.해/달/별<br>5.번성하라 - 생명 풍성<br>6.사람 - 몸: 흙    /<span style=\"color:rgb(219, 39, 119);\">  영 : 창조</span>",
-          "customW": 130,
-          "customH": 51,
-          "customFontSize": 15
+          "customW": 111,
+          "customH": 75,
+          "customFontSize": 18
         }
       },
       "folderId": null
@@ -3017,5 +3017,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789250324
+  "updatedAt": 1798789259461
 }
