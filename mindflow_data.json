@@ -3143,7 +3143,7 @@
           "parentId": "n_s4er4gj",
           "text": "생각",
           "color": "#eab308",
-          "memo": "●마음을 드린다 --->변화가 있다\n●나는성경안에서 얼마나 예수님을 생각?",
+          "memo": "●마음을 드린다 --->변화가 있다\n●나는성경안에서 얼마나 예수님을 생각?\n●나는 재료를 어떤것을 준비 하나",
           "photo": null,
           "memoOpen": true,
           "memoOffset": {
@@ -3160,8 +3160,8 @@
           "fillColor": "#fce7f3",
           "shape": "rect",
           "size": "md",
-          "oppose": false,
-          "memoHtml": "●마음을 드린다 ---&gt;<span style=\"color:rgb(219, 39, 119);\">변화가 있다</span><br>●나는성경안에서 얼마나 <span style=\"color:rgb(219, 39, 119);\">예수님을 생각?</span>"
+          "oppose": true,
+          "memoHtml": "●마음을 드린다 ---&gt;<span style=\"color:rgb(219, 39, 119);\">변화가 있다</span><br>●나는성경안에서 얼마나 <span style=\"color:rgb(219, 39, 119);\">예수님을 생각?</span><br><span style=\"color:rgb(219, 39, 119);\">●나는 재료를 어떤것을 준비 하나</span>"
         },
         "n_7qt1eqd": {
           "id": "n_7qt1eqd",
@@ -3415,5 +3415,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798794211354
+  "updatedAt": 1798794319488
 }
