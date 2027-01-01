@@ -2811,7 +2811,7 @@
             "n_ndssfal",
             "n_pgx7v60",
             "n_7qt1eqd",
-            "n_1dswobl"
+            "n_m2ja3he"
           ],
           "x": 0,
           "y": 0,
@@ -3261,7 +3261,7 @@
         },
         "n_m2ja3he": {
           "id": "n_m2ja3he",
-          "parentId": "n_1dswobl",
+          "parentId": "n_s4er4gj",
           "text": "예수님의 삶",
           "color": "#db2777",
           "memo": "",
@@ -3272,9 +3272,11 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
-          "x": 53,
-          "y": -368,
+          "children": [
+            "n_1dswobl"
+          ],
+          "x": 29,
+          "y": -352,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -3287,7 +3289,7 @@
         },
         "n_1dswobl": {
           "id": "n_1dswobl",
-          "parentId": "n_s4er4gj",
+          "parentId": "n_m2ja3he",
           "text": "때를 따라 움직이심",
           "color": "#db2777",
           "memo": "",
@@ -3298,11 +3300,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [
-            "n_m2ja3he"
-          ],
-          "x": 49,
-          "y": -358,
+          "children": [],
+          "x": 99,
+          "y": -502,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3333,5 +3333,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792965355
+  "updatedAt": 1798792977761
 }
