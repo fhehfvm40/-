@@ -2915,9 +2915,9 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "",
-          "customW": 91,
-          "customH": 99,
-          "customFontSize": 22
+          "customW": 135,
+          "customH": 62,
+          "customFontSize": 16
         }
       },
       "folderId": null
@@ -2942,5 +2942,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771567363
+  "updatedAt": 1798771575239
 }
