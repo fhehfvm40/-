@@ -3223,7 +3223,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_y8uocdf"
+          ],
           "x": 526,
           "y": -44,
           "edgeLabel": "동일",
@@ -3232,6 +3234,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": ""
+        },
+        "n_y8uocdf": {
+          "id": "n_y8uocdf",
+          "parentId": "n_1qkaugp",
+          "text": "역대상 12:32",
+          "color": "#ea580c",
+          "memo": "잇사갈 자손 중에서 시세를 알고 이스라엘이 마땅히 행할 것을 아는 두목이 이백 명이니 저희는 그 모든 형제를 관할하는 자며",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 666,
+          "y": 16
         }
       },
       "folderId": null
@@ -3256,5 +3275,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792563975
+  "updatedAt": 1798792599333
 }
