@@ -3034,7 +3034,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_t5nt2qv"
+          ],
           "x": -323,
           "y": 236,
           "edgeLabel": "",
@@ -3069,6 +3071,23 @@
           "customW": 154,
           "customH": 49,
           "customFontSize": 15
+        },
+        "n_t5nt2qv": {
+          "id": "n_t5nt2qv",
+          "parentId": "n_c5dq30k",
+          "text": "요한복음 3:34",
+          "color": "#65a30d",
+          "memo": "하나님의 보내신 이는 하나님의 말씀을 하나니 이는 하나님이 성령을 한량 없이 주심이니라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 61,
+            "dy": 81
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -192,
+          "y": 298
         }
       },
       "folderId": null
@@ -3093,5 +3112,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789473610
+  "updatedAt": 1798789565279
 }
