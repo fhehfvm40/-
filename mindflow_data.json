@@ -2788,14 +2788,14 @@
     },
     {
       "id": "m_1798770042185",
-      "title": "예수를 깊이 생각하라",
+      "title": "예수를 깊이 생각하라( 동계 2-1)",
       "layout": "radial",
       "rootId": "n_s4er4gj",
       "nodes": {
         "n_s4er4gj": {
           "id": "n_s4er4gj",
           "parentId": null,
-          "text": "예수를 깊이 생각하라",
+          "text": "예수를 깊이 생각하라( 동계 2-1)",
           "color": "#2563eb",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "photo": null,
@@ -2893,5 +2893,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770075831
+  "updatedAt": 1798770097231
 }
