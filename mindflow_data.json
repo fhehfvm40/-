@@ -3274,7 +3274,8 @@
           "collapsed": false,
           "children": [
             "n_1dswobl",
-            "n_t3do48w"
+            "n_t3do48w",
+            "n_9adc99u"
           ],
           "x": 29,
           "y": -352,
@@ -3336,6 +3337,23 @@
           "customW": 128,
           "customH": 68,
           "customFontSize": 17
+        },
+        "n_9adc99u": {
+          "id": "n_9adc99u",
+          "parentId": "n_m2ja3he",
+          "text": "새 항목",
+          "color": "#db2777",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": -64,
+          "y": -426
         }
       },
       "folderId": null
@@ -3360,5 +3378,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793550700
+  "updatedAt": 1798793554703
 }
