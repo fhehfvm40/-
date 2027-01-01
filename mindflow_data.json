@@ -3224,8 +3224,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 383,
-          "y": 65,
+          "x": 526,
+          "y": -36,
           "edgeLabel": "동일",
           "fillColor": "",
           "shape": "rounded",
@@ -3256,5 +3256,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792546585
+  "updatedAt": 1798792549326
 }
