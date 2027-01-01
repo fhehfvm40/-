@@ -2818,9 +2818,9 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
-          "customW": 140,
-          "customH": 98,
-          "customFontSize": 21
+          "customW": 185,
+          "customH": 75,
+          "customFontSize": 18
         },
         "n_zef3wrs": {
           "id": "n_zef3wrs",
@@ -2896,5 +2896,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770105620
+  "updatedAt": 1798770114258
 }
