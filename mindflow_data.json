@@ -3341,19 +3341,25 @@
         "n_92q7ygt": {
           "id": "n_92q7ygt",
           "parentId": "n_m2ja3he",
-          "text": "새 아이디어",
+          "text": "건축자의 삶",
           "color": "#db2777",
-          "memo": "",
+          "memo": "고린도전서 3:12 만일 누구든지 금이나 은이나 보석이나 나무나 풀이나 짚으로 이 터 위에 세우면\n\n\n●예수님은 건축을 하신다\n● 재료는 내가 준비 한다 ( 나무 /금속 돌) \n●내가 작품 vs 그냥...  (재료에 따라)",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
           },
           "collapsed": false,
           "children": [],
-          "x": 169,
-          "y": -292
+          "x": 134,
+          "y": -517,
+          "edgeLabel": "작품 만드심",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "고린도전서 3:12 만일 누구든지 금이나 은이나 보석이나 나무나 풀이나 짚으로 이 터 위에 세우면<br><br>●예수님은 건축을 하신다<br>● 재료는 내가 준비 한다 ( 나무 /금속 돌) <br>●내가 작품 vs 그냥...  (<span style=\"color:rgb(219, 39, 119);\">재료에 따라)</span>"
         }
       },
       "folderId": null
@@ -3378,5 +3384,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793736814
+  "updatedAt": 1798794029406
 }
