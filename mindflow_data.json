@@ -3141,7 +3141,7 @@
           "parentId": "n_s4er4gj",
           "text": "생각",
           "color": "#eab308",
-          "memo": "",
+          "memo": "●마음을 드린다 --->변화가 있다\n●나는성경안에서 얼마나 예수님을 생각?",
           "photo": null,
           "memoOpen": false,
           "memoOffset": {
@@ -3157,7 +3157,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "●마음을 드린다 ---&gt;<span style=\"color:rgb(219, 39, 119);\">변화가 있다</span><br>●나는성경안에서 얼마나 <span style=\"color:rgb(219, 39, 119);\">예수님을 생각?</span>"
         }
       },
       "folderId": null
@@ -3182,5 +3182,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792017012
+  "updatedAt": 1798792220001
 }
