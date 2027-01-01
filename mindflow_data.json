@@ -2907,7 +2907,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_wwhcme8"
+          ],
           "x": 139,
           "y": 255,
           "edgeLabel": "",
@@ -2919,6 +2921,23 @@
           "customW": 135,
           "customH": 62,
           "customFontSize": 16
+        },
+        "n_wwhcme8": {
+          "id": "n_wwhcme8",
+          "parentId": "n_0kz1k8v",
+          "text": "이사야 29:13",
+          "color": "#059669",
+          "memo": "주께서 가라사대 이 백성이 입으로는 나를 가까이하며 입술로는 나를 존경하나 그 마음은 내게서 멀리 떠났나니 그들이 나를 경외함은 사람의 계명으로 가르침을 받았을 뿐이라",
+          "photo": null,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 279,
+          "y": 315
         }
       },
       "folderId": null
@@ -2943,5 +2962,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771623906
+  "updatedAt": 1798771671831
 }
