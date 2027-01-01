@@ -3187,7 +3187,7 @@
         "n_vpoyp8a": {
           "id": "n_vpoyp8a",
           "parentId": "n_s4er4gj",
-          "text": "새 항목",
+          "text": "성령충만",
           "color": "#dc2626",
           "memo": "",
           "photo": null,
@@ -3199,7 +3199,13 @@
           "collapsed": false,
           "children": [],
           "x": 320,
-          "y": -30
+          "y": -30,
+          "edgeLabel": "동일",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3224,5 +3230,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792445779
+  "updatedAt": 1798792483053
 }
