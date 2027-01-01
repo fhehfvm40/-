@@ -3273,7 +3273,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_1dswobl"
+            "n_1dswobl",
+            "n_t3do48w"
           ],
           "x": 29,
           "y": -352,
@@ -3301,14 +3302,31 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 31,
-          "y": -514,
+          "x": 102,
+          "y": -488,
           "edgeLabel": "재림의 때",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
           "memoHtml": "요한복음 12:27 지금 내 마음이 민망하니 무슨 말을 하리요 아버지여 나를 구원하여 이 때를 면하게 하여 주옵소서 그러나 내가 이를 위하여 이 때에 왔나이다<br><br>●때를 따라 사셨다"
+        },
+        "n_t3do48w": {
+          "id": "n_t3do48w",
+          "parentId": "n_m2ja3he",
+          "text": "새 아이디어",
+          "color": "#db2777",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 169,
+          "y": -292
         }
       },
       "folderId": null
@@ -3333,5 +3351,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793260620
+  "updatedAt": 1798793277624
 }
