@@ -2810,7 +2810,8 @@
             "n_dtqkkhm",
             "n_ndssfal",
             "n_pgx7v60",
-            "n_7qt1eqd"
+            "n_7qt1eqd",
+            "n_vpoyp8a"
           ],
           "x": 0,
           "y": 0,
@@ -3182,6 +3183,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "●삶은 한번도 가지 않는 길<br>    내 생각은 중요치 않다.(경험×)"
+        },
+        "n_vpoyp8a": {
+          "id": "n_vpoyp8a",
+          "parentId": "n_s4er4gj",
+          "text": "새 항목",
+          "color": "#dc2626",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 320,
+          "y": -30
         }
       },
       "folderId": null
@@ -3206,5 +3224,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792438175
+  "updatedAt": 1798792445779
 }
