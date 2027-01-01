@@ -2998,7 +2998,7 @@
         "n_ndssfal": {
           "id": "n_ndssfal",
           "parentId": "n_s4er4gj",
-          "text": "새 아이디어",
+          "text": "성령을 통해서",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -3009,8 +3009,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 140,
-          "y": 60
+          "x": -137,
+          "y": 145,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3035,5 +3041,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789328314
+  "updatedAt": 1798789343286
 }
