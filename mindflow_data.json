@@ -3316,12 +3316,12 @@
           "parentId": "n_m2ja3he",
           "text": "아버지로 인해( 살아내신삶)",
           "color": "#db2777",
-          "memo": "",
+          "memo": "요한복음 6:57 살아 계신 아버지께서 나를 보내시매 내가 아버지로 인하여 사는 것 같이 나를 먹는 그 사람도 나로 인하여 살리라\n\n\n●목적 : 아버지로 인해서\n● 도 ×  / 만 ㅇ",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -144,
+            "dy": -269
           },
           "collapsed": false,
           "children": [],
@@ -3332,7 +3332,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "",
+          "memoHtml": "요한복음 6:57 살아 계신 아버지께서 나를 보내시매 내가 아버지로 인하여 사는 것 같이 나를 먹는 그 사람도 나로 인하여 살리라<br><br>●목적 : 아버지로 인해서<br>● 도 ×  / 만 ㅇ",
           "customW": 128,
           "customH": 68,
           "customFontSize": 17
@@ -3360,5 +3360,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793561924
+  "updatedAt": 1798793659213
 }
