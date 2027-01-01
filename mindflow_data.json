@@ -2789,7 +2789,7 @@
     {
       "id": "m_1798770042185",
       "title": "예수를 깊이 생각하라( 동계 2-1)",
-      "layout": "radial",
+      "layout": "free",
       "rootId": "n_s4er4gj",
       "nodes": {
         "n_s4er4gj": {
@@ -2896,5 +2896,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770114258
+  "updatedAt": 1798770123211
 }
