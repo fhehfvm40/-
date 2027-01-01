@@ -3065,7 +3065,10 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 154,
+          "customH": 49,
+          "customFontSize": 15
         }
       },
       "folderId": null
@@ -3090,5 +3093,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789466927
+  "updatedAt": 1798789473610
 }
