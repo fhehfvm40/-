@@ -3153,8 +3153,8 @@
           "x": -140,
           "y": -133,
           "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
+          "fillColor": "#2563eb",
+          "shape": "rect",
           "size": "md",
           "oppose": false,
           "memoHtml": "●마음을 드린다 ---&gt;<span style=\"color:rgb(219, 39, 119);\">변화가 있다</span><br>●나는성경안에서 얼마나 <span style=\"color:rgb(219, 39, 119);\">예수님을 생각?</span>"
@@ -3182,5 +3182,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792222840
+  "updatedAt": 1798792232057
 }
