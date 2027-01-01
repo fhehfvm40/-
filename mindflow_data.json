@@ -2850,23 +2850,23 @@
           "parentId": "n_zef3wrs",
           "text": "성경가운데 예시",
           "color": "#059669",
-          "memo": "",
+          "memo": "●에스라 -이방결혼책망- 조사\n●히스기야 성전 청소 등",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
-            "dx": 115,
-            "dy": -32
+            "dx": -35,
+            "dy": -180
           },
           "collapsed": false,
           "children": [],
-          "x": 135,
-          "y": -255,
+          "x": 128,
+          "y": -310,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "●에스라 -이방결혼책망- 조사<br>●히스기야 성전 청소 등 "
         }
       },
       "folderId": null
@@ -2891,5 +2891,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770200554
+  "updatedAt": 1798770281471
 }
