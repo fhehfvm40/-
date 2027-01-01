@@ -2810,8 +2810,7 @@
             "n_dtqkkhm",
             "n_ndssfal",
             "n_pgx7v60",
-            "n_7qt1eqd",
-            "n_vpoyp8a"
+            "n_7qt1eqd"
           ],
           "x": 0,
           "y": 0,
@@ -3174,7 +3173,9 @@
             "dy": -48
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_vpoyp8a"
+          ],
           "x": 388,
           "y": -182,
           "edgeLabel": "",
@@ -3186,9 +3187,9 @@
         },
         "n_vpoyp8a": {
           "id": "n_vpoyp8a",
-          "parentId": "n_s4er4gj",
+          "parentId": "n_7qt1eqd",
           "text": "성령충만",
-          "color": "#dc2626",
+          "color": "#ea580c",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -3198,8 +3199,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 320,
-          "y": -30,
+          "x": 388,
+          "y": -21,
           "edgeLabel": "동일",
           "fillColor": "",
           "shape": "rounded",
@@ -3230,5 +3231,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792490714
+  "updatedAt": 1798792501898
 }
