@@ -2797,12 +2797,12 @@
           "parentId": null,
           "text": "예수를 깊이 생각하라( 동계 2-1)",
           "color": "#2563eb",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memo": "",
           "photo": null,
-          "memoOpen": true,
+          "memoOpen": false,
           "memoOffset": {
-            "dx": 125,
-            "dy": -36
+            "dx": 74,
+            "dy": 120
           },
           "collapsed": false,
           "children": [
@@ -2817,7 +2817,7 @@
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memoHtml": "",
           "customW": 185,
           "customH": 75,
           "customFontSize": 18
@@ -2896,5 +2896,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770123211
+  "updatedAt": 1798770131451
 }
