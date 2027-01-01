@@ -3163,11 +3163,11 @@
         "n_7qt1eqd": {
           "id": "n_7qt1eqd",
           "parentId": "n_s4er4gj",
-          "text": "새 아이디어",
+          "text": "내 생각을  버리는 것",
           "color": "#ea580c",
-          "memo": "",
+          "memo": "●삶은 한번도 가지 않는 길을 가는 것이다.\n    내 생각은 중요치 않다.",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
@@ -3175,7 +3175,13 @@
           "collapsed": false,
           "children": [],
           "x": 140,
-          "y": 60
+          "y": 60,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "●삶은 한번도 가지 않는 길을 가는 것이다.<br>    내 생각은 중요치 않다."
         }
       },
       "folderId": null
@@ -3200,5 +3206,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792260378
+  "updatedAt": 1798792334100
 }
