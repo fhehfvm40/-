@@ -3023,7 +3023,7 @@
         "n_c5dq30k": {
           "id": "n_c5dq30k",
           "parentId": "n_ndssfal",
-          "text": "새 아이디어",
+          "text": "예수님 성령충만",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -3034,8 +3034,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -6,
-          "y": 160
+          "x": -275,
+          "y": 175,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3060,5 +3066,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789365901
+  "updatedAt": 1798789394980
 }
