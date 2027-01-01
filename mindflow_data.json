@@ -2889,8 +2889,8 @@
           "x": 138,
           "y": 107,
           "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
+          "fillColor": "#dbeafe",
+          "shape": "rect",
           "size": "md",
           "oppose": false,
           "memoHtml": ""
@@ -3017,5 +3017,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789261607
+  "updatedAt": 1798789286672
 }
