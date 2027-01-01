@@ -2807,8 +2807,7 @@
           "collapsed": false,
           "children": [
             "n_zef3wrs",
-            "n_dtqkkhm",
-            "n_0kz1k8v"
+            "n_dtqkkhm"
           ],
           "x": 0,
           "y": 0,
@@ -2883,7 +2882,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_0kz1k8v"
+          ],
           "x": 138,
           "y": 107,
           "edgeLabel": "",
@@ -2895,9 +2896,9 @@
         },
         "n_0kz1k8v": {
           "id": "n_0kz1k8v",
-          "parentId": "n_s4er4gj",
+          "parentId": "n_dtqkkhm",
           "text": "하나님vs 사람의 교훈 (윤리/철학)",
-          "color": "#65a30d",
+          "color": "#059669",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -2907,8 +2908,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 70,
-          "y": 283,
+          "x": 257,
+          "y": 165,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2942,5 +2943,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771575239
+  "updatedAt": 1798771585482
 }
