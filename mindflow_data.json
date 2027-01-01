@@ -3047,7 +3047,7 @@
         "n_wdjkdu4": {
           "id": "n_wdjkdu4",
           "parentId": "n_ndssfal",
-          "text": "성령이 생각(인도) 하심아 있너야 함",
+          "text": "성령이 생각(인도) 하심아 있어야 함",
           "color": "#65a30d",
           "memo": "",
           "photo": null,
@@ -3058,8 +3058,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -160,
-          "y": 239,
+          "x": -157,
+          "y": 246,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3090,5 +3090,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789456152
+  "updatedAt": 1798789466927
 }
