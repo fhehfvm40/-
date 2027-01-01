@@ -2788,18 +2788,18 @@
     },
     {
       "id": "m_1798770042185",
-      "title": "새 마인드맵 6",
+      "title": "예수를 깊이 생각하라",
       "layout": "radial",
       "rootId": "n_s4er4gj",
       "nodes": {
         "n_s4er4gj": {
           "id": "n_s4er4gj",
           "parentId": null,
-          "text": "새 마인드맵 6",
+          "text": "예수를 깊이 생각하라",
           "color": "#2563eb",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 125,
             "dy": -36
@@ -2811,7 +2811,13 @@
             "n_7qe9ph7"
           ],
           "x": 0,
-          "y": 0
+          "y": 0,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!"
         },
         "n_zef3wrs": {
           "id": "n_zef3wrs",
@@ -2887,5 +2893,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770042186
+  "updatedAt": 1798770075831
 }
