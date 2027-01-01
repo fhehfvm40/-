@@ -2808,8 +2808,7 @@
           "children": [
             "n_zef3wrs",
             "n_dtqkkhm",
-            "n_ndssfal",
-            "n_3rqpchb"
+            "n_ndssfal"
           ],
           "x": 0,
           "y": 0,
@@ -3011,7 +3010,8 @@
           "collapsed": false,
           "children": [
             "n_c5dq30k",
-            "n_wdjkdu4"
+            "n_wdjkdu4",
+            "n_3rqpchb"
           ],
           "x": -146,
           "y": 100,
@@ -3111,9 +3111,9 @@
         },
         "n_3rqpchb": {
           "id": "n_3rqpchb",
-          "parentId": "n_s4er4gj",
+          "parentId": "n_ndssfal",
           "text": "예수님을 증거",
-          "color": "#eab308",
+          "color": "#65a30d",
           "memo": "",
           "photo": null,
           "memoOpen": false,
@@ -3123,14 +3123,17 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -64,
-          "y": 160,
+          "x": -26,
+          "y": 202,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 95,
+          "customH": 53,
+          "customFontSize": 15
         }
       },
       "folderId": null
@@ -3155,5 +3158,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789672020
+  "updatedAt": 1798789678444
 }
