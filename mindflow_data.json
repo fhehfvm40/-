@@ -2955,14 +2955,17 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 329,
-          "y": 376,
+          "x": 358,
+          "y": 380,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 113,
+          "customH": 69,
+          "customFontSize": 17
         }
       },
       "folderId": null
@@ -2987,5 +2990,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798771758091
+  "updatedAt": 1798771765096
 }
