@@ -3314,7 +3314,7 @@
         "n_t3do48w": {
           "id": "n_t3do48w",
           "parentId": "n_m2ja3he",
-          "text": "새 아이디어",
+          "text": "아버지로 인해( 살아내신삶)",
           "color": "#db2777",
           "memo": "",
           "photo": null,
@@ -3325,8 +3325,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 169,
-          "y": -292
+          "x": 152,
+          "y": -331,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3351,5 +3357,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798793277624
+  "updatedAt": 1798793449148
 }
