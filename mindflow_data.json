@@ -2841,8 +2841,8 @@
           "children": [
             "n_q9jqus7"
           ],
-          "x": 116,
-          "y": -105,
+          "x": 139,
+          "y": -162,
           "edgeLabel": "",
           "fillColor": "#dbeafe",
           "shape": "rounded",
@@ -2864,8 +2864,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 199,
-          "y": -189,
+          "x": 222,
+          "y": -246,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2915,8 +2915,8 @@
           "children": [
             "n_wwhcme8"
           ],
-          "x": 139,
-          "y": 255,
+          "x": 146,
+          "y": 316,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -2943,8 +2943,8 @@
           "children": [
             "n_8t2yimn"
           ],
-          "x": 170,
-          "y": 376
+          "x": 177,
+          "y": 437
         },
         "n_8t2yimn": {
           "id": "n_8t2yimn",
@@ -2960,8 +2960,8 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 391,
-          "y": 377,
+          "x": 398,
+          "y": 438,
           "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
@@ -3262,7 +3262,7 @@
         "n_m2ja3he": {
           "id": "n_m2ja3he",
           "parentId": "n_s4er4gj",
-          "text": "새 아이디어",
+          "text": "예수님의 삶",
           "color": "#dc2626",
           "memo": "",
           "photo": null,
@@ -3274,7 +3274,13 @@
           "collapsed": false,
           "children": [],
           "x": 140,
-          "y": 60
+          "y": 60,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3299,5 +3305,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792873758
+  "updatedAt": 1798792895034
 }
