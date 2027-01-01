@@ -2872,7 +2872,7 @@
         "n_dtqkkhm": {
           "id": "n_dtqkkhm",
           "parentId": "n_s4er4gj",
-          "text": "새 아이디어",
+          "text": "성경속 예수님을 발견 중요",
           "color": "#059669",
           "memo": "",
           "photo": null,
@@ -2883,8 +2883,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": 140,
-          "y": 60
+          "x": 158,
+          "y": 93,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -2909,5 +2915,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770311043
+  "updatedAt": 1798770391564
 }
