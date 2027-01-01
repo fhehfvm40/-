@@ -3112,7 +3112,7 @@
         "n_3rqpchb": {
           "id": "n_3rqpchb",
           "parentId": "n_s4er4gj",
-          "text": "새 항목",
+          "text": "예수님을 증거",
           "color": "#eab308",
           "memo": "",
           "photo": null,
@@ -3123,8 +3123,14 @@
           },
           "collapsed": false,
           "children": [],
-          "x": -146,
-          "y": 170
+          "x": -64,
+          "y": 160,
+          "edgeLabel": "",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": ""
         }
       },
       "folderId": null
@@ -3149,5 +3155,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798789660144
+  "updatedAt": 1798789672020
 }
