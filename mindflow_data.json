@@ -3198,7 +3198,9 @@
             "dy": -32
           },
           "collapsed": false,
-          "children": [],
+          "children": [
+            "n_1qkaugp"
+          ],
           "x": 377,
           "y": -26,
           "edgeLabel": "동일",
@@ -3207,6 +3209,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": ""
+        },
+        "n_1qkaugp": {
+          "id": "n_1qkaugp",
+          "parentId": "n_vpoyp8a",
+          "text": "새 아이디어",
+          "color": "#ea580c",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 517,
+          "y": 34
         }
       },
       "folderId": null
@@ -3231,5 +3250,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792515002
+  "updatedAt": 1798792520193
 }
