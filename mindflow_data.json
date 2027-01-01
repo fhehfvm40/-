@@ -3276,11 +3276,14 @@
           "x": 48,
           "y": -470,
           "edgeLabel": "",
-          "fillColor": "",
+          "fillColor": "#dbeafe",
           "shape": "rounded",
           "size": "md",
           "oppose": false,
-          "memoHtml": ""
+          "memoHtml": "",
+          "customW": 118,
+          "customH": 55,
+          "customFontSize": 15
         }
       },
       "folderId": null
@@ -3305,5 +3308,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798792898852
+  "updatedAt": 1798792903760
 }
