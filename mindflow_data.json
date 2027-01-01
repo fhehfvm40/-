@@ -3369,19 +3369,25 @@
         "n_i1eie9f": {
           "id": "n_i1eie9f",
           "parentId": "n_pgx7v60",
-          "text": "새 아이디어",
+          "text": "성령충만시..",
           "color": "#eab308",
-          "memo": "",
+          "memo": "신명기 10:12 이스라엘아 네 하나님 여호와께서 네게 요구하시는 것이 무엇이냐 곧 네 하나님 여호와를 경외하여 그 모든 도를 행하고 그를 사랑하며 마음을 다하고 성품을 다하여 네 하나님 여호와를 섬기고",
           "photo": null,
-          "memoOpen": false,
+          "memoOpen": true,
           "memoOffset": {
             "dx": 115,
             "dy": -32
           },
           "collapsed": false,
           "children": [],
-          "x": 0,
-          "y": -73
+          "x": -209,
+          "y": -47,
+          "edgeLabel": "",
+          "fillColor": "#dbeafe",
+          "shape": "circle",
+          "size": "md",
+          "oppose": false,
+          "memoHtml": "신명기 10:12 이스라엘아 네 하나님 여호와께서 네게 요구하시는 것이 무엇이냐 곧 네 하나님 여호와를 경외하여 그 모든 도를 행하고 그를 사랑하며 마음을 다하고 성품을 다하여 네 하나님 여호와를 섬기고"
         }
       },
       "folderId": null
@@ -3406,5 +3412,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798794079240
+  "updatedAt": 1798794171513
 }
