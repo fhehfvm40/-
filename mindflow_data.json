@@ -2806,7 +2806,8 @@
           },
           "collapsed": false,
           "children": [
-            "n_zef3wrs"
+            "n_zef3wrs",
+            "n_dtqkkhm"
           ],
           "x": 0,
           "y": 0,
@@ -2867,6 +2868,23 @@
           "size": "md",
           "oppose": false,
           "memoHtml": "●에스라 -이방결혼책망- 조사<br>●히스기야 성전 청소 등 "
+        },
+        "n_dtqkkhm": {
+          "id": "n_dtqkkhm",
+          "parentId": "n_s4er4gj",
+          "text": "새 아이디어",
+          "color": "#059669",
+          "memo": "",
+          "photo": null,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          },
+          "collapsed": false,
+          "children": [],
+          "x": 140,
+          "y": 60
         }
       },
       "folderId": null
@@ -2891,5 +2909,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798770284430
+  "updatedAt": 1798770311043
 }
