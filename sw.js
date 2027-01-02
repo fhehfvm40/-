@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mindflow-pwa-v7';
+const CACHE_NAME = 'mindflow-pwa-v8';
 const PRECACHE_URLS = ['./', './index.html', './bible_ko.json', './manifest.json'];
 
 self.addEventListener('install', (e) => {
