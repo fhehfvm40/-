@@ -2165,7 +2165,10 @@
     <div class="obs-body">
       <aside class="obs-sidebar" id="obs-sidebar">
         <div class="obs-sidebar-head">
-          <input type="text" class="obs-search" id="obs-search-input" placeholder="노트 제목·단어 검색..." />
+          <div style="display:flex; gap:4px; align-items:center;">
+            <input type="search" class="obs-search" id="obs-search-input" placeholder="노트 제목·단어 검색..." style="flex:1;" />
+            <button type="button" class="obs-btn" id="obs-search-clear" title="검색 지우기" style="display:none; padding:6px 8px;">✕</button>
+          </div>
           <button type="button" class="obs-btn primary" id="obs-new-note">+ 새 노트 만들기</button>
         </div>
         <div class="obs-note-list" id="obs-note-list"></div>
@@ -5995,11 +5998,22 @@
     }
   }
 
+  var obsSearchHitIndex = 0;
+  var obsSearchClearBtn = document.getElementById('obs-search-clear');
+
   function renderObsidianSidebar() {
     var qRaw = (obsSearchInput.value || '').trim();
     var q = qRaw.toLowerCase();
+    if (obsSearchClearBtn) obsSearchClearBtn.style.display = q ? 'inline-block' : 'none';
     obsNoteList.innerHTML = '';
     var totalMatched = 0;
+    var activeHits = [];
+
+    if (!q) {
+      obsPreviewPane.querySelectorAll('.obs-search-hit').forEach(function(el) {
+        el.classList.remove('obs-search-hit');
+      });
+    }
 
     store.maps.forEach(function(m) {
       var title = m.title || '제목 없음';
@@ -6007,6 +6021,7 @@
       var hits = q ? findObsMatchesInMap(m, q) : [];
       if (q && !titleMatched && !hits.length) return;
       totalMatched++;
+      if (m.id === store.activeMapId) activeHits = hits;
 
       var btn = document.createElement('button');
       btn.type = 'button';
@@ -6028,20 +6043,31 @@
       btn.innerHTML = topRow + snippetRow;
 
       btn.addEventListener('click', function() {
+        var sameMap = (m.id === store.activeMapId);
         store.activeMapId = m.id;
         selectedNodeId = m.rootId;
         saveStore();
         render();
         refreshObsidianWorkspace();
         if (q && hits.length) {
+          if (sameMap) {
+            obsSearchHitIndex = (obsSearchHitIndex + 1) % hits.length;
+          } else {
+            obsSearchHitIndex = 0;
+          }
+          var hit = hits[obsSearchHitIndex];
           setTimeout(function() {
-            focusObsSearchHit(hits[0].nodeId, hits[0].kind);
+            focusObsSearchHit(hit.nodeId, hit.kind);
           }, 30);
         }
         if (window.innerWidth <= 720) obsSidebar.classList.add('collapsed');
       });
       obsNoteList.appendChild(btn);
     });
+
+    if (q && activeHits.length && obsCurrentTab === 'preview') {
+      focusObsSearchHit(activeHits[0].nodeId, activeHits[0].kind);
+    }
 
     if (q && !totalMatched) {
       var empty = document.createElement('div');
@@ -6520,7 +6546,29 @@
   document.getElementById('obs-toggle-sidebar').addEventListener('click', function() {
     obsSidebar.classList.toggle('collapsed');
   });
-  obsSearchInput.addEventListener('input', renderObsidianSidebar);
+  obsSearchInput.addEventListener('input', function() {
+    obsSearchHitIndex = 0;
+    renderObsidianSidebar();
+  });
+  obsSearchInput.addEventListener('compositionend', function() {
+    obsSearchHitIndex = 0;
+    renderObsidianSidebar();
+  });
+  obsSearchInput.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      var firstItem = obsNoteList.querySelector('.obs-note-item');
+      if (firstItem) firstItem.click();
+    }
+  });
+  if (obsSearchClearBtn) {
+    obsSearchClearBtn.addEventListener('click', function() {
+      obsSearchInput.value = '';
+      obsSearchHitIndex = 0;
+      renderObsidianSidebar();
+      obsSearchInput.focus();
+    });
+  }
   obsModal.querySelectorAll('.obs-tab').forEach(function(btn) {
     btn.addEventListener('click', function() {
       setObsidianTab(btn.getAttribute('data-obs-tab'));
