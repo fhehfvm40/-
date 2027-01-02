@@ -1652,9 +1652,27 @@
     font-weight: 800;
   }
   .obs-search-hit {
-    background: rgba(250, 204, 21, 0.16) !important;
-    box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.55) !important;
+    box-shadow: 0 0 0 1.5px rgba(167, 139, 250, 0.75) !important;
     border-radius: 6px;
+  }
+  .obs-hit-preview {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: #cbd5e1;
+    background: rgba(30, 27, 75, 0.55);
+    border-left: 3px solid #facc15;
+    padding: 4px 10px;
+    margin: 3px 0 6px 6px;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .obs-word-highlight {
+    background: #facc15;
+    color: #1e1b4b;
+    border-radius: 4px;
+    padding: 0 4px;
+    font-weight: 900;
   }
   .obs-preview h1 {
     font-size: 24px;
@@ -6052,6 +6070,44 @@
     return prefix + before + '<span class="obs-search-mark">' + match + '</span>' + after + suffix;
   }
 
+  function highlightAllObsWords(text, qRaw) {
+    var src = String(text || '');
+    if (!qRaw) return escapeHtml(src);
+    var lower = src.toLowerCase();
+    var qLower = qRaw.toLowerCase();
+    var out = '';
+    var pos = 0;
+    while (true) {
+      var idx = lower.indexOf(qLower, pos);
+      if (idx === -1) {
+        out += escapeHtml(src.slice(pos));
+        break;
+      }
+      out += escapeHtml(src.slice(pos, idx));
+      out += '<span class="obs-word-highlight">' + escapeHtml(src.slice(idx, idx + qRaw.length)) + '</span>';
+      pos = idx + qRaw.length;
+    }
+    return out;
+  }
+
+  function renderObsSearchWordHighlights(qRaw) {
+    obsPreviewPane.querySelectorAll('.obs-hit-preview').forEach(function(el) {
+      el.remove();
+    });
+    if (!qRaw || obsCurrentTab !== 'preview') return;
+    var qLower = qRaw.toLowerCase();
+
+    obsPreviewPane.querySelectorAll('[data-live-title], [data-live-memo]').forEach(function(el) {
+      var val = String(el.value || '');
+      if (val.toLowerCase().indexOf(qLower) === -1) return;
+      var preview = document.createElement('div');
+      preview.className = 'obs-hit-preview';
+      preview.innerHTML = highlightAllObsWords(val, qRaw);
+      var anchor = el.closest('.obs-node-row') || el;
+      anchor.insertAdjacentElement('afterend', preview);
+    });
+  }
+
   function focusObsSearchHit(nodeId, kind) {
     if (!nodeId) return;
     obsPreviewPane.querySelectorAll('.obs-search-hit').forEach(function(el) {
@@ -6073,6 +6129,7 @@
 
   function updateObsInNoteBar(qRaw, hits) {
     obsCurrentActiveHits = hits || [];
+    renderObsSearchWordHighlights(qRaw);
     if (!qRaw || !obsCurrentActiveHits.length || obsCurrentTab !== 'preview') {
       if (obsInNoteBar) obsInNoteBar.style.display = 'none';
       return;
