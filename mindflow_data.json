@@ -2506,7 +2506,12 @@
           ],
           "collapsed": false,
           "x": 740,
-          "y": 204
+          "y": 204,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          }
         },
         "n_zuitdo0": {
           "id": "n_zuitdo0",
@@ -2523,7 +2528,12 @@
           "children": [],
           "collapsed": false,
           "x": 925,
-          "y": 204
+          "y": 204,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          }
         },
         "n_h8taabm": {
           "id": "n_h8taabm",
@@ -3329,5 +3339,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899792029
+  "updatedAt": 1798899809052
 }
