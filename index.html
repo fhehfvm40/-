@@ -1490,12 +1490,14 @@
   .obs-note-list {
     flex: 1;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     padding: 8px;
     display: flex;
     flex-direction: column;
     gap: 4px;
   }
   .obs-note-item {
+    flex-shrink: 0;
     text-align: left;
     width: 100%;
     border: 1px solid transparent;
@@ -2166,7 +2168,7 @@
       <aside class="obs-sidebar" id="obs-sidebar">
         <div class="obs-sidebar-head">
           <div style="display:flex; gap:4px; align-items:center;">
-            <input type="search" class="obs-search" id="obs-search-input" placeholder="노트 제목·단어 검색..." style="flex:1;" />
+            <input type="text" inputmode="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" class="obs-search" id="obs-search-input" placeholder="노트 제목·단어 검색..." style="flex:1;" />
             <button type="button" class="obs-btn" id="obs-search-clear" title="검색 지우기" style="display:none; padding:6px 8px;">✕</button>
           </div>
           <button type="button" class="obs-btn primary" id="obs-new-note">+ 새 노트 만들기</button>
@@ -6060,12 +6062,15 @@
             focusObsSearchHit(hit.nodeId, hit.kind);
           }, 30);
         }
-        if (window.innerWidth <= 720) obsSidebar.classList.add('collapsed');
+        if (window.innerWidth <= 720) {
+          obsSearchInput.blur();
+          obsSidebar.classList.add('collapsed');
+        }
       });
       obsNoteList.appendChild(btn);
     });
 
-    if (q && activeHits.length && obsCurrentTab === 'preview') {
+    if (q && activeHits.length && obsCurrentTab === 'preview' && window.innerWidth > 720) {
       focusObsSearchHit(activeHits[0].nodeId, activeHits[0].kind);
     }
 
