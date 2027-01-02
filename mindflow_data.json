@@ -2509,7 +2509,12 @@
           ],
           "collapsed": false,
           "x": -17,
-          "y": 35
+          "y": 35,
+          "memoOpen": true,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          }
         },
         "n_zuitdo0": {
           "id": "n_zuitdo0",
@@ -3332,5 +3337,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899723286
+  "updatedAt": 1798899736379
 }
