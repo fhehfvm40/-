@@ -2103,6 +2103,19 @@
         </div>
       </section>
     </div>
+    <div id="obs-link-picker" style="display:none; position:fixed; inset:0; z-index:350; background:rgba(0,0,0,0.6); align-items:center; justify-content:center; padding:16px;">
+      <div style="width:100%; max-width:380px; background:#1e1e2a; border:1px solid #4c1d95; border-radius:14px; padding:16px; color:#f1f5f9; box-shadow:0 20px 50px rgba(0,0,0,0.5);">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+          <strong style="font-size:14px; color:#c4b5fd;" id="obs-picker-title">🔗 연결할 노트 선택</strong>
+          <button type="button" class="obs-btn" id="obs-picker-close">✕</button>
+        </div>
+        <div style="display:flex; gap:6px; margin-bottom:10px;">
+          <input type="text" id="obs-picker-input" class="obs-search" placeholder="노트 이름 입력 또는 아래에서 선택..." style="flex:1;" />
+          <button type="button" class="obs-btn primary" id="obs-picker-confirm">넣기</button>
+        </div>
+        <div id="obs-picker-list" style="max-height:220px; overflow-y:auto; display:flex; flex-direction:column; gap:4px;"></div>
+      </div>
+    </div>
   </div>
 
 <script>
@@ -5991,6 +6004,9 @@
   }
 
   function setObsidianTab(tab) {
+    if (obsCurrentTab === 'edit' && tab !== 'edit') {
+      applyObsidianEditorToMap(true);
+    }
     obsCurrentTab = tab;
     obsModal.querySelectorAll('.obs-tab').forEach(function(b) {
       b.classList.toggle('active', b.getAttribute('data-obs-tab') === tab);
@@ -6024,11 +6040,12 @@
       obsSidebar.classList.remove('collapsed');
     }
     obsModal.classList.add('open');
+    obsCurrentTab = 'preview';
     setObsidianTab('preview');
     renderObsidianSidebar();
   }
 
-  function applyObsidianEditorToMap() {
+  function applyObsidianEditorToMap(silent) {
     var active = getActiveMap();
     var parsed = parseObsidianMarkdown(obsTextarea.value, active.title);
     active.title = parsed.title;
@@ -6038,13 +6055,75 @@
     saveStore();
     render();
     fitToScreen();
-    refreshObsidianWorkspace();
-    alert('마크다운 내용이 현재 마인드맵에 반영되었습니다!');
+    obsActiveTitle.textContent = '💎 ' + (active.title || '옵시디언 노트');
+    renderObsidianSidebar();
+    if (!silent) {
+      renderObsidianPreview();
+      alert('마크다운 내용이 현재 마인드맵에 반영되었습니다!');
+    }
   }
+
+  var obsPicker = document.getElementById('obs-link-picker');
+  var obsPickerInput = document.getElementById('obs-picker-input');
+  var obsPickerList = document.getElementById('obs-picker-list');
+  var obsPickerTitle = document.getElementById('obs-picker-title');
+  var obsPickerMode = 'link'; // 'link' or 'newnote'
+
+  function openObsPicker(mode) {
+    obsPickerMode = mode || 'link';
+    obsPickerTitle.textContent = obsPickerMode === 'newnote' ? '📄 새 노트 만들기' : '🔗 연결할 노트 선택';
+    obsPickerInput.value = '';
+    obsPickerList.innerHTML = '';
+    if (obsPickerMode === 'link') {
+      store.maps.forEach(function(m) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'obs-note-item';
+        btn.textContent = '📄 ' + (m.title || '제목 없음');
+        btn.addEventListener('click', function() {
+          insertObsText('[[' + (m.title || '제목 없음') + ']]');
+          obsPicker.style.display = 'none';
+        });
+        obsPickerList.appendChild(btn);
+      });
+    }
+    obsPicker.style.display = 'flex';
+    setTimeout(function() { obsPickerInput.focus(); }, 30);
+  }
+
+  function insertObsText(snippet) {
+    var start = obsTextarea.selectionStart || 0;
+    var end = obsTextarea.selectionEnd || 0;
+    var val = obsTextarea.value;
+    obsTextarea.value = val.slice(0, start) + snippet + val.slice(end);
+    obsTextarea.focus();
+    obsTextarea.selectionStart = obsTextarea.selectionEnd = start + snippet.length;
+  }
+
+  document.getElementById('obs-picker-close').addEventListener('click', function() {
+    obsPicker.style.display = 'none';
+  });
+  document.getElementById('obs-picker-confirm').addEventListener('click', function() {
+    var name = (obsPickerInput.value || '').trim();
+    if (!name) return;
+    obsPicker.style.display = 'none';
+    if (obsPickerMode === 'newnote') {
+      openOrCreateWikilinkNote(name);
+    } else {
+      insertObsText('[[' + name + ']]');
+    }
+  });
+  obsPickerInput.addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      document.getElementById('obs-picker-confirm').click();
+    }
+  });
 
   document.getElementById('btn-obsidian-mode').addEventListener('click', openObsidianModal);
   document.getElementById('btn-open-obsidian').addEventListener('click', openObsidianModal);
   document.getElementById('obs-close-modal').addEventListener('click', function() {
+    if (obsCurrentTab === 'edit') applyObsidianEditorToMap(true);
     obsModal.classList.remove('open');
   });
   document.getElementById('obs-toggle-sidebar').addEventListener('click', function() {
@@ -6056,37 +6135,24 @@
       setObsidianTab(btn.getAttribute('data-obs-tab'));
     });
   });
-  document.getElementById('obs-apply-edit').addEventListener('click', applyObsidianEditorToMap);
+  document.getElementById('obs-apply-edit').addEventListener('click', function() {
+    applyObsidianEditorToMap(false);
+  });
   document.getElementById('obs-download-md').addEventListener('click', function() {
+    if (obsCurrentTab === 'edit') applyObsidianEditorToMap(true);
     document.getElementById('btn-export-md').click();
   });
   document.getElementById('obs-new-note').addEventListener('click', function() {
-    var title = prompt('새 노트 제목을 입력하세요:', '새 옵시디언 노트');
-    if (!title || !title.trim()) return;
-    openOrCreateWikilinkNote(title.trim());
+    openObsPicker('newnote');
   });
   obsModal.querySelectorAll('[data-obs-ins]').forEach(function(btn) {
     btn.addEventListener('click', function() {
       var snippet = btn.getAttribute('data-obs-ins').replace(/\\n/g, '\n');
-      var start = obsTextarea.selectionStart || 0;
-      var end = obsTextarea.selectionEnd || 0;
-      var val = obsTextarea.value;
-      obsTextarea.value = val.slice(0, start) + snippet + val.slice(end);
-      obsTextarea.focus();
-      obsTextarea.selectionStart = obsTextarea.selectionEnd = start + snippet.length;
+      insertObsText(snippet);
     });
   });
   document.getElementById('obs-insert-link').addEventListener('click', function() {
-    var names = store.maps.map(function(m) { return m.title; }).filter(Boolean).join(', ');
-    var target = prompt('연결할 노트 이름을 입력하세요:\n(기존 노트: ' + names + ')', '');
-    if (!target || !target.trim()) return;
-    var snippet = '[[' + target.trim() + ']]';
-    var start = obsTextarea.selectionStart || 0;
-    var end = obsTextarea.selectionEnd || 0;
-    var val = obsTextarea.value;
-    obsTextarea.value = val.slice(0, start) + snippet + val.slice(end);
-    obsTextarea.focus();
-    obsTextarea.selectionStart = obsTextarea.selectionEnd = start + snippet.length;
+    openObsPicker('link');
   });
 
   loadStore();
