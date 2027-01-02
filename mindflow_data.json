@@ -3397,13 +3397,13 @@
     },
     {
       "id": "m_1798898231460",
-      "title": "새 마인드맵 7",
+      "title": "새 마인드맵 7[[주일말씀 12/13 (전신갑주)]]",
       "layout": "radial",
-      "rootId": "n_xgjd45l",
+      "rootId": "n_i10rp7w",
       "nodes": {
-        "n_xgjd45l": {
-          "id": "n_xgjd45l",
-          "text": "새 마인드맵 7",
+        "n_i10rp7w": {
+          "id": "n_i10rp7w",
+          "text": "새 마인드맵 7[[주일말씀 12/13 (전신갑주)]]",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "memoHtml": "",
           "color": "#2563eb",
@@ -3414,16 +3414,16 @@
           "oppose": false,
           "photo": null,
           "children": [
-            "n_nj07kb0",
-            "n_t8h1fvj",
-            "n_aumwp5u"
+            "n_irp3pcw",
+            "n_1hb5o5z",
+            "n_k10s7ez"
           ],
           "collapsed": false,
           "x": 0,
           "y": 0
         },
-        "n_nj07kb0": {
-          "id": "n_nj07kb0",
+        "n_irp3pcw": {
+          "id": "n_irp3pcw",
           "text": "핵심 아이디어 1",
           "memo": "",
           "memoHtml": "",
@@ -3439,8 +3439,8 @@
           "x": 185,
           "y": -34
         },
-        "n_t8h1fvj": {
-          "id": "n_t8h1fvj",
+        "n_1hb5o5z": {
+          "id": "n_1hb5o5z",
           "text": "실행 계획",
           "memo": "",
           "memoHtml": "",
@@ -3456,8 +3456,8 @@
           "x": -185,
           "y": 0
         },
-        "n_aumwp5u": {
-          "id": "n_aumwp5u",
+        "n_k10s7ez": {
+          "id": "n_k10s7ez",
           "text": "참고 자료[[소방]]",
           "memo": "",
           "memoHtml": "",
@@ -3496,5 +3496,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899202959
+  "updatedAt": 1798899241082
 }
