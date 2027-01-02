@@ -2413,7 +2413,12 @@
           "children": [],
           "collapsed": false,
           "x": 185,
-          "y": 136
+          "y": 136,
+          "memoOpen": false,
+          "memoOffset": {
+            "dx": 115,
+            "dy": -32
+          }
         },
         "n_5pt0rlj": {
           "id": "n_5pt0rlj",
@@ -3339,5 +3344,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899809052
+  "updatedAt": 1798899825753
 }
