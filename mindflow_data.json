@@ -3284,8 +3284,11 @@
             "n_sala8o2"
           ],
           "collapsed": false,
-          "x": 0,
-          "y": 0
+          "x": 51,
+          "y": -53,
+          "customW": 158,
+          "customH": 34,
+          "customFontSize": 12
         },
         "n_iaggwc3": {
           "id": "n_iaggwc3",
@@ -3301,8 +3304,8 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": 0,
-          "y": 0
+          "x": 51,
+          "y": -53
         },
         "n_sala8o2": {
           "id": "n_sala8o2",
@@ -3318,8 +3321,8 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": 0,
-          "y": 0
+          "x": 51,
+          "y": -53
         }
       },
       "folderId": "f_1796527131364_2c1"
@@ -3344,5 +3347,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899856883
+  "updatedAt": 1798899868974
 }
