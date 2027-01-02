@@ -6256,12 +6256,6 @@
     });
 
     updateObsInNoteBar(qRaw);
-    if (q && obsAllSearchHits.length && obsCurrentTab === 'preview' && window.innerWidth > 720) {
-      var curHit = obsAllSearchHits[obsSearchHitIndex] || obsAllSearchHits[0];
-      if (curHit && curHit.mapId === store.activeMapId) {
-        focusObsSearchHit(curHit.nodeId, curHit.kind);
-      }
-    }
 
     if (q && !totalMatched) {
       var empty = document.createElement('div');
@@ -6811,19 +6805,31 @@
   document.getElementById('obs-toggle-sidebar').addEventListener('click', function() {
     obsSidebar.classList.toggle('collapsed');
   });
+  var obsSearchTimer = null;
   obsSearchInput.addEventListener('input', function() {
     obsSearchHitIndex = 0;
-    renderObsidianSidebar();
+    clearTimeout(obsSearchTimer);
+    obsSearchTimer = setTimeout(renderObsidianSidebar, 80);
   });
   obsSearchInput.addEventListener('compositionend', function() {
     obsSearchHitIndex = 0;
+    clearTimeout(obsSearchTimer);
     renderObsidianSidebar();
   });
   obsSearchInput.addEventListener('keydown', function(e) {
     if (e.key === 'Enter') {
       e.preventDefault();
-      var firstItem = obsNoteList.querySelector('.obs-note-item');
-      if (firstItem) firstItem.click();
+      clearTimeout(obsSearchTimer);
+      renderObsidianSidebar();
+      if (obsAllSearchHits.length) {
+        jumpToObsGlobalHit(0);
+      }
+    } else if (e.key === 'Escape') {
+      e.preventDefault();
+      clearTimeout(obsSearchTimer);
+      obsSearchInput.value = '';
+      obsSearchHitIndex = 0;
+      renderObsidianSidebar();
     }
   });
   if (obsSearchClearBtn) {
