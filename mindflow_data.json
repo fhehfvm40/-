@@ -3281,7 +3281,9 @@
           "photo": null,
           "children": [
             "n_c4l5dfu",
-            "n_sh1m403"
+            "n_sh1m403",
+            "n_gfxzhza",
+            "n_g9ssasx"
           ],
           "collapsed": false,
           "x": 0,
@@ -3302,7 +3304,7 @@
           "children": [],
           "collapsed": false,
           "x": 185,
-          "y": 0
+          "y": -34
         },
         "n_sh1m403": {
           "id": "n_sh1m403",
@@ -3319,7 +3321,41 @@
           "children": [],
           "collapsed": false,
           "x": -185,
-          "y": 0
+          "y": -34
+        },
+        "n_gfxzhza": {
+          "id": "n_gfxzhza",
+          "text": "새 항목",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#65a30d",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 185,
+          "y": 34
+        },
+        "n_g9ssasx": {
+          "id": "n_g9ssasx",
+          "text": "새 항목",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#eab308",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": -185,
+          "y": 34
         }
       },
       "folderId": "f_1796527131364_2c1"
@@ -3344,5 +3380,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899959738
+  "updatedAt": 1798899975636
 }
