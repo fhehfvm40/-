@@ -386,6 +386,22 @@
   .mm-node-text {
     pointer-events: none;
   }
+  .canvas-wikilink {
+    pointer-events: auto;
+    display: inline-block;
+    color: #5b21b6;
+    background: rgba(139, 92, 246, 0.16);
+    border: 1px solid rgba(139, 92, 246, 0.45);
+    border-radius: 6px;
+    padding: 0 5px;
+    margin: 0 1px;
+    font-weight: 800;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .canvas-wikilink:hover {
+    background: rgba(139, 92, 246, 0.3);
+  }
 
   .oppose-badge {
     position: absolute;
@@ -1826,6 +1842,7 @@
       <div style="display:flex; align-items:center; justify-content:space-between; margin-top:10px; margin-bottom:6px;">
         <label class="field-label" for="input-node-memo" style="margin:0;">상세 메모 (말풍선 표시)</label>
         <div style="display:flex; gap:4px;">
+          <button type="button" class="memo-mini-btn" id="btn-edit-wikilink" style="color:#6d28d9; border-color:#c4b5fd; background:#f5f3ff;">🔗 노트 연결</button>
           <button type="button" class="memo-mini-btn" id="btn-edit-bible" style="color:var(--primary); border-color:var(--primary); background:var(--primary-light);">📖 성경 넣기</button>
           <button type="button" class="memo-mini-btn" id="btn-clear-memo" style="color:var(--danger); border-color:#fecaca;">메모 삭제</button>
         </div>
@@ -2103,18 +2120,18 @@
         </div>
       </section>
     </div>
-    <div id="obs-link-picker" style="display:none; position:fixed; inset:0; z-index:350; background:rgba(0,0,0,0.6); align-items:center; justify-content:center; padding:16px;">
-      <div style="width:100%; max-width:380px; background:#1e1e2a; border:1px solid #4c1d95; border-radius:14px; padding:16px; color:#f1f5f9; box-shadow:0 20px 50px rgba(0,0,0,0.5);">
-        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
-          <strong style="font-size:14px; color:#c4b5fd;" id="obs-picker-title">🔗 연결할 노트 선택</strong>
-          <button type="button" class="obs-btn" id="obs-picker-close">✕</button>
-        </div>
-        <div style="display:flex; gap:6px; margin-bottom:10px;">
-          <input type="text" id="obs-picker-input" class="obs-search" placeholder="노트 이름 입력 또는 아래에서 선택..." style="flex:1;" />
-          <button type="button" class="obs-btn primary" id="obs-picker-confirm">넣기</button>
-        </div>
-        <div id="obs-picker-list" style="max-height:220px; overflow-y:auto; display:flex; flex-direction:column; gap:4px;"></div>
+  </div>
+  <div id="obs-link-picker" style="display:none; position:fixed; inset:0; z-index:350; background:rgba(0,0,0,0.6); align-items:center; justify-content:center; padding:16px;">
+    <div style="width:100%; max-width:380px; background:#1e1e2a; border:1px solid #4c1d95; border-radius:14px; padding:16px; color:#f1f5f9; box-shadow:0 20px 50px rgba(0,0,0,0.5);">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+        <strong style="font-size:14px; color:#c4b5fd;" id="obs-picker-title">🔗 연결할 노트 선택</strong>
+        <button type="button" class="obs-btn" id="obs-picker-close">✕</button>
       </div>
+      <div style="display:flex; gap:6px; margin-bottom:10px;">
+        <input type="text" id="obs-picker-input" class="obs-search" placeholder="노트 이름 입력 또는 아래에서 선택..." style="flex:1;" />
+        <button type="button" class="obs-btn primary" id="obs-picker-confirm">넣기</button>
+      </div>
+      <div id="obs-picker-list" style="max-height:220px; overflow-y:auto; display:flex; flex-direction:column; gap:4px;"></div>
     </div>
   </div>
 
@@ -2644,7 +2661,12 @@
 
       var textSpan = document.createElement('div');
       textSpan.className = 'mm-node-text';
-      textSpan.textContent = node.text;
+      if (/\[\[[^\]]+\]\]/.test(node.text || '')) {
+        textSpan.innerHTML = linkifyCanvasWikilinks(escapeHtml(node.text));
+        attachCanvasWikilinkHandlers(textSpan);
+      } else {
+        textSpan.textContent = node.text;
+      }
       el.appendChild(textSpan);
 
       var resizeHandle = document.createElement('div');
@@ -2833,10 +2855,11 @@
     if ((node.memo && node.memo.trim()) || node.memoHtml) {
       var p = document.createElement('div');
       if (node.memoHtml) {
-        p.innerHTML = sanitizeMemoHtml(node.memoHtml);
+        p.innerHTML = linkifyCanvasWikilinks(sanitizeMemoHtml(node.memoHtml));
       } else {
-        p.textContent = node.memo;
+        p.innerHTML = linkifyCanvasWikilinks(escapeHtml(node.memo).replace(/\n/g, '<br>'));
       }
+      attachCanvasWikilinkHandlers(p);
       body.appendChild(p);
     }
     bubble.appendChild(body);
@@ -4003,6 +4026,9 @@
   document.getElementById('btn-edit-bible').addEventListener('click', function() {
     bibleSheet.style.zIndex = '75';
     openBibleSheet();
+  });
+  document.getElementById('btn-edit-wikilink').addEventListener('click', function() {
+    openObsPicker('memo');
   });
 
   var layoutSheet = document.getElementById('layout-sheet');
@@ -5782,7 +5808,27 @@
     return links;
   }
 
-  function openOrCreateWikilinkNote(targetTitle) {
+  function linkifyCanvasWikilinks(html) {
+    return String(html || '').replace(/\[\[([^\]]+)\]\]/g, function(_, target) {
+      var clean = target.replace(/<[^>]*>/g, '').trim();
+      return '<span class="canvas-wikilink" data-wikilink="' + escapeHtml(clean) + '">🔗 ' + escapeHtml(clean) + '</span>';
+    });
+  }
+
+  function attachCanvasWikilinkHandlers(containerEl) {
+    containerEl.querySelectorAll('.canvas-wikilink').forEach(function(linkEl) {
+      linkEl.addEventListener('pointerdown', function(e) {
+        e.stopPropagation();
+      });
+      linkEl.addEventListener('click', function(e) {
+        e.stopPropagation();
+        e.preventDefault();
+        openOrCreateWikilinkNote(linkEl.getAttribute('data-wikilink'), true);
+      });
+    });
+  }
+
+  function openOrCreateWikilinkNote(targetTitle, fromCanvas) {
     var clean = String(targetTitle || '').trim();
     if (!clean) return;
     var found = store.maps.find(function(m) {
@@ -5823,7 +5869,11 @@
     selectedNodeId = found.rootId;
     saveStore();
     render();
-    refreshObsidianWorkspace();
+    if (fromCanvas || !obsModal.classList.contains('open')) {
+      setTimeout(fitToScreen, 40);
+    } else {
+      refreshObsidianWorkspace();
+    }
   }
 
   function renderObsidianSidebar() {
@@ -6074,14 +6124,19 @@
     obsPickerTitle.textContent = obsPickerMode === 'newnote' ? '📄 새 노트 만들기' : '🔗 연결할 노트 선택';
     obsPickerInput.value = '';
     obsPickerList.innerHTML = '';
-    if (obsPickerMode === 'link') {
+    if (obsPickerMode === 'link' || obsPickerMode === 'memo') {
       store.maps.forEach(function(m) {
         var btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'obs-note-item';
         btn.textContent = '📄 ' + (m.title || '제목 없음');
         btn.addEventListener('click', function() {
-          insertObsText('[[' + (m.title || '제목 없음') + ']]');
+          var snippet = '[[' + (m.title || '제목 없음') + ']]';
+          if (obsPickerMode === 'memo') {
+            insertSnippetIntoMemo(snippet);
+          } else {
+            insertObsText(snippet);
+          }
           obsPicker.style.display = 'none';
         });
         obsPickerList.appendChild(btn);
@@ -6089,6 +6144,23 @@
     }
     obsPicker.style.display = 'flex';
     setTimeout(function() { obsPickerInput.focus(); }, 30);
+  }
+
+  function insertSnippetIntoMemo(snippet) {
+    inputNodeMemo.focus();
+    var sel = window.getSelection();
+    if (sel && sel.rangeCount > 0 && inputNodeMemo.contains(sel.anchorNode)) {
+      var range = sel.getRangeAt(0);
+      range.deleteContents();
+      var node = document.createTextNode(snippet);
+      range.insertNode(node);
+      range.setStartAfter(node);
+      range.collapse(true);
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } else {
+      inputNodeMemo.innerHTML += (inputNodeMemo.innerHTML ? '<br>' : '') + escapeHtml(snippet);
+    }
   }
 
   function insertObsText(snippet) {
@@ -6109,6 +6181,8 @@
     obsPicker.style.display = 'none';
     if (obsPickerMode === 'newnote') {
       openOrCreateWikilinkNote(name);
+    } else if (obsPickerMode === 'memo') {
+      insertSnippetIntoMemo('[[' + name + ']]');
     } else {
       insertObsText('[[' + name + ']]');
     }
