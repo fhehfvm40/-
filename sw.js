@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mindflow-pwa-v5';
+const CACHE_NAME = 'mindflow-pwa-v6';
 const PRECACHE_URLS = ['./', './index.html', './bible_ko.json', './manifest.json'];
 
 self.addEventListener('install', (e) => {
@@ -30,7 +30,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   e.respondWith(
-    fetch(e.request).then((res) => {
+    fetch(new Request(e.request, { cache: 'no-store' })).then((res) => {
       const clone = res.clone();
       caches.open(CACHE_NAME).then((c) => c.put(e.request, clone));
       return res;
