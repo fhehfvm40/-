@@ -3455,23 +3455,6 @@
           "collapsed": false,
           "x": -185,
           "y": 0
-        },
-        "n_rx0unxr": {
-          "id": "n_rx0unxr",
-          "text": "참고 자료[[예수를 깊이 생각하라( 동계 2-1)]]",
-          "memo": "",
-          "memoHtml": "",
-          "color": "#65a30d",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "edgeLabel": "",
-          "oppose": false,
-          "photo": null,
-          "children": [],
-          "collapsed": false,
-          "x": 99,
-          "y": 365
         }
       },
       "folderId": "f_1796527131364_2c1"
@@ -3496,5 +3479,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899384239
+  "updatedAt": 1798899430963
 }
