@@ -1536,6 +1536,55 @@
     margin: 0 auto;
     line-height: 1.7;
   }
+  .obs-preview [contenteditable="true"] {
+    outline: none;
+    border-radius: 6px;
+    transition: background 0.15s;
+  }
+  .obs-preview [contenteditable="true"]:focus {
+    background: rgba(139, 92, 246, 0.08);
+    box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.35);
+  }
+  .obs-node-row {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+  .obs-inline-add {
+    opacity: 0.45;
+    border: 1px dashed #475569;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 11px;
+    padding: 1px 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .obs-inline-add:hover {
+    opacity: 1;
+    color: #c4b5fd;
+    border-color: #8b5cf6;
+  }
+  .obs-inline-suggest {
+    position: fixed;
+    z-index: 400;
+    min-width: 200px;
+    max-width: 300px;
+    max-height: 200px;
+    overflow-y: auto;
+    background: #1e1e2a;
+    border: 1px solid #6d28d9;
+    border-radius: 10px;
+    padding: 4px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.55);
+    display: none;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .obs-inline-suggest.open {
+    display: flex;
+  }
   .obs-preview h1 {
     font-size: 24px;
     font-weight: 900;
@@ -2083,11 +2132,12 @@
         <span class="obs-title" id="obs-active-title">옵시디언 노트</span>
       </div>
       <div class="obs-tabs">
-        <button type="button" class="obs-tab active" data-obs-tab="preview">👁️ 읽기</button>
-        <button type="button" class="obs-tab" data-obs-tab="edit">✏️ 편집</button>
+        <button type="button" class="obs-tab active" data-obs-tab="preview">📝 노트 편집</button>
+        <button type="button" class="obs-tab" data-obs-tab="edit">⌨️ 마크다운 원문</button>
         <button type="button" class="obs-tab" data-obs-tab="graph">🕸️ 연결 그래프</button>
       </div>
       <div class="obs-actions">
+        <span id="obs-autosave-badge" style="font-size:11px; color:#a78bfa; font-weight:700; padding:0 4px;">✓ 실시간 저장</span>
         <button type="button" class="obs-btn primary" id="obs-apply-edit" style="display:none;">💾 마인드맵에 반영</button>
         <button type="button" class="obs-btn" id="obs-download-md">📥 .md 저장</button>
         <button type="button" class="obs-btn" id="obs-close-modal">마인드맵으로 ✕</button>
@@ -2120,6 +2170,7 @@
         </div>
       </section>
     </div>
+    <div class="obs-inline-suggest" id="obs-inline-suggest"></div>
   </div>
   <div id="obs-link-picker" style="display:none; position:fixed; inset:0; z-index:350; background:rgba(0,0,0,0.6); align-items:center; justify-content:center; padding:16px;">
     <div style="width:100%; max-width:380px; background:#1e1e2a; border:1px solid #4c1d95; border-radius:14px; padding:16px; color:#f1f5f9; box-shadow:0 20px 50px rgba(0,0,0,0.5);">
@@ -5787,7 +5838,7 @@
     html = html.replace(/\s*\[반대\]/g, '<span class="obs-badge-oppose">반대</span>');
     html = html.replace(/\[\[([^\]]+)\]\]/g, function(_, target) {
       var clean = target.trim();
-      return '<a href="#" class="obs-wikilink" data-wikilink="' + escapeHtml(clean) + '">[[' + escapeHtml(clean) + ']]</a>';
+      return '<a href="#" contenteditable="false" class="obs-wikilink" data-wikilink="' + escapeHtml(clean) + '">[[' + escapeHtml(clean) + ']]</a>';
     });
     return html;
   }
@@ -5899,17 +5950,113 @@
     });
   }
 
+  var obsAutosaveTimer = null;
+  var obsAutosaveBadge = document.getElementById('obs-autosave-badge');
+  var obsInlineSuggest = document.getElementById('obs-inline-suggest');
+  var obsSuggestTargetEl = null;
+
+  function scheduleObsLiveSave() {
+    if (obsAutosaveBadge) obsAutosaveBadge.textContent = '저장 중...';
+    clearTimeout(obsAutosaveTimer);
+    obsAutosaveTimer = setTimeout(function() {
+      saveStore();
+      render();
+      if (obsAutosaveBadge) obsAutosaveBadge.textContent = '✓ 실시간 저장';
+    }, 250);
+  }
+
+  function hideObsInlineSuggest() {
+    obsInlineSuggest.classList.remove('open');
+    obsSuggestTargetEl = null;
+  }
+
+  function showObsInlineSuggest(editableEl, query) {
+    var q = (query || '').trim().toLowerCase();
+    var matches = store.maps.filter(function(m) {
+      return !q || (m.title || '').toLowerCase().indexOf(q) !== -1;
+    });
+    if (!matches.length) {
+      hideObsInlineSuggest();
+      return;
+    }
+    obsSuggestTargetEl = editableEl;
+    obsInlineSuggest.innerHTML = '';
+    matches.slice(0, 8).forEach(function(m) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'obs-note-item';
+      btn.textContent = '🔗 ' + (m.title || '제목 없음');
+      btn.addEventListener('mousedown', function(ev) {
+        ev.preventDefault();
+        completeInlineWikilink(editableEl, m.title || '제목 없음');
+      });
+      obsInlineSuggest.appendChild(btn);
+    });
+    var rect = editableEl.getBoundingClientRect();
+    obsInlineSuggest.style.left = Math.min(rect.left + 12, window.innerWidth - 230) + 'px';
+    obsInlineSuggest.style.top = Math.min(rect.bottom + 4, window.innerHeight - 210) + 'px';
+    obsInlineSuggest.classList.add('open');
+  }
+
+  function completeInlineWikilink(editableEl, targetTitle) {
+    var txt = editableEl.innerText || editableEl.textContent || '';
+    var replaced = txt.replace(/\[\[([^\[\]]*)$/, '[[' + targetTitle + ']]');
+    if (replaced === txt) replaced = txt + ' [[' + targetTitle + ']]';
+    editableEl.textContent = replaced;
+    editableEl.dispatchEvent(new Event('input'));
+    hideObsInlineSuggest();
+  }
+
+  function addObsChildNode(parentId) {
+    var map = getActiveMap();
+    var parent = map.nodes[parentId];
+    if (!parent) return;
+    var nid = uid();
+    map.nodes[nid] = {
+      id: nid,
+      text: '새 항목',
+      memo: '',
+      memoHtml: '',
+      color: COLORS[Object.keys(map.nodes).length % COLORS.length],
+      fillColor: '',
+      shape: 'rounded',
+      size: 'md',
+      edgeLabel: '',
+      oppose: false,
+      photo: null,
+      children: [],
+      collapsed: false,
+      x: 0,
+      y: 0
+    };
+    parent.children = parent.children || [];
+    parent.children.push(nid);
+    saveStore();
+    render();
+    renderObsidianPreview();
+    setTimeout(function() {
+      var el = obsPreviewPane.querySelector('[data-live-title="' + nid + '"]');
+      if (el) {
+        el.focus();
+        var range = document.createRange();
+        range.selectNodeContents(el);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+    }, 20);
+  }
+
   function renderObsidianPreview() {
     var map = getActiveMap();
     var root = map.nodes[map.rootId];
     if (!root) return;
     var html = '';
     var rootTitle = (root.edgeLabel ? '[연결: ' + root.edgeLabel + '] ' : '') + (root.text || map.title) + (root.oppose ? ' [반대]' : '');
-    html += '<h1>' + formatObsInlineHtml(rootTitle) + '</h1>';
+    html += '<div style="font-size:11px;color:#94a3b8;margin-bottom:8px;">💡 제목, 항목, 메모를 클릭하면 바로 수정됩니다. <b>[[</b> 를 입력하면 다른 노트를 연결할 수 있습니다.</div>';
+    html += '<div class="obs-node-row"><h1 contenteditable="true" data-live-title="' + escapeHtml(root.id) + '" style="flex:1;">' + formatObsInlineHtml(rootTitle) + '</h1></div>';
     var rootMemo = getNodeMemoText(root);
-    if (rootMemo) {
-      html += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div>' + formatObsInlineHtml(rootMemo) + '</div>';
-    }
+    html += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><div class="obs-callout-body" contenteditable="true" data-live-memo="' + escapeHtml(root.id) + '" data-placeholder="메모를 입력하세요...">' + (rootMemo ? formatObsInlineHtml(rootMemo) : '') + '</div></div>';
 
     function renderBranch(nodeId, depth) {
       var node = map.nodes[nodeId];
@@ -5920,10 +6067,10 @@
           var ch = map.nodes[cid];
           if (!ch) return;
           var t = (ch.edgeLabel ? '[연결: ' + ch.edgeLabel + '] ' : '') + (ch.text || '') + (ch.oppose ? ' [반대]' : '');
-          out += '<h2>' + formatObsInlineHtml(t) + '</h2>';
+          out += '<div class="obs-node-row" style="margin-top:16px;"><h2 contenteditable="true" data-live-title="' + escapeHtml(cid) + '" style="flex:1;margin:0;">' + formatObsInlineHtml(t) + '</h2><button type="button" class="obs-inline-add" data-add-child="' + escapeHtml(cid) + '">+ 하위</button></div>';
           var m = getNodeMemoText(ch);
           if (m) {
-            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div>' + formatObsInlineHtml(m) + '</div>';
+            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><div class="obs-callout-body" contenteditable="true" data-live-memo="' + escapeHtml(cid) + '">' + formatObsInlineHtml(m) + '</div></div>';
           }
           out += renderBranch(cid, 2);
         });
@@ -5933,10 +6080,10 @@
           var ch = map.nodes[cid];
           if (!ch) return;
           var t = (ch.edgeLabel ? '[연결: ' + ch.edgeLabel + '] ' : '') + (ch.text || '') + (ch.oppose ? ' [반대]' : '');
-          out += '<li>' + formatObsInlineHtml(t);
+          out += '<li><span class="obs-li-text" contenteditable="true" data-live-title="' + escapeHtml(cid) + '">' + formatObsInlineHtml(t) + '</span> <button type="button" class="obs-inline-add" data-add-child="' + escapeHtml(cid) + '">+</button>';
           var m = getNodeMemoText(ch);
           if (m) {
-            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div>' + formatObsInlineHtml(m) + '</div>';
+            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><div class="obs-callout-body" contenteditable="true" data-live-memo="' + escapeHtml(cid) + '">' + formatObsInlineHtml(m) + '</div></div>';
           }
           out += renderBranch(cid, depth + 1);
           out += '</li>';
@@ -5947,6 +6094,7 @@
     }
 
     html += renderBranch(map.rootId, 1);
+    html += '<div style="margin-top:14px;"><button type="button" class="obs-btn" id="obs-add-top-branch">+ 새 가지(소제목) 추가</button></div>';
 
     // 역링크(Backlinks) 계산
     var currentTitleLower = String(map.title || '').trim().toLowerCase();
@@ -5968,9 +6116,77 @@
     html += '</div>';
 
     obsPreviewPane.innerHTML = html;
+
+    var addTopBtn = document.getElementById('obs-add-top-branch');
+    if (addTopBtn) {
+      addTopBtn.addEventListener('click', function() {
+        addObsChildNode(map.rootId);
+      });
+    }
+    obsPreviewPane.querySelectorAll('[data-add-child]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        addObsChildNode(btn.getAttribute('data-add-child'));
+      });
+    });
+
+    obsPreviewPane.querySelectorAll('[data-live-title]').forEach(function(el) {
+      var nid = el.getAttribute('data-live-title');
+      el.addEventListener('input', function() {
+        var n = map.nodes[nid];
+        if (!n) return;
+        var raw = (el.innerText || el.textContent || '').replace(/\r?\n/g, ' ').trim();
+        var mOpen = raw.match(/\[\[([^\[\]]*)$/);
+        if (mOpen) showObsInlineSuggest(el, mOpen[1]);
+        else hideObsInlineSuggest();
+
+        if (/\s*\[반대\]\s*$/.test(raw)) {
+          n.oppose = true;
+          raw = raw.replace(/\s*\[반대\]\s*$/, '').trim();
+        } else {
+          n.oppose = false;
+        }
+        var em = raw.match(/^\[연결:\s*([^\]]+)\]\s*(.*)$/);
+        if (em) {
+          n.edgeLabel = em[1].trim();
+          raw = em[2].trim();
+        }
+        n.text = raw || '새 주제';
+        if (nid === map.rootId) {
+          map.title = n.text;
+          obsActiveTitle.textContent = '💎 ' + map.title;
+        }
+        scheduleObsLiveSave();
+      });
+      el.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          hideObsInlineSuggest();
+          el.blur();
+        } else if (e.key === 'Escape') {
+          hideObsInlineSuggest();
+        }
+      });
+    });
+
+    obsPreviewPane.querySelectorAll('[data-live-memo]').forEach(function(el) {
+      var nid = el.getAttribute('data-live-memo');
+      el.addEventListener('input', function() {
+        var n = map.nodes[nid];
+        if (!n) return;
+        var txt = (el.innerText || '').replace(/\r\n/g, '\n').trim();
+        var mOpen = txt.match(/\[\[([^\[\]]*)$/);
+        if (mOpen) showObsInlineSuggest(el, mOpen[1]);
+        else hideObsInlineSuggest();
+        n.memo = txt;
+        n.memoHtml = '';
+        scheduleObsLiveSave();
+      });
+    });
+
     obsPreviewPane.querySelectorAll('[data-wikilink]').forEach(function(el) {
       el.addEventListener('click', function(ev) {
         ev.preventDefault();
+        ev.stopPropagation();
         openOrCreateWikilinkNote(el.getAttribute('data-wikilink'));
       });
     });
