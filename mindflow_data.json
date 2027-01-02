@@ -3265,10 +3265,10 @@
       "id": "m_1798899316640",
       "title": "새 마인드맵 7",
       "layout": "radial",
-      "rootId": "n_8i4olbc",
+      "rootId": "n_w15mw5c",
       "nodes": {
-        "n_8i4olbc": {
-          "id": "n_8i4olbc",
+        "n_w15mw5c": {
+          "id": "n_w15mw5c",
           "text": "새 마인드맵 7",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "memoHtml": "",
@@ -3280,17 +3280,17 @@
           "oppose": false,
           "photo": null,
           "children": [
-            "n_c4l5dfu",
-            "n_sh1m403",
-            "n_gfxzhza",
-            "n_g9ssasx"
+            "n_zjo5nhf",
+            "n_mrdqcwk",
+            "n_vt1bo9k",
+            "n_xmb0ud5"
           ],
           "collapsed": false,
           "x": 0,
           "y": 0
         },
-        "n_c4l5dfu": {
-          "id": "n_c4l5dfu",
+        "n_zjo5nhf": {
+          "id": "n_zjo5nhf",
           "text": "핵심 아이디어 1",
           "memo": "",
           "memoHtml": "",
@@ -3306,8 +3306,8 @@
           "x": 185,
           "y": -34
         },
-        "n_sh1m403": {
-          "id": "n_sh1m403",
+        "n_mrdqcwk": {
+          "id": "n_mrdqcwk",
           "text": "실행 계획# #",
           "memo": "",
           "memoHtml": "",
@@ -3319,14 +3319,14 @@
           "oppose": false,
           "photo": null,
           "children": [
-            "n_6j28tub"
+            "n_aff08mg"
           ],
           "collapsed": false,
           "x": -185,
           "y": -34
         },
-        "n_gfxzhza": {
-          "id": "n_gfxzhza",
+        "n_aff08mg": {
+          "id": "n_aff08mg",
           "text": "새 항목",
           "memo": "",
           "memoHtml": "",
@@ -3339,12 +3339,12 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": 185,
-          "y": 34
+          "x": -370,
+          "y": -34
         },
-        "n_g9ssasx": {
-          "id": "n_g9ssasx",
-          "text": "ㅎㅎ호ㅗ",
+        "n_vt1bo9k": {
+          "id": "n_vt1bo9k",
+          "text": "새 항목 [반대]> [!note] 메모",
           "memo": "",
           "memoHtml": "",
           "color": "#eab308",
@@ -3356,12 +3356,12 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": -185,
+          "x": 185,
           "y": 34
         },
-        "n_6j28tub": {
-          "id": "n_6j28tub",
-          "text": "새 항목",
+        "n_xmb0ud5": {
+          "id": "n_xmb0ud5",
+          "text": "ㅎㅎ호ㅗ",
           "memo": "",
           "memoHtml": "",
           "color": "#ea580c",
@@ -3373,8 +3373,8 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": -370,
-          "y": -34
+          "x": -185,
+          "y": 34
         }
       },
       "folderId": "f_1796527131364_2c1"
@@ -3399,5 +3399,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899985660
+  "updatedAt": 1798900024608
 }
