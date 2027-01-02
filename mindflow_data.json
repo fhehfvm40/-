@@ -3394,87 +3394,6 @@
         }
       },
       "folderId": "f_1796527131364_2c1"
-    },
-    {
-      "id": "m_1798898231460",
-      "title": "새 마인드맵 7[[주일말씀 12/13 (전신갑주)]]",
-      "layout": "radial",
-      "rootId": "n_i10rp7w",
-      "nodes": {
-        "n_i10rp7w": {
-          "id": "n_i10rp7w",
-          "text": "새 마인드맵 7[[주일말씀 12/13 (전신갑주)]]",
-          "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
-          "memoHtml": "",
-          "color": "#2563eb",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "edgeLabel": "",
-          "oppose": false,
-          "photo": null,
-          "children": [
-            "n_irp3pcw",
-            "n_1hb5o5z",
-            "n_k10s7ez"
-          ],
-          "collapsed": false,
-          "x": 0,
-          "y": 0
-        },
-        "n_irp3pcw": {
-          "id": "n_irp3pcw",
-          "text": "핵심 아이디어 1",
-          "memo": "",
-          "memoHtml": "",
-          "color": "#0891b2",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "edgeLabel": "",
-          "oppose": false,
-          "photo": null,
-          "children": [],
-          "collapsed": false,
-          "x": 185,
-          "y": -34
-        },
-        "n_1hb5o5z": {
-          "id": "n_1hb5o5z",
-          "text": "실행 계획",
-          "memo": "",
-          "memoHtml": "",
-          "color": "#059669",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "edgeLabel": "",
-          "oppose": false,
-          "photo": null,
-          "children": [],
-          "collapsed": false,
-          "x": -185,
-          "y": 0
-        },
-        "n_k10s7ez": {
-          "id": "n_k10s7ez",
-          "text": "참고 자료[[소방]]",
-          "memo": "",
-          "memoHtml": "",
-          "color": "#65a30d",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "edgeLabel": "",
-          "oppose": false,
-          "photo": null,
-          "children": [],
-          "collapsed": false,
-          "x": 185,
-          "y": 34
-        }
-      },
-      "folderId": null
     }
   ],
   "activeMapId": "m_1797125705993",
@@ -3496,5 +3415,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899295846
+  "updatedAt": 1798899306380
 }
