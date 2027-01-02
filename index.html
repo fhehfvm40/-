@@ -2233,6 +2233,14 @@
         <div class="obs-note-list" id="obs-note-list"></div>
       </aside>
       <section class="obs-main">
+        <div id="obs-in-note-bar" style="display:none; align-items:center; justify-content:space-between; gap:8px; padding:8px 14px; background:#241e38; border-bottom:1px solid #4c1d95; font-size:12px;">
+          <span id="obs-in-note-info" style="color:#ddd6fe; font-weight:700; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;"></span>
+          <div style="display:flex; gap:4px; flex-shrink:0;">
+            <button type="button" class="obs-btn" id="obs-hit-prev" style="padding:4px 8px;">◀ 이전</button>
+            <button type="button" class="obs-btn" id="obs-hit-next" style="padding:4px 8px;">다음 ▶</button>
+            <button type="button" class="obs-btn" id="obs-hit-close" style="padding:4px 8px;">✕</button>
+          </div>
+        </div>
         <div class="obs-preview" id="obs-preview-pane"></div>
         <div class="obs-editor-wrap" id="obs-editor-pane">
           <div class="obs-editor-bar">
@@ -6059,6 +6067,42 @@
 
   var obsSearchHitIndex = 0;
   var obsSearchClearBtn = document.getElementById('obs-search-clear');
+  var obsInNoteBar = document.getElementById('obs-in-note-bar');
+  var obsInNoteInfo = document.getElementById('obs-in-note-info');
+  var obsCurrentActiveHits = [];
+
+  function updateObsInNoteBar(qRaw, hits) {
+    obsCurrentActiveHits = hits || [];
+    if (!qRaw || !obsCurrentActiveHits.length || obsCurrentTab !== 'preview') {
+      if (obsInNoteBar) obsInNoteBar.style.display = 'none';
+      return;
+    }
+    if (obsSearchHitIndex >= obsCurrentActiveHits.length) obsSearchHitIndex = 0;
+    if (obsInNoteBar) obsInNoteBar.style.display = 'flex';
+    if (obsInNoteInfo) {
+      obsInNoteInfo.textContent = '🔍 "' + qRaw + '" · ' + (obsSearchHitIndex + 1) + ' / ' + obsCurrentActiveHits.length;
+    }
+  }
+
+  document.getElementById('obs-hit-prev').addEventListener('click', function() {
+    if (!obsCurrentActiveHits.length) return;
+    obsSearchHitIndex = (obsSearchHitIndex - 1 + obsCurrentActiveHits.length) % obsCurrentActiveHits.length;
+    var hit = obsCurrentActiveHits[obsSearchHitIndex];
+    updateObsInNoteBar((obsSearchInput.value || '').trim(), obsCurrentActiveHits);
+    focusObsSearchHit(hit.nodeId, hit.kind);
+  });
+  document.getElementById('obs-hit-next').addEventListener('click', function() {
+    if (!obsCurrentActiveHits.length) return;
+    obsSearchHitIndex = (obsSearchHitIndex + 1) % obsCurrentActiveHits.length;
+    var hit = obsCurrentActiveHits[obsSearchHitIndex];
+    updateObsInNoteBar((obsSearchInput.value || '').trim(), obsCurrentActiveHits);
+    focusObsSearchHit(hit.nodeId, hit.kind);
+  });
+  document.getElementById('obs-hit-close').addEventListener('click', function() {
+    obsSearchInput.value = '';
+    obsSearchHitIndex = 0;
+    renderObsidianSidebar();
+  });
 
   function renderObsidianSidebar() {
     var qRaw = (obsSearchInput.value || '').trim();
@@ -6097,7 +6141,12 @@
 
       var snippetRow = '';
       if (q && hits.length) {
-        snippetRow = '<div class="obs-search-snippet">' + highlightObsSnippet(hits[0].text, qRaw) + '</div>';
+        hits.slice(0, 3).forEach(function(h) {
+          snippetRow += '<div class="obs-search-snippet">• ' + highlightObsSnippet(h.text, qRaw) + '</div>';
+        });
+        if (hits.length > 3) {
+          snippetRow += '<div class="obs-search-snippet" style="color:#a78bfa;">+ ' + (hits.length - 3) + '개 더 있음</div>';
+        }
       }
       btn.innerHTML = topRow + snippetRow;
 
@@ -6115,9 +6164,12 @@
             obsSearchHitIndex = 0;
           }
           var hit = hits[obsSearchHitIndex];
+          updateObsInNoteBar(qRaw, hits);
           setTimeout(function() {
             focusObsSearchHit(hit.nodeId, hit.kind);
           }, 30);
+        } else {
+          updateObsInNoteBar('', []);
         }
         if (window.innerWidth <= 720) {
           obsSearchInput.blur();
@@ -6127,6 +6179,7 @@
       obsNoteList.appendChild(btn);
     });
 
+    updateObsInNoteBar(qRaw, activeHits);
     if (q && activeHits.length && obsCurrentTab === 'preview' && window.innerWidth > 720) {
       focusObsSearchHit(activeHits[0].nodeId, activeHits[0].kind);
     }
