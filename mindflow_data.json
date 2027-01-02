@@ -3265,10 +3265,10 @@
       "id": "m_1798899316640",
       "title": "새 마인드맵 7",
       "layout": "radial",
-      "rootId": "n_h60y9b0",
+      "rootId": "n_3jpe246",
       "nodes": {
-        "n_h60y9b0": {
-          "id": "n_h60y9b0",
+        "n_3jpe246": {
+          "id": "n_3jpe246",
           "text": "새 마인드맵 7",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "memoHtml": "",
@@ -3280,17 +3280,17 @@
           "oppose": false,
           "photo": null,
           "children": [
-            "n_2f0zuxx",
-            "n_89qhlzb",
-            "n_875nbzc",
-            "n_87d8bw3"
+            "n_qwshfeb",
+            "n_psboytd",
+            "n_79oc5ig",
+            "n_8ywdmbk"
           ],
           "collapsed": false,
           "x": 0,
           "y": 0
         },
-        "n_2f0zuxx": {
-          "id": "n_2f0zuxx",
+        "n_qwshfeb": {
+          "id": "n_qwshfeb",
           "text": "핵심 아이디어 1",
           "memo": "",
           "memoHtml": "",
@@ -3306,8 +3306,8 @@
           "x": 185,
           "y": -34
         },
-        "n_89qhlzb": {
-          "id": "n_89qhlzb",
+        "n_psboytd": {
+          "id": "n_psboytd",
           "text": "실행 계획# #",
           "memo": "",
           "memoHtml": "",
@@ -3319,14 +3319,14 @@
           "oppose": false,
           "photo": null,
           "children": [
-            "n_ejkm1v3"
+            "n_xnqxnlq"
           ],
           "collapsed": false,
           "x": -185,
           "y": -34
         },
-        "n_ejkm1v3": {
-          "id": "n_ejkm1v3",
+        "n_xnqxnlq": {
+          "id": "n_xnqxnlq",
           "text": "새 항목",
           "memo": "",
           "memoHtml": "",
@@ -3342,8 +3342,8 @@
           "x": -370,
           "y": -34
         },
-        "n_875nbzc": {
-          "id": "n_875nbzc",
+        "n_79oc5ig": {
+          "id": "n_79oc5ig",
           "text": "새 항목 [반대]> [!note] 메모",
           "memo": "",
           "memoHtml": "",
@@ -3359,8 +3359,8 @@
           "x": 185,
           "y": 34
         },
-        "n_87d8bw3": {
-          "id": "n_87d8bw3",
+        "n_8ywdmbk": {
+          "id": "n_8ywdmbk",
           "text": "ㅎㅎ호ㅗ",
           "memo": "",
           "memoHtml": "",
@@ -3399,5 +3399,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798900029422
+  "updatedAt": 1798901029242
 }
