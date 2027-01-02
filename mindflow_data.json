@@ -2058,730 +2058,581 @@
       "id": "m_1797730393294",
       "title": "주일말씀12/26 배현기Pa",
       "layout": "free",
-      "rootId": "n_s8qnank",
+      "rootId": "n_7qcg12r",
       "nodes": {
-        "n_s8qnank": {
-          "id": "n_s8qnank",
-          "parentId": null,
+        "n_7qcg12r": {
+          "id": "n_7qcg12r",
           "text": "주일말씀12/26 배현기Pa",
+          "memo": "",
+          "memoHtml": "",
           "color": "#2563eb",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": -82,
-            "dy": 66
-          },
-          "collapsed": false,
-          "children": [
-            "n_e8j0vbw",
-            "n_l2jzhso",
-            "n_fopt8tn",
-            "n_p7fiujz",
-            "n_awi67u2",
-            "n_hh725wa",
-            "n_3yll9am"
-          ],
-          "x": 18,
-          "y": 113,
-          "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": ""
+          "photo": null,
+          "children": [
+            "n_v9prbw3",
+            "n_kzxba6t",
+            "n_90m660u",
+            "n_5pt0rlj",
+            "n_9avfnr4",
+            "n_h8taabm",
+            "n_jeoxgxd"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_e8j0vbw": {
-          "id": "n_e8j0vbw",
-          "parentId": "n_s8qnank",
+        "n_v9prbw3": {
+          "id": "n_v9prbw3",
           "text": "어린양의 수고를 거두자",
-          "color": "#059669",
-          "memo": "세상보면 추수대를 안다\n (무관심하다)",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -261,
-            "dy": -151
-          },
-          "collapsed": false,
-          "children": [
-            "n_qggntcq",
-            "n_vzkew4f",
-            "n_3fdlx3t",
-            "n_qj21r2p"
-          ],
-          "x": 414,
-          "y": 72,
-          "edgeLabel": "",
+          "memo": "세상보면 추수대를 안다\n(무관심하다)",
+          "memoHtml": "",
+          "color": "#0891b2",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": "세상보면 추수대를 안다<br> (무관심하다)",
-          "customW": 209,
-          "customH": 46,
-          "customFontSize": 14
+          "photo": null,
+          "children": [
+            "n_uk0l3jg",
+            "n_ekhhzut",
+            "n_helbhed",
+            "n_ucbvio8"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_qggntcq": {
-          "id": "n_qggntcq",
-          "parentId": "n_e8j0vbw",
+        "n_uk0l3jg": {
+          "id": "n_uk0l3jg",
           "text": "요한복음 4:35",
-          "color": "#059669",
           "memo": "너희가 넉 달이 지나야 추수할 때가 이르겠다 하지 아니하느냐 내가 너희에게 이르노니 눈을 들어 밭을 보라 희어져 추수하게 되었도다",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 64,
-            "dy": -113
-          },
-          "collapsed": false,
-          "children": [
-            "n_n0q14wo"
-          ],
-          "x": 642,
-          "y": 73
-        },
-        "n_fopt8tn": {
-          "id": "n_fopt8tn",
-          "parentId": "n_s8qnank",
-          "text": "이스라엘회복 - 주님문앞",
+          "memoHtml": "",
           "color": "#059669",
-          "memo": "이스라엘독립-무화과",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -153,
-            "dy": 65
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -34,
-          "y": 264,
-          "edgeLabel": "",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": "이스라엘독립-무화과",
-          "customW": 183,
-          "customH": 34,
-          "customFontSize": 12
+          "photo": null,
+          "children": [
+            "n_jz9q1rj"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_n0q14wo": {
-          "id": "n_n0q14wo",
-          "parentId": "n_qggntcq",
+        "n_jz9q1rj": {
+          "id": "n_jz9q1rj",
           "text": "마태복음 13:39",
-          "color": "#059669",
           "memo": "가라지를 심은 원수는 마귀요 추수 때는 세상 끝이요 추수꾼은 천사들이니",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 131,
-            "dy": -39
-          },
-          "collapsed": false,
-          "children": [
-            "n_rr8o7nh"
-          ],
-          "x": 647,
-          "y": 203,
-          "edgeLabel": "추수대"
-        },
-        "n_rr8o7nh": {
-          "id": "n_rr8o7nh",
-          "parentId": "n_n0q14wo",
-          "text": "마태복음 13:25",
-          "color": "#059669",
-          "memo": "사람들이 잘 때에 그 원수가 와서 곡식 가운데 가라지를 덧뿌리고 갔더니\n 성도들 신앙",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": 30
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 652,
-          "y": 313,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": "사람들이 <span style=\"color:rgb(219, 39, 119);\">잘 때</span>에 그 원수가 와서 곡식 가운데 가라지를 덧뿌리고 갔더니<br> 성도들 신앙"
-        },
-        "n_p7fiujz": {
-          "id": "n_p7fiujz",
-          "parentId": "n_s8qnank",
-          "text": "이땅의 예언-성취 모두",
+          "memoHtml": "",
           "color": "#65a30d",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 149,
-          "y": 269,
-          "edgeLabel": "",
-          "fillColor": "#fef9c3",
-          "shape": "rect",
+          "fillColor": "",
+          "shape": "rounded",
           "size": "md",
+          "edgeLabel": "추수대",
           "oppose": false,
-          "memoHtml": "",
-          "customW": 166,
-          "customH": 45,
-          "customFontSize": 14
-        },
-        "n_l2jzhso": {
-          "id": "n_l2jzhso",
-          "parentId": "n_s8qnank",
-          "text": "거두러 보내심",
-          "color": "#eab308",
-          "memo": "",
           "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
           "children": [
-            "n_28w5eu1"
+            "n_kowai3s"
           ],
-          "x": 333,
-          "y": 204,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": ""
-        },
-        "n_28w5eu1": {
-          "id": "n_28w5eu1",
-          "parentId": "n_l2jzhso",
-          "text": "요한복음 4:38",
-          "color": "#eab308",
-          "memo": "내가 너희로 노력지 아니한 것을 거두러 보내었노니 다른 사람들은 노력하였고 너희는 그들의 노력한 것에 참예하였느니라",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -158,
-            "dy": 60
-          },
           "collapsed": false,
-          "children": [],
-          "x": 337,
-          "y": 309,
-          "edgeLabel": "",
+          "x": 0,
+          "y": 0
+        },
+        "n_kowai3s": {
+          "id": "n_kowai3s",
+          "text": "마태복음 13:25",
+          "memo": "사람들이 잘 때에 그 원수가 와서 곡식 가운데 가라지를 덧뿌리고 갔더니\n성도들 신앙",
+          "memoHtml": "",
+          "color": "#eab308",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": "내가 너희로 <span style=\"color:rgb(220, 38, 38);\">노력지 아니한 것</span>을 <span style=\"color:rgb(5, 150, 105);\">거두러 보내</span>었노니 다른 사람들은 노력하였고 너희는 그들의 노력한 것에 참예하였느니라"
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_vzkew4f": {
-          "id": "n_vzkew4f",
-          "parentId": "n_e8j0vbw",
+        "n_ekhhzut": {
+          "id": "n_ekhhzut",
           "text": "개미비유",
-          "color": "#059669",
           "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_qasm247"
-          ],
-          "x": 567,
-          "y": -8,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": ""
-        },
-        "n_qasm247": {
-          "id": "n_qasm247",
-          "parentId": "n_vzkew4f",
-          "text": "잠언 6:8",
-          "color": "#ea580c",
-          "memo": "먹을 것을 여름 동안에 예비하며 추수 때에 양식을 모으느니라",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 80,
-            "dy": -61
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 701,
-          "y": -108,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": "먹을 것을 여름 동안에 예비하며 <span style=\"color:rgb(220, 38, 38);\">추수 때에 양식</span>을 모으느니라"
-        },
-        "n_awi67u2": {
-          "id": "n_awi67u2",
-          "parentId": "n_s8qnank",
-          "text": "영광 중요",
-          "color": "#ea580c",
-          "memo": "주님과 볼것이 없다 (창피하다)",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 69,
-            "dy": -83
-          },
-          "collapsed": false,
-          "children": [
-            "n_2sxo0j9"
-          ],
-          "x": -164,
-          "y": -53,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": "주님과 볼것이 없다 (창피하다)"
-        },
-        "n_2sxo0j9": {
-          "id": "n_2sxo0j9",
-          "parentId": "n_awi67u2",
-          "text": "이땅에서 주님위해산것",
-          "color": "#ea580c",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_6sgwew0"
-          ],
-          "x": -161,
-          "y": -188,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": ""
-        },
-        "n_6sgwew0": {
-          "id": "n_6sgwew0",
-          "parentId": "n_2sxo0j9",
-          "text": "지금하는것 중요",
-          "color": "#ea580c",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_buf1wjo"
-          ],
-          "x": -143,
-          "y": -327,
-          "edgeLabel": "",
-          "fillColor": "#fef9c3",
-          "shape": "pill",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": ""
-        },
-        "n_buf1wjo": {
-          "id": "n_buf1wjo",
-          "parentId": "n_6sgwew0",
-          "text": "레위기 27:3 때가 있다)",
-          "color": "#ea580c",
-          "memo": "너의 정한 값은 이십 세로 육십 세까지는 남자이면 성소의 세겔대로 은 오십 세겔로 하고",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 85,
-            "dy": -147
-          },
-          "collapsed": false,
-          "children": [
-            "n_gvd3j79"
-          ],
-          "x": 17,
-          "y": -334,
-          "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
-          "oppose": false,
-          "memoHtml": "너의 정한 값은 이십 세로 육십 세까지는 남자이면 성소의 세겔대로 은 오십 세겔로 하고",
-          "customW": 143,
-          "customH": 66,
-          "customFontSize": 17
-        },
-        "n_gvd3j79": {
-          "id": "n_gvd3j79",
-          "parentId": "n_buf1wjo",
-          "text": "이사야 38:11",
-          "color": "#ea580c",
-          "memo": "내가 또 말하기를 내가 다시는 여호와를 뵈옵지 못하리니 생존 세계에서 다시는 여호와를 뵈옵지 못하겠고 내가 세상 거민 중에서 한 사람도 다시는 보지 못하리라 하였도다",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 71,
-            "dy": -54
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 210,
-          "y": -234
-        },
-        "n_3fdlx3t": {
-          "id": "n_3fdlx3t",
-          "parentId": "n_e8j0vbw",
-          "text": "억울한 영혼",
-          "color": "#059669",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_9ty4eo0"
-          ],
-          "x": 463,
-          "y": 182,
-          "edgeLabel": "",
-          "fillColor": "#dcfce7",
-          "shape": "circle",
-          "size": "sm",
-          "oppose": false,
           "memoHtml": "",
-          "customW": 69,
-          "customH": 69,
-          "customFontSize": 13
+          "color": "#ea580c",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_6stuhnd"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_9ty4eo0": {
-          "id": "n_9ty4eo0",
-          "parentId": "n_3fdlx3t",
+        "n_6stuhnd": {
+          "id": "n_6stuhnd",
+          "text": "잠언 6:8",
+          "memo": "먹을 것을 여름 동안에 예비하며 추수 때에 양식을 모으느니라",
+          "memoHtml": "",
+          "color": "#dc2626",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_helbhed": {
+          "id": "n_helbhed",
+          "text": "억울한 영혼",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#db2777",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_8plhup3"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_8plhup3": {
+          "id": "n_8plhup3",
           "text": "예레미야 8:20",
-          "color": "#059669",
           "memo": "추수할 때가 지나고 여름이 다하였으나 우리는 구원을 얻지 못한다 하는도다",
+          "memoHtml": "",
+          "color": "#7c3aed",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 51,
-            "dy": 46
-          },
-          "collapsed": false,
           "children": [
-            "n_sgb5pvj"
+            "n_do3z5p7"
           ],
-          "x": 462,
-          "y": 303
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_sgb5pvj": {
-          "id": "n_sgb5pvj",
-          "parentId": "n_9ty4eo0",
+        "n_do3z5p7": {
+          "id": "n_do3z5p7",
           "text": "모라네안사람들",
-          "color": "#059669",
           "memo": "노예가 됨",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -58,
-            "dy": 34
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 480,
-          "y": 405,
-          "edgeLabel": "",
+          "memoHtml": "",
+          "color": "#475569",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": "노예가 됨"
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_qj21r2p": {
-          "id": "n_qj21r2p",
-          "parentId": "n_e8j0vbw",
+        "n_ucbvio8": {
+          "id": "n_ucbvio8",
           "text": "일군부족",
-          "color": "#059669",
           "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_nqj14j4",
-            "n_0boogyc"
-          ],
-          "x": 616,
-          "y": -199,
-          "edgeLabel": "",
-          "fillColor": "#ede9fe",
-          "shape": "rect",
+          "memoHtml": "",
+          "color": "#2563eb",
+          "fillColor": "",
+          "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": ""
+          "photo": null,
+          "children": [
+            "n_54moqhe",
+            "n_dk8yz4c"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_nqj14j4": {
-          "id": "n_nqj14j4",
-          "parentId": "n_qj21r2p",
+        "n_54moqhe": {
+          "id": "n_54moqhe",
           "text": "마태복음 9:37",
-          "color": "#059669",
           "memo": "이에 제자들에게 이르시되 추수할 것은 많되 일꾼은 적으니",
+          "memoHtml": "",
+          "color": "#0891b2",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -286,
-            "dy": -156
-          },
-          "collapsed": false,
           "children": [],
-          "x": 762,
-          "y": -279
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_0boogyc": {
-          "id": "n_0boogyc",
-          "parentId": "n_qj21r2p",
+        "n_dk8yz4c": {
+          "id": "n_dk8yz4c",
           "text": "자기일 관심",
-          "color": "#059669",
           "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_5pyt4wf",
-            "n_dova53y",
-            "n_dgx7b20"
-          ],
-          "x": 883,
-          "y": -228,
-          "edgeLabel": "",
+          "memoHtml": "",
+          "color": "#059669",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": ""
+          "photo": null,
+          "children": [
+            "n_yexis77",
+            "n_9o0h60v",
+            "n_aur3oq6"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_5pyt4wf": {
-          "id": "n_5pyt4wf",
-          "parentId": "n_0boogyc",
+        "n_yexis77": {
+          "id": "n_yexis77",
           "text": "빌립보서 2:21",
-          "color": "#059669",
           "memo": "저희가 다 자기 일을 구하고 그리스도 예수의 일을 구하지 아니하되",
+          "memoHtml": "",
+          "color": "#65a30d",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 58,
-            "dy": -36
-          },
-          "collapsed": false,
           "children": [],
-          "x": 1000,
-          "y": -250
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_dova53y": {
-          "id": "n_dova53y",
-          "parentId": "n_0boogyc",
+        "n_9o0h60v": {
+          "id": "n_9o0h60v",
           "text": "군사",
-          "color": "#059669",
           "memo": "자기생활XX",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 50,
-            "dy": -38
-          },
-          "collapsed": false,
-          "children": [],
-          "x": 880,
-          "y": -374,
+          "memoHtml": "",
+          "color": "#eab308",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
           "edgeLabel": "반대",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
           "oppose": false,
-          "memoHtml": "자기생활XX"
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_dgx7b20": {
-          "id": "n_dgx7b20",
-          "parentId": "n_0boogyc",
+        "n_aur3oq6": {
+          "id": "n_aur3oq6",
           "text": "잠언 10:5",
-          "color": "#059669",
           "memo": "여름에 거두는 자는 지혜로운 아들이나 추수 때에 자는 자는 부끄러움을 끼치는 아들이니라",
+          "memoHtml": "",
+          "color": "#ea580c",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "나는?",
+          "oppose": false,
           "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": 58,
-            "dy": 11
-          },
-          "collapsed": false,
           "children": [],
-          "x": 1056,
-          "y": -115,
-          "edgeLabel": "나는?"
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_hh725wa": {
-          "id": "n_hh725wa",
-          "parentId": "n_s8qnank",
+        "n_kzxba6t": {
+          "id": "n_kzxba6t",
+          "text": "거두러 보내심",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#dc2626",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_gxoa03d"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_gxoa03d": {
+          "id": "n_gxoa03d",
+          "text": "요한복음 4:38",
+          "memo": "내가 너희로 노력지 아니한 것을 거두러 보내었노니 다른 사람들은 노력하였고 너희는 그들의 노력한 것에 참예하였느니라",
+          "memoHtml": "",
+          "color": "#db2777",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_90m660u": {
+          "id": "n_90m660u",
+          "text": "이스라엘회복 - 주님문앞",
+          "memo": "이스라엘독립-무화과",
+          "memoHtml": "",
+          "color": "#7c3aed",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_5pt0rlj": {
+          "id": "n_5pt0rlj",
+          "text": "이땅의 예언-성취 모두",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#475569",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_9avfnr4": {
+          "id": "n_9avfnr4",
+          "text": "영광 중요",
+          "memo": "주님과 볼것이 없다 (창피하다)",
+          "memoHtml": "",
+          "color": "#2563eb",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_xgfqj43"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_xgfqj43": {
+          "id": "n_xgfqj43",
+          "text": "이땅에서 주님위해산것",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#0891b2",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_0ex5kc2"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_0ex5kc2": {
+          "id": "n_0ex5kc2",
+          "text": "지금하는것 중요",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#059669",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_7w5t0xg"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_7w5t0xg": {
+          "id": "n_7w5t0xg",
+          "text": "레위기 27:3 때가 있다)",
+          "memo": "너의 정한 값은 이십 세로 육십 세까지는 남자이면 성소의 세겔대로 은 오십 세겔로 하고",
+          "memoHtml": "",
+          "color": "#65a30d",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_zuitdo0"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_zuitdo0": {
+          "id": "n_zuitdo0",
+          "text": "이사야 38:11",
+          "memo": "내가 또 말하기를 내가 다시는 여호와를 뵈옵지 못하리니 생존 세계에서 다시는 여호와를 뵈옵지 못하겠고 내가 세상 거민 중에서 한 사람도 다시는 보지 못하리라 하였도다",
+          "memoHtml": "",
+          "color": "#eab308",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_h8taabm": {
+          "id": "n_h8taabm",
           "text": "전도",
-          "color": "#dc2626",
           "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_q5mb5sa"
-          ],
-          "x": -246,
-          "y": 18,
-          "edgeLabel": "",
-          "fillColor": "#ea580c",
-          "shape": "circle",
+          "memoHtml": "",
+          "color": "#ea580c",
+          "fillColor": "",
+          "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": ""
+          "photo": null,
+          "children": [
+            "n_eblsxdq"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_q5mb5sa": {
-          "id": "n_q5mb5sa",
-          "parentId": "n_hh725wa",
+        "n_eblsxdq": {
+          "id": "n_eblsxdq",
           "text": "베드로전서 4:7",
-          "color": "#dc2626",
           "memo": "만물의 마지막이 가까웠으니 그러므로 너희는 정신을 차리고 근신하여 기도하라 (사랑 대접 봉사)",
-          "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -121,
-            "dy": -189
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -503,
-          "y": -26,
+          "memoHtml": "",
+          "color": "#dc2626",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
           "edgeLabel": "의미",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
           "oppose": false,
-          "memoHtml": "만물의 마지막이 가까웠으니 그러므로 너희는 정신을 차리고 근신하여 기도하라 (사랑 대접 봉사)"
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         },
-        "n_3yll9am": {
-          "id": "n_3yll9am",
-          "parentId": "n_s8qnank",
+        "n_jeoxgxd": {
+          "id": "n_jeoxgxd",
           "text": "자기 토지",
-          "color": "#db2777",
           "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
-          "children": [
-            "n_ptaairn",
-            "n_pix3lxm"
-          ],
-          "x": -233,
-          "y": 100,
+          "memoHtml": "",
+          "color": "#db2777",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
           "edgeLabel": "",
-          "fillColor": "",
-          "shape": "rounded",
-          "size": "md",
           "oppose": false,
-          "memoHtml": ""
-        },
-        "n_ptaairn": {
-          "id": "n_ptaairn",
-          "parentId": "n_3yll9am",
-          "text": "잠언 28:19",
-          "color": "#db2777",
-          "memo": "자기의 토지를 경작하는 자는 먹을 것이 많으려니와 방탕을 좇는 자는 궁핍함이 많으리라",
           "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -255,
-            "dy": 26
-          },
-          "collapsed": false,
-          "children": [],
-          "x": -467,
-          "y": 88
-        },
-        "n_pix3lxm": {
-          "id": "n_pix3lxm",
-          "parentId": "n_3yll9am",
-          "text": "충성된 사자",
-          "color": "#db2777",
-          "memo": "",
-          "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 115,
-            "dy": -32
-          },
-          "collapsed": false,
           "children": [
-            "n_a4kwzci"
+            "n_eba8q6n",
+            "n_xrsmc93"
           ],
-          "x": -405,
-          "y": 232,
-          "edgeLabel": "결과",
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_eba8q6n": {
+          "id": "n_eba8q6n",
+          "text": "잠언 28:19",
+          "memo": "자기의 토지를 경작하는 자는 먹을 것이 많으려니와 방탕을 좇는 자는 궁핍함이 많으리라",
+          "memoHtml": "",
+          "color": "#7c3aed",
           "fillColor": "",
           "shape": "rounded",
           "size": "md",
+          "edgeLabel": "",
           "oppose": false,
-          "memoHtml": ""
-        },
-        "n_a4kwzci": {
-          "id": "n_a4kwzci",
-          "parentId": "n_pix3lxm",
-          "text": "잠언 25:13",
-          "color": "#db2777",
-          "memo": "충성된 사자는 그를 보낸 이에게 마치 추수하는 날에 얼음 냉수 같아서 능히 그 주인의 마음을 시원케 하느니라",
           "photo": null,
-          "memoOpen": true,
-          "memoOffset": {
-            "dx": -68,
-            "dy": 33
-          },
-          "collapsed": false,
           "children": [],
-          "x": -440,
-          "y": 310
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_xrsmc93": {
+          "id": "n_xrsmc93",
+          "text": "충성된 사자",
+          "memo": "",
+          "memoHtml": "",
+          "color": "#475569",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "결과",
+          "oppose": false,
+          "photo": null,
+          "children": [
+            "n_sxp4b1q"
+          ],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
+        },
+        "n_sxp4b1q": {
+          "id": "n_sxp4b1q",
+          "text": "잠언 25:13",
+          "memo": "충성된 사자는 그를 보낸 이에게 마치 추수하는 날에 얼음 냉수 같아서 능히 그 주인의 마음을 시원케 하느니라",
+          "memoHtml": "",
+          "color": "#2563eb",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
+          "photo": null,
+          "children": [],
+          "collapsed": false,
+          "x": 0,
+          "y": 0
         }
       },
       "folderId": "f_1796527131364_2c1"
@@ -3478,5 +3329,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899682817
+  "updatedAt": 1798899687701
 }
