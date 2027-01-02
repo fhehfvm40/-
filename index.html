@@ -6125,35 +6125,48 @@
   var obsSearchClearBtn = document.getElementById('obs-search-clear');
   var obsInNoteBar = document.getElementById('obs-in-note-bar');
   var obsInNoteInfo = document.getElementById('obs-in-note-info');
-  var obsCurrentActiveHits = [];
+  var obsAllSearchHits = [];
 
-  function updateObsInNoteBar(qRaw, hits) {
-    obsCurrentActiveHits = hits || [];
+  function updateObsInNoteBar(qRaw) {
     renderObsSearchWordHighlights(qRaw);
-    if (!qRaw || !obsCurrentActiveHits.length || obsCurrentTab !== 'preview') {
+    if (!qRaw || !obsAllSearchHits.length || obsCurrentTab !== 'preview') {
       if (obsInNoteBar) obsInNoteBar.style.display = 'none';
       return;
     }
-    if (obsSearchHitIndex >= obsCurrentActiveHits.length) obsSearchHitIndex = 0;
+    if (obsSearchHitIndex >= obsAllSearchHits.length) obsSearchHitIndex = 0;
     if (obsInNoteBar) obsInNoteBar.style.display = 'flex';
     if (obsInNoteInfo) {
-      obsInNoteInfo.textContent = '🔍 "' + qRaw + '" · ' + (obsSearchHitIndex + 1) + ' / ' + obsCurrentActiveHits.length;
+      var cur = obsAllSearchHits[obsSearchHitIndex];
+      obsInNoteInfo.textContent = '🔍 "' + qRaw + '" · ' + (obsSearchHitIndex + 1) + ' / ' + obsAllSearchHits.length + (cur && cur.mapTitle ? (' (' + cur.mapTitle + ')') : '');
     }
   }
 
+  function jumpToObsGlobalHit(index) {
+    if (!obsAllSearchHits.length) return;
+    obsSearchHitIndex = (index + obsAllSearchHits.length) % obsAllSearchHits.length;
+    var hit = obsAllSearchHits[obsSearchHitIndex];
+    var qRaw = (obsSearchInput.value || '').trim();
+    if (hit.mapId !== store.activeMapId) {
+      var found = store.maps.find(function(m) { return m.id === hit.mapId; });
+      if (found) {
+        store.activeMapId = found.id;
+        selectedNodeId = found.rootId;
+        saveStore();
+        render();
+        refreshObsidianWorkspace();
+      }
+    }
+    updateObsInNoteBar(qRaw);
+    setTimeout(function() {
+      focusObsSearchHit(hit.nodeId, hit.kind);
+    }, 30);
+  }
+
   document.getElementById('obs-hit-prev').addEventListener('click', function() {
-    if (!obsCurrentActiveHits.length) return;
-    obsSearchHitIndex = (obsSearchHitIndex - 1 + obsCurrentActiveHits.length) % obsCurrentActiveHits.length;
-    var hit = obsCurrentActiveHits[obsSearchHitIndex];
-    updateObsInNoteBar((obsSearchInput.value || '').trim(), obsCurrentActiveHits);
-    focusObsSearchHit(hit.nodeId, hit.kind);
+    jumpToObsGlobalHit(obsSearchHitIndex - 1);
   });
   document.getElementById('obs-hit-next').addEventListener('click', function() {
-    if (!obsCurrentActiveHits.length) return;
-    obsSearchHitIndex = (obsSearchHitIndex + 1) % obsCurrentActiveHits.length;
-    var hit = obsCurrentActiveHits[obsSearchHitIndex];
-    updateObsInNoteBar((obsSearchInput.value || '').trim(), obsCurrentActiveHits);
-    focusObsSearchHit(hit.nodeId, hit.kind);
+    jumpToObsGlobalHit(obsSearchHitIndex + 1);
   });
   document.getElementById('obs-hit-close').addEventListener('click', function() {
     obsSearchInput.value = '';
@@ -6167,7 +6180,7 @@
     if (obsSearchClearBtn) obsSearchClearBtn.style.display = q ? 'inline-block' : 'none';
     obsNoteList.innerHTML = '';
     var totalMatched = 0;
-    var activeHits = [];
+    obsAllSearchHits = [];
 
     if (!q) {
       obsPreviewPane.querySelectorAll('.obs-search-hit').forEach(function(el) {
@@ -6181,7 +6194,17 @@
       var hits = q ? findObsMatchesInMap(m, q) : [];
       if (q && !titleMatched && !hits.length) return;
       totalMatched++;
-      if (m.id === store.activeMapId) activeHits = hits;
+
+      var firstGlobalIdxForMap = obsAllSearchHits.length;
+      if (q) {
+        if (hits.length) {
+          hits.forEach(function(h) {
+            obsAllSearchHits.push({ mapId: m.id, mapTitle: title, nodeId: h.nodeId, kind: h.kind });
+          });
+        } else if (titleMatched) {
+          obsAllSearchHits.push({ mapId: m.id, mapTitle: title, nodeId: m.rootId, kind: 'title' });
+        }
+      }
 
       var btn = document.createElement('button');
       btn.type = 'button';
@@ -6209,24 +6232,20 @@
 
       btn.addEventListener('click', function() {
         var sameMap = (m.id === store.activeMapId);
-        store.activeMapId = m.id;
-        selectedNodeId = m.rootId;
-        saveStore();
-        render();
-        refreshObsidianWorkspace();
-        if (q && hits.length) {
+        if (q && obsAllSearchHits.length) {
           if (sameMap) {
-            obsSearchHitIndex = (obsSearchHitIndex + 1) % hits.length;
+            jumpToObsGlobalHit(obsSearchHitIndex + 1);
           } else {
-            obsSearchHitIndex = 0;
+            obsSearchHitIndex = firstGlobalIdxForMap;
+            jumpToObsGlobalHit(obsSearchHitIndex);
           }
-          var hit = hits[obsSearchHitIndex];
-          updateObsInNoteBar(qRaw, hits);
-          setTimeout(function() {
-            focusObsSearchHit(hit.nodeId, hit.kind);
-          }, 30);
         } else {
-          updateObsInNoteBar('', []);
+          store.activeMapId = m.id;
+          selectedNodeId = m.rootId;
+          saveStore();
+          render();
+          refreshObsidianWorkspace();
+          updateObsInNoteBar('');
         }
         if (window.innerWidth <= 720) {
           obsSearchInput.blur();
@@ -6236,9 +6255,12 @@
       obsNoteList.appendChild(btn);
     });
 
-    updateObsInNoteBar(qRaw, activeHits);
-    if (q && activeHits.length && obsCurrentTab === 'preview' && window.innerWidth > 720) {
-      focusObsSearchHit(activeHits[0].nodeId, activeHits[0].kind);
+    updateObsInNoteBar(qRaw);
+    if (q && obsAllSearchHits.length && obsCurrentTab === 'preview' && window.innerWidth > 720) {
+      var curHit = obsAllSearchHits[obsSearchHitIndex] || obsAllSearchHits[0];
+      if (curHit && curHit.mapId === store.activeMapId) {
+        focusObsSearchHit(curHit.nodeId, curHit.kind);
+      }
     }
 
     if (q && !totalMatched) {
