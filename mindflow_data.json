@@ -3265,10 +3265,10 @@
       "id": "m_1798899316640",
       "title": "새 마인드맵 7",
       "layout": "radial",
-      "rootId": "n_lw6zjui",
+      "rootId": "n_8i4olbc",
       "nodes": {
-        "n_lw6zjui": {
-          "id": "n_lw6zjui",
+        "n_8i4olbc": {
+          "id": "n_8i4olbc",
           "text": "새 마인드맵 7",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
           "memoHtml": "",
@@ -3280,18 +3280,15 @@
           "oppose": false,
           "photo": null,
           "children": [
-            "n_iaggwc3",
-            "n_sala8o2"
+            "n_c4l5dfu",
+            "n_sh1m403"
           ],
           "collapsed": false,
           "x": 0,
-          "y": 0,
-          "customW": 158,
-          "customH": 34,
-          "customFontSize": 12
+          "y": 0
         },
-        "n_iaggwc3": {
-          "id": "n_iaggwc3",
+        "n_c4l5dfu": {
+          "id": "n_c4l5dfu",
           "text": "핵심 아이디어 1",
           "memo": "",
           "memoHtml": "",
@@ -3307,8 +3304,8 @@
           "x": 185,
           "y": 0
         },
-        "n_sala8o2": {
-          "id": "n_sala8o2",
+        "n_sh1m403": {
+          "id": "n_sh1m403",
           "text": "실행 계획# #",
           "memo": "",
           "memoHtml": "",
@@ -3347,5 +3344,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899892299
+  "updatedAt": 1798899959738
 }
