@@ -1538,14 +1538,61 @@
     margin: 0 auto;
     line-height: 1.7;
   }
-  .obs-preview [contenteditable="true"] {
+  .obs-live-input {
+    width: 100%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: inherit;
+    font: inherit;
     outline: none;
+    padding: 3px 6px;
     border-radius: 6px;
-    transition: background 0.15s;
   }
-  .obs-preview [contenteditable="true"]:focus {
+  .obs-live-input:focus {
+    background: rgba(139, 92, 246, 0.1);
+    border-color: rgba(139, 92, 246, 0.45);
+  }
+  .obs-live-input.h1 {
+    font-size: 22px;
+    font-weight: 900;
+    color: #f8fafc;
+    border-bottom: 1px solid #2e2e42;
+    padding-bottom: 8px;
+    margin-bottom: 6px;
+  }
+  .obs-live-input.h2 {
+    font-size: 17px;
+    font-weight: 800;
+    color: #c4b5fd;
+  }
+  .obs-live-input.li {
+    font-size: 14px;
+    font-weight: 600;
+    color: #e2e8f0;
+  }
+  .obs-live-memo {
+    width: 100%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #cbd5e1;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.6;
+    outline: none;
+    resize: vertical;
+    min-height: 40px;
+    padding: 2px 4px;
+    border-radius: 6px;
+  }
+  .obs-live-memo:focus {
     background: rgba(139, 92, 246, 0.08);
-    box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.35);
+    border-color: rgba(139, 92, 246, 0.35);
+  }
+  .obs-link-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 2px 0 6px 6px;
   }
   .obs-node-row {
     display: flex;
@@ -6131,12 +6178,17 @@
   }
 
   function completeInlineWikilink(editableEl, targetTitle) {
-    var txt = editableEl.innerText || editableEl.textContent || '';
+    var txt = editableEl.value !== undefined ? editableEl.value : (editableEl.innerText || editableEl.textContent || '');
     var replaced = txt.replace(/\[\[([^\[\]]*)$/, '[[' + targetTitle + ']]');
     if (replaced === txt) replaced = txt + ' [[' + targetTitle + ']]';
-    editableEl.textContent = replaced;
+    if (editableEl.value !== undefined) {
+      editableEl.value = replaced;
+    } else {
+      editableEl.textContent = replaced;
+    }
     editableEl.dispatchEvent(new Event('input'));
     hideObsInlineSuggest();
+    editableEl.focus();
   }
 
   function addObsChildNode(parentId) {
@@ -6179,16 +6231,54 @@
     }, 20);
   }
 
+  function deleteObsNode(nodeId) {
+    var map = getActiveMap();
+    if (!nodeId || nodeId === map.rootId) return;
+    Object.keys(map.nodes).forEach(function(k) {
+      var p = map.nodes[k];
+      if (p && Array.isArray(p.children)) {
+        p.children = p.children.filter(function(cid) { return cid !== nodeId; });
+      }
+    });
+    function removeSubtree(id) {
+      var n = map.nodes[id];
+      if (n && Array.isArray(n.children)) {
+        n.children.forEach(removeSubtree);
+      }
+      delete map.nodes[id];
+    }
+    removeSubtree(nodeId);
+    saveStore();
+    render();
+    renderObsidianPreview();
+    renderObsidianSidebar();
+  }
+
+  function renderObsLinkChipsHtml(text) {
+    var re = /\[\[([^\]]+)\]\]/g;
+    var m;
+    var chips = [];
+    while ((m = re.exec(String(text || ''))) !== null) {
+      var clean = m[1].trim();
+      if (clean) {
+        chips.push('<a href="#" class="obs-wikilink" data-wikilink="' + escapeHtml(clean) + '">🔗 ' + escapeHtml(clean) + '</a>');
+      }
+    }
+    return chips.length ? ('<div class="obs-link-chips">' + chips.join('') + '</div>') : '';
+  }
+
   function renderObsidianPreview() {
     var map = getActiveMap();
     var root = map.nodes[map.rootId];
     if (!root) return;
     var html = '';
     var rootTitle = (root.edgeLabel ? '[연결: ' + root.edgeLabel + '] ' : '') + (root.text || map.title) + (root.oppose ? ' [반대]' : '');
-    html += '<div style="font-size:11px;color:#94a3b8;margin-bottom:8px;">💡 제목, 항목, 메모를 클릭하면 바로 수정됩니다. <b>[[</b> 를 입력하면 다른 노트를 연결할 수 있습니다.</div>';
-    html += '<div class="obs-node-row"><h1 contenteditable="true" data-live-title="' + escapeHtml(root.id) + '" style="flex:1;">' + formatObsInlineHtml(rootTitle) + '</h1></div>';
+    html += '<div style="font-size:11px;color:#94a3b8;margin-bottom:8px;">💡 제목, 항목, 메모를 눌러 바로 수정하세요. <b>[[</b> 를 입력하면 다른 노트를 연결할 수 있습니다.</div>';
+    html += '<div class="obs-node-row"><input type="text" class="obs-live-input h1" data-live-title="' + escapeHtml(root.id) + '" value="' + escapeHtml(rootTitle) + '" placeholder="노트 제목을 입력하세요" /></div>';
+    html += renderObsLinkChipsHtml(rootTitle);
+
     var rootMemo = getNodeMemoText(root);
-    html += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><div class="obs-callout-body" contenteditable="true" data-live-memo="' + escapeHtml(root.id) + '" data-placeholder="메모를 입력하세요...">' + (rootMemo ? formatObsInlineHtml(rootMemo) : '') + '</div></div>';
+    html += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><textarea class="obs-live-memo" data-live-memo="' + escapeHtml(root.id) + '" placeholder="메모를 입력하세요...">' + escapeHtml(rootMemo) + '</textarea>' + renderObsLinkChipsHtml(rootMemo) + '</div>';
 
     function renderBranch(nodeId, depth) {
       var node = map.nodes[nodeId];
@@ -6199,10 +6289,11 @@
           var ch = map.nodes[cid];
           if (!ch) return;
           var t = (ch.edgeLabel ? '[연결: ' + ch.edgeLabel + '] ' : '') + (ch.text || '') + (ch.oppose ? ' [반대]' : '');
-          out += '<div class="obs-node-row" style="margin-top:16px;"><h2 contenteditable="true" data-live-title="' + escapeHtml(cid) + '" style="flex:1;margin:0;">' + formatObsInlineHtml(t) + '</h2><button type="button" class="obs-inline-add" data-add-child="' + escapeHtml(cid) + '">+ 하위</button></div>';
+          out += '<div class="obs-node-row" style="margin-top:14px;"><input type="text" class="obs-live-input h2" data-live-title="' + escapeHtml(cid) + '" value="' + escapeHtml(t) + '" placeholder="소제목 입력" /><button type="button" class="obs-inline-add" data-add-child="' + escapeHtml(cid) + '">+ 하위</button><button type="button" class="obs-inline-add" data-del-node="' + escapeHtml(cid) + '" title="항목 삭제" style="color:#fca5a5;">✕</button></div>';
+          out += renderObsLinkChipsHtml(t);
           var m = getNodeMemoText(ch);
           if (m) {
-            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><div class="obs-callout-body" contenteditable="true" data-live-memo="' + escapeHtml(cid) + '">' + formatObsInlineHtml(m) + '</div></div>';
+            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><textarea class="obs-live-memo" data-live-memo="' + escapeHtml(cid) + '" placeholder="메모를 입력하세요...">' + escapeHtml(m) + '</textarea>' + renderObsLinkChipsHtml(m) + '</div>';
           }
           out += renderBranch(cid, 2);
         });
@@ -6212,10 +6303,11 @@
           var ch = map.nodes[cid];
           if (!ch) return;
           var t = (ch.edgeLabel ? '[연결: ' + ch.edgeLabel + '] ' : '') + (ch.text || '') + (ch.oppose ? ' [반대]' : '');
-          out += '<li><span class="obs-li-text" contenteditable="true" data-live-title="' + escapeHtml(cid) + '">' + formatObsInlineHtml(t) + '</span> <button type="button" class="obs-inline-add" data-add-child="' + escapeHtml(cid) + '">+</button>';
+          out += '<li><div class="obs-node-row"><input type="text" class="obs-live-input li" data-live-title="' + escapeHtml(cid) + '" value="' + escapeHtml(t) + '" placeholder="항목 입력" /><button type="button" class="obs-inline-add" data-add-child="' + escapeHtml(cid) + '">+</button><button type="button" class="obs-inline-add" data-del-node="' + escapeHtml(cid) + '" title="항목 삭제" style="color:#fca5a5;">✕</button></div>';
+          out += renderObsLinkChipsHtml(t);
           var m = getNodeMemoText(ch);
           if (m) {
-            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><div class="obs-callout-body" contenteditable="true" data-live-memo="' + escapeHtml(cid) + '">' + formatObsInlineHtml(m) + '</div></div>';
+            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div><textarea class="obs-live-memo" data-live-memo="' + escapeHtml(cid) + '" placeholder="메모를 입력하세요...">' + escapeHtml(m) + '</textarea>' + renderObsLinkChipsHtml(m) + '</div>';
           }
           out += renderBranch(cid, depth + 1);
           out += '</li>';
@@ -6228,7 +6320,6 @@
     html += renderBranch(map.rootId, 1);
     html += '<div style="margin-top:14px;"><button type="button" class="obs-btn" id="obs-add-top-branch">+ 새 가지(소제목) 추가</button></div>';
 
-    // 역링크(Backlinks) 계산
     var currentTitleLower = String(map.title || '').trim().toLowerCase();
     var backlinks = store.maps.filter(function(other) {
       if (other.id === map.id) return false;
@@ -6260,13 +6351,18 @@
         addObsChildNode(btn.getAttribute('data-add-child'));
       });
     });
+    obsPreviewPane.querySelectorAll('[data-del-node]').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        deleteObsNode(btn.getAttribute('data-del-node'));
+      });
+    });
 
     obsPreviewPane.querySelectorAll('[data-live-title]').forEach(function(el) {
       var nid = el.getAttribute('data-live-title');
-      el.addEventListener('input', function() {
+      function handleTitleUpdate() {
         var n = map.nodes[nid];
         if (!n) return;
-        var raw = (el.innerText || el.textContent || '').replace(/\r?\n/g, ' ').trim();
+        var raw = String(el.value || '').replace(/\r?\n/g, ' ').trim();
         var mOpen = raw.match(/\[\[([^\[\]]*)$/);
         if (mOpen) showObsInlineSuggest(el, mOpen[1]);
         else hideObsInlineSuggest();
@@ -6282,12 +6378,26 @@
           n.edgeLabel = em[1].trim();
           raw = em[2].trim();
         }
-        n.text = raw || '새 주제';
-        if (nid === map.rootId) {
-          map.title = n.text;
+        n.text = raw;
+        if (nid === map.rootId && raw) {
+          map.title = raw;
           obsActiveTitle.textContent = '💎 ' + map.title;
         }
         scheduleObsLiveSave();
+      }
+      el.addEventListener('input', handleTitleUpdate);
+      el.addEventListener('compositionend', handleTitleUpdate);
+      el.addEventListener('blur', function() {
+        var n = map.nodes[nid];
+        if (n && !String(n.text || '').trim()) {
+          n.text = '새 주제';
+          el.value = '새 주제';
+          if (nid === map.rootId) {
+            map.title = '새 주제';
+            obsActiveTitle.textContent = '💎 새 주제';
+          }
+          scheduleObsLiveSave();
+        }
       });
       el.addEventListener('keydown', function(e) {
         if (e.key === 'Enter') {
@@ -6302,17 +6412,25 @@
 
     obsPreviewPane.querySelectorAll('[data-live-memo]').forEach(function(el) {
       var nid = el.getAttribute('data-live-memo');
-      el.addEventListener('input', function() {
+      function autoResizeMemo() {
+        el.style.height = 'auto';
+        el.style.height = Math.max(40, el.scrollHeight) + 'px';
+      }
+      autoResizeMemo();
+      function handleMemoUpdate() {
+        autoResizeMemo();
         var n = map.nodes[nid];
         if (!n) return;
-        var txt = (el.innerText || '').replace(/\r\n/g, '\n').trim();
+        var txt = String(el.value || '').replace(/\r\n/g, '\n');
         var mOpen = txt.match(/\[\[([^\[\]]*)$/);
         if (mOpen) showObsInlineSuggest(el, mOpen[1]);
         else hideObsInlineSuggest();
         n.memo = txt;
         n.memoHtml = '';
         scheduleObsLiveSave();
-      });
+      }
+      el.addEventListener('input', handleMemoUpdate);
+      el.addEventListener('compositionend', handleMemoUpdate);
     });
 
     obsPreviewPane.querySelectorAll('[data-wikilink]').forEach(function(el) {
