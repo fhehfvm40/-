@@ -3399,77 +3399,77 @@
       "id": "m_1798899316640",
       "title": "새 마인드맵 7",
       "layout": "radial",
-      "rootId": "n_b5tz65b",
+      "rootId": "n_frzczol",
       "nodes": {
-        "n_b5tz65b": {
-          "id": "n_b5tz65b",
-          "parentId": null,
+        "n_frzczol": {
+          "id": "n_frzczol",
           "text": "새 마인드맵 7",
-          "color": "#2563eb",
           "memo": "노드를 탭해 선택하고, 하단 버튼으로 가지를 추가해 보세요!",
+          "memoHtml": "",
+          "color": "#2563eb",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 125,
-            "dy": -36
-          },
-          "collapsed": false,
           "children": [
-            "n_hic1n5k",
-            "n_6e6hxwa",
-            "n_0mez28j"
+            "n_xv2q6ko",
+            "n_c9yyg90",
+            "n_rx0unxr"
           ],
+          "collapsed": false,
           "x": 0,
           "y": 0
         },
-        "n_hic1n5k": {
-          "id": "n_hic1n5k",
-          "parentId": "n_b5tz65b",
+        "n_xv2q6ko": {
+          "id": "n_xv2q6ko",
           "text": "핵심 아이디어 1",
-          "color": "#059669",
           "memo": "",
+          "memoHtml": "",
+          "color": "#0891b2",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
           "children": [],
+          "collapsed": false,
           "x": 185,
           "y": -34
         },
-        "n_6e6hxwa": {
-          "id": "n_6e6hxwa",
-          "parentId": "n_b5tz65b",
+        "n_c9yyg90": {
+          "id": "n_c9yyg90",
           "text": "실행 계획",
-          "color": "#ea580c",
           "memo": "",
+          "memoHtml": "",
+          "color": "#059669",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
           "children": [],
+          "collapsed": false,
           "x": -185,
           "y": 0
         },
-        "n_0mez28j": {
-          "id": "n_0mez28j",
-          "parentId": "n_b5tz65b",
-          "text": "참고 자료",
-          "color": "#7c3aed",
+        "n_rx0unxr": {
+          "id": "n_rx0unxr",
+          "text": "참고 자료[[예수를 깊이 생각하라( 동계 2-1)]]",
           "memo": "",
+          "memoHtml": "",
+          "color": "#65a30d",
+          "fillColor": "",
+          "shape": "rounded",
+          "size": "md",
+          "edgeLabel": "",
+          "oppose": false,
           "photo": null,
-          "memoOpen": false,
-          "memoOffset": {
-            "dx": 110,
-            "dy": -30
-          },
-          "collapsed": false,
           "children": [],
+          "collapsed": false,
           "x": 185,
           "y": 34
         }
@@ -3496,5 +3496,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899316640
+  "updatedAt": 1798899373795
 }
