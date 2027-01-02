@@ -1353,6 +1353,334 @@
       border-radius: 0 !important;
     }
   }
+
+  /* 옵시디언 노트 작업공간 */
+  .obs-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 320;
+    background: #16161e;
+    color: #e2e8f0;
+    display: none;
+    flex-direction: column;
+  }
+  .obs-modal.open {
+    display: flex;
+  }
+  .obs-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #1e1e2a;
+    border-bottom: 1px solid #2e2e42;
+    flex-wrap: wrap;
+  }
+  .obs-topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .obs-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #c4b5fd;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 240px;
+  }
+  .obs-tabs {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: #111118;
+    padding: 3px;
+    border-radius: 10px;
+    border: 1px solid #2e2e42;
+  }
+  .obs-tab {
+    border: none;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  .obs-tab.active {
+    background: #6d28d9;
+    color: #ffffff;
+  }
+  .obs-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .obs-btn {
+    border: 1px solid #3b3b54;
+    background: #262637;
+    color: #e2e8f0;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .obs-btn.primary {
+    background: #7c3aed;
+    border-color: #8b5cf6;
+    color: #fff;
+  }
+  .obs-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    position: relative;
+  }
+  .obs-sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    background: #1a1a24;
+    border-right: 1px solid #2e2e42;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .obs-sidebar.collapsed {
+    display: none;
+  }
+  .obs-sidebar-head {
+    padding: 10px;
+    border-bottom: 1px solid #2e2e42;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .obs-search {
+    width: 100%;
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid #33334a;
+    background: #111118;
+    color: #e2e8f0;
+    font-size: 12px;
+    outline: none;
+  }
+  .obs-note-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .obs-note-item {
+    text-align: left;
+    width: 100%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: #cbd5e1;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .obs-note-item:hover {
+    background: #242436;
+  }
+  .obs-note-item.active {
+    background: #312e81;
+    border-color: #6366f1;
+    color: #ffffff;
+  }
+  .obs-main {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background: #16161e;
+  }
+  .obs-preview {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px 28px;
+    max-width: 860px;
+    width: 100%;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+  .obs-preview h1 {
+    font-size: 24px;
+    font-weight: 900;
+    color: #f8fafc;
+    border-bottom: 1px solid #2e2e42;
+    padding-bottom: 10px;
+    margin: 0 0 16px;
+  }
+  .obs-preview h2 {
+    font-size: 18px;
+    font-weight: 800;
+    color: #c4b5fd;
+    margin: 22px 0 8px;
+  }
+  .obs-preview ul {
+    margin: 6px 0 10px;
+    padding-left: 20px;
+  }
+  .obs-preview li {
+    margin: 4px 0;
+    color: #e2e8f0;
+  }
+  .obs-callout {
+    background: #1e1e2e;
+    border-left: 3px solid #8b5cf6;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 8px 0 14px;
+    font-size: 13px;
+    color: #cbd5e1;
+    white-space: pre-wrap;
+  }
+  .obs-callout-title {
+    font-size: 11px;
+    font-weight: 800;
+    color: #a78bfa;
+    margin-bottom: 4px;
+  }
+  .obs-wikilink {
+    color: #a78bfa;
+    background: rgba(139, 92, 246, 0.14);
+    padding: 1px 6px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+    border: 1px solid rgba(139, 92, 246, 0.35);
+  }
+  .obs-wikilink:hover {
+    background: rgba(139, 92, 246, 0.28);
+  }
+  .obs-badge-edge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #7dd3fc;
+    background: rgba(14, 165, 233, 0.16);
+    padding: 1px 6px;
+    border-radius: 999px;
+    margin-right: 5px;
+  }
+  .obs-badge-oppose {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    color: #fca5a5;
+    background: rgba(239, 68, 68, 0.2);
+    padding: 1px 6px;
+    border-radius: 999px;
+    margin-left: 6px;
+  }
+  .obs-backlinks {
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid #2e2e42;
+  }
+  .obs-backlinks-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: #94a3b8;
+    margin-bottom: 10px;
+  }
+  .obs-backlink-card {
+    background: #1e1e2a;
+    border: 1px solid #2e2e42;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #c4b5fd;
+    font-weight: 700;
+  }
+  .obs-backlink-card:hover {
+    border-color: #8b5cf6;
+  }
+  .obs-editor-wrap {
+    flex: 1;
+    display: none;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .obs-editor-wrap.active {
+    display: flex;
+  }
+  .obs-editor-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    background: #1b1b26;
+    border-bottom: 1px solid #2e2e42;
+    flex-wrap: wrap;
+  }
+  .obs-textarea {
+    flex: 1;
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    background: #16161e;
+    color: #f1f5f9;
+    padding: 18px 24px;
+    font-family: Consolas, 'Malgun Gothic', monospace;
+    font-size: 13.5px;
+    line-height: 1.7;
+  }
+  .obs-graph-wrap {
+    flex: 1;
+    display: none;
+    position: relative;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #1e1b2e 0%, #111118 100%);
+  }
+  .obs-graph-wrap.active {
+    display: block;
+  }
+  .obs-graph-hint {
+    position: absolute;
+    left: 14px;
+    bottom: 12px;
+    font-size: 11px;
+    color: #94a3b8;
+    background: rgba(17, 17, 24, 0.8);
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #2e2e42;
+  }
+  @media (max-width: 720px) {
+    .obs-sidebar {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 10;
+      box-shadow: 6px 0 24px rgba(0,0,0,0.45);
+    }
+    .obs-preview {
+      padding: 16px;
+    }
+  }
 </style>
 </head>
 <body>
@@ -1377,6 +1705,9 @@
       </button>
       <button type="button" class="icon-btn" id="btn-bible" title="성경 찾아보기">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M12 7v6M9 10h6"/></svg>
+      </button>
+      <button type="button" class="icon-btn" id="btn-obsidian-mode" title="옵시디언 노트 모드">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2.2"><path d="M12 2L4 7l2 10 6 5 6-5 2-10-8-5z"/><path d="M12 2v20M4 7l8 5 8-5"/></svg>
       </button>
       <button type="button" class="icon-btn" id="btn-cloud-sync" title="클라우드 동기화">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
@@ -1583,6 +1914,13 @@
           </div>
           <span>🖼️</span>
         </button>
+        <button type="button" class="option-item" id="btn-open-obsidian">
+          <div>
+            <span>옵시디언 노트 작업공간 열기</span>
+            <span class="option-desc">마인드맵을 옵시디언처럼 문서·링크·연결 그래프로 보기 및 편집</span>
+          </div>
+          <span>💎</span>
+        </button>
         <button type="button" class="option-item" id="btn-export-md">
           <div>
             <span>옵시디언 마크다운 내보내기 (.md)</span>
@@ -1719,6 +2057,52 @@
       </div>
     </div>
     <div class="pdf-paper" id="pdf-paper-content"></div>
+  </div>
+
+  <div class="obs-modal" id="obsidian-modal">
+    <div class="obs-topbar">
+      <div class="obs-topbar-left">
+        <button type="button" class="obs-btn" id="obs-toggle-sidebar" title="노트 목록 열기/닫기">☰ 목록</button>
+        <span class="obs-title" id="obs-active-title">옵시디언 노트</span>
+      </div>
+      <div class="obs-tabs">
+        <button type="button" class="obs-tab active" data-obs-tab="preview">👁️ 읽기</button>
+        <button type="button" class="obs-tab" data-obs-tab="edit">✏️ 편집</button>
+        <button type="button" class="obs-tab" data-obs-tab="graph">🕸️ 연결 그래프</button>
+      </div>
+      <div class="obs-actions">
+        <button type="button" class="obs-btn primary" id="obs-apply-edit" style="display:none;">💾 마인드맵에 반영</button>
+        <button type="button" class="obs-btn" id="obs-download-md">📥 .md 저장</button>
+        <button type="button" class="obs-btn" id="obs-close-modal">마인드맵으로 ✕</button>
+      </div>
+    </div>
+    <div class="obs-body">
+      <aside class="obs-sidebar" id="obs-sidebar">
+        <div class="obs-sidebar-head">
+          <input type="text" class="obs-search" id="obs-search-input" placeholder="노트 검색..." />
+          <button type="button" class="obs-btn primary" id="obs-new-note">+ 새 노트 만들기</button>
+        </div>
+        <div class="obs-note-list" id="obs-note-list"></div>
+      </aside>
+      <section class="obs-main">
+        <div class="obs-preview" id="obs-preview-pane"></div>
+        <div class="obs-editor-wrap" id="obs-editor-pane">
+          <div class="obs-editor-bar">
+            <button type="button" class="obs-btn" data-obs-ins="# "># 대제목</button>
+            <button type="button" class="obs-btn" data-obs-ins="## ">## 소제목</button>
+            <button type="button" class="obs-btn" data-obs-ins="- ">- 항목</button>
+            <button type="button" class="obs-btn" data-obs-ins="> [!note] 메모\n> ">메모 박스</button>
+            <button type="button" class="obs-btn" id="obs-insert-link">[[노트 연결]]</button>
+            <button type="button" class="obs-btn" data-obs-ins=" [반대]">[반대]</button>
+          </div>
+          <textarea class="obs-textarea" id="obs-markdown-editor" spellcheck="false"></textarea>
+        </div>
+        <div class="obs-graph-wrap" id="obs-graph-pane">
+          <svg id="obs-graph-svg" width="100%" height="100%"></svg>
+          <div class="obs-graph-hint">노트 안에 <b>[[다른 노트 이름]]</b>을 적으면 노트가 서로 연결됩니다. 동그라미를 클릭하면 해당 노트로 이동합니다.</div>
+        </div>
+      </section>
+    </div>
   </div>
 
 <script>
@@ -5343,6 +5727,366 @@
     } else {
       alert('이 브라우저에서는 자동 복사가 지원되지 않습니다.');
     }
+  });
+
+  // 옵시디언 노트 작업공간
+  var obsModal = document.getElementById('obsidian-modal');
+  var obsSidebar = document.getElementById('obs-sidebar');
+  var obsNoteList = document.getElementById('obs-note-list');
+  var obsSearchInput = document.getElementById('obs-search-input');
+  var obsPreviewPane = document.getElementById('obs-preview-pane');
+  var obsEditorPane = document.getElementById('obs-editor-pane');
+  var obsGraphPane = document.getElementById('obs-graph-pane');
+  var obsTextarea = document.getElementById('obs-markdown-editor');
+  var obsApplyBtn = document.getElementById('obs-apply-edit');
+  var obsActiveTitle = document.getElementById('obs-active-title');
+  var obsCurrentTab = 'preview';
+
+  function formatObsInlineHtml(text) {
+    var html = escapeHtml(text || '');
+    html = html.replace(/\[연결:\s*([^\]]+)\]/g, '<span class="obs-badge-edge">$1</span>');
+    html = html.replace(/\s*\[반대\]/g, '<span class="obs-badge-oppose">반대</span>');
+    html = html.replace(/\[\[([^\]]+)\]\]/g, function(_, target) {
+      var clean = target.trim();
+      return '<a href="#" class="obs-wikilink" data-wikilink="' + escapeHtml(clean) + '">[[' + escapeHtml(clean) + ']]</a>';
+    });
+    return html;
+  }
+
+  function extractWikilinksFromMap(map) {
+    var links = [];
+    if (!map || !map.nodes) return links;
+    Object.keys(map.nodes).forEach(function(nid) {
+      var n = map.nodes[nid];
+      var combined = (n.text || '') + '\n' + getNodeMemoText(n);
+      var re = /\[\[([^\]]+)\]\]/g;
+      var m;
+      while ((m = re.exec(combined)) !== null) {
+        var target = m[1].trim();
+        if (target && links.indexOf(target) === -1) links.push(target);
+      }
+    });
+    return links;
+  }
+
+  function openOrCreateWikilinkNote(targetTitle) {
+    var clean = String(targetTitle || '').trim();
+    if (!clean) return;
+    var found = store.maps.find(function(m) {
+      return (m.title || '').trim().toLowerCase() === clean.toLowerCase();
+    });
+    if (!found) {
+      if (!confirm('"' + clean + '" 노트가 아직 없습니다. 새 노트로 만들까요?')) return;
+      var rid = uid();
+      found = {
+        id: 'm_' + Date.now(),
+        title: clean,
+        layout: 'radial',
+        rootId: rid,
+        nodes: {},
+        folderId: null
+      };
+      found.nodes[rid] = {
+        id: rid,
+        text: clean,
+        memo: '',
+        memoHtml: '',
+        color: '#2563eb',
+        fillColor: '',
+        shape: 'rounded',
+        size: 'md',
+        edgeLabel: '',
+        oppose: false,
+        photo: null,
+        children: [],
+        collapsed: false,
+        x: 0,
+        y: 0
+      };
+      store.maps.push(found);
+      saveStore();
+    }
+    store.activeMapId = found.id;
+    selectedNodeId = found.rootId;
+    saveStore();
+    render();
+    refreshObsidianWorkspace();
+  }
+
+  function renderObsidianSidebar() {
+    var q = (obsSearchInput.value || '').trim().toLowerCase();
+    obsNoteList.innerHTML = '';
+    store.maps.forEach(function(m) {
+      var title = m.title || '제목 없음';
+      if (q && title.toLowerCase().indexOf(q) === -1) return;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'obs-note-item' + (m.id === store.activeMapId ? ' active' : '');
+      var count = m.nodes ? Object.keys(m.nodes).length : 0;
+      btn.innerHTML = '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">📄 ' + escapeHtml(title) + '</span><span style="font-size:10px;opacity:0.7;">' + count + '</span>';
+      btn.addEventListener('click', function() {
+        store.activeMapId = m.id;
+        selectedNodeId = m.rootId;
+        saveStore();
+        render();
+        refreshObsidianWorkspace();
+        if (window.innerWidth <= 720) obsSidebar.classList.add('collapsed');
+      });
+      obsNoteList.appendChild(btn);
+    });
+  }
+
+  function renderObsidianPreview() {
+    var map = getActiveMap();
+    var root = map.nodes[map.rootId];
+    if (!root) return;
+    var html = '';
+    var rootTitle = (root.edgeLabel ? '[연결: ' + root.edgeLabel + '] ' : '') + (root.text || map.title) + (root.oppose ? ' [반대]' : '');
+    html += '<h1>' + formatObsInlineHtml(rootTitle) + '</h1>';
+    var rootMemo = getNodeMemoText(root);
+    if (rootMemo) {
+      html += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div>' + formatObsInlineHtml(rootMemo) + '</div>';
+    }
+
+    function renderBranch(nodeId, depth) {
+      var node = map.nodes[nodeId];
+      if (!node || !Array.isArray(node.children) || !node.children.length) return '';
+      var out = '';
+      if (depth === 1) {
+        node.children.forEach(function(cid) {
+          var ch = map.nodes[cid];
+          if (!ch) return;
+          var t = (ch.edgeLabel ? '[연결: ' + ch.edgeLabel + '] ' : '') + (ch.text || '') + (ch.oppose ? ' [반대]' : '');
+          out += '<h2>' + formatObsInlineHtml(t) + '</h2>';
+          var m = getNodeMemoText(ch);
+          if (m) {
+            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div>' + formatObsInlineHtml(m) + '</div>';
+          }
+          out += renderBranch(cid, 2);
+        });
+      } else {
+        out += '<ul>';
+        node.children.forEach(function(cid) {
+          var ch = map.nodes[cid];
+          if (!ch) return;
+          var t = (ch.edgeLabel ? '[연결: ' + ch.edgeLabel + '] ' : '') + (ch.text || '') + (ch.oppose ? ' [반대]' : '');
+          out += '<li>' + formatObsInlineHtml(t);
+          var m = getNodeMemoText(ch);
+          if (m) {
+            out += '<div class="obs-callout"><div class="obs-callout-title">📝 메모</div>' + formatObsInlineHtml(m) + '</div>';
+          }
+          out += renderBranch(cid, depth + 1);
+          out += '</li>';
+        });
+        out += '</ul>';
+      }
+      return out;
+    }
+
+    html += renderBranch(map.rootId, 1);
+
+    // 역링크(Backlinks) 계산
+    var currentTitleLower = String(map.title || '').trim().toLowerCase();
+    var backlinks = store.maps.filter(function(other) {
+      if (other.id === map.id) return false;
+      var links = extractWikilinksFromMap(other);
+      return links.some(function(l) { return l.toLowerCase() === currentTitleLower; });
+    });
+
+    html += '<div class="obs-backlinks">';
+    html += '<div class="obs-backlinks-title">🔗 이 노트를 연결한 다른 노트 (' + backlinks.length + ')</div>';
+    if (!backlinks.length) {
+      html += '<div style="font-size:12px;color:#64748b;">아직 다른 노트에서 [[' + escapeHtml(map.title || '') + ']] 링크를 걸지 않았습니다.</div>';
+    } else {
+      backlinks.forEach(function(bm) {
+        html += '<div class="obs-backlink-card" data-jump-map="' + escapeHtml(bm.id) + '">📄 ' + escapeHtml(bm.title || '제목 없음') + '</div>';
+      });
+    }
+    html += '</div>';
+
+    obsPreviewPane.innerHTML = html;
+    obsPreviewPane.querySelectorAll('[data-wikilink]').forEach(function(el) {
+      el.addEventListener('click', function(ev) {
+        ev.preventDefault();
+        openOrCreateWikilinkNote(el.getAttribute('data-wikilink'));
+      });
+    });
+    obsPreviewPane.querySelectorAll('[data-jump-map]').forEach(function(el) {
+      el.addEventListener('click', function() {
+        var targetId = el.getAttribute('data-jump-map');
+        var found = store.maps.find(function(m) { return m.id === targetId; });
+        if (!found) return;
+        store.activeMapId = found.id;
+        selectedNodeId = found.rootId;
+        saveStore();
+        render();
+        refreshObsidianWorkspace();
+      });
+    });
+  }
+
+  function renderObsidianGraph() {
+    var svg = document.getElementById('obs-graph-svg');
+    var rect = obsGraphPane.getBoundingClientRect();
+    var w = Math.max(rect.width || 640, 320);
+    var h = Math.max(rect.height || 420, 300);
+    svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+
+    var maps = store.maps;
+    var n = maps.length;
+    if (!n) { svg.innerHTML = ''; return; }
+    var cx = w / 2;
+    var cy = h / 2;
+    var radius = Math.min(w, h) * 0.34;
+    var pos = {};
+    maps.forEach(function(m, idx) {
+      var angle = (Math.PI * 2 * idx) / n - Math.PI / 2;
+      pos[m.id] = {
+        x: n === 1 ? cx : cx + Math.cos(angle) * radius,
+        y: n === 1 ? cy : cy + Math.sin(angle) * radius,
+        map: m
+      };
+    });
+
+    var edgesHtml = '';
+    maps.forEach(function(m) {
+      var links = extractWikilinksFromMap(m);
+      links.forEach(function(targetName) {
+        var targetMap = maps.find(function(other) {
+          return other.id !== m.id && (other.title || '').trim().toLowerCase() === targetName.toLowerCase();
+        });
+        if (targetMap && pos[m.id] && pos[targetMap.id]) {
+          edgesHtml += '<line x1="' + pos[m.id].x + '" y1="' + pos[m.id].y + '" x2="' + pos[targetMap.id].x + '" y2="' + pos[targetMap.id].y + '" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.65" />';
+        }
+      });
+    });
+
+    var nodesHtml = '';
+    maps.forEach(function(m) {
+      var p = pos[m.id];
+      var isActive = m.id === store.activeMapId;
+      var fill = isActive ? '#8b5cf6' : '#334155';
+      var stroke = isActive ? '#ddd6fe' : '#64748b';
+      var r = isActive ? 16 : 12;
+      nodesHtml += '<g class="obs-graph-node" data-map-id="' + escapeHtml(m.id) + '" style="cursor:pointer;">';
+      nodesHtml += '<circle cx="' + p.x + '" cy="' + p.y + '" r="' + r + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="2.5" />';
+      nodesHtml += '<text x="' + p.x + '" y="' + (p.y + r + 16) + '" text-anchor="middle" fill="#e2e8f0" font-size="12" font-weight="700">' + escapeHtml(m.title || '제목 없음') + '</text>';
+      nodesHtml += '</g>';
+    });
+
+    svg.innerHTML = edgesHtml + nodesHtml;
+    svg.querySelectorAll('.obs-graph-node').forEach(function(g) {
+      g.addEventListener('click', function() {
+        var mid = g.getAttribute('data-map-id');
+        var found = store.maps.find(function(m) { return m.id === mid; });
+        if (!found) return;
+        store.activeMapId = found.id;
+        selectedNodeId = found.rootId;
+        saveStore();
+        render();
+        setObsidianTab('preview');
+        refreshObsidianWorkspace();
+      });
+    });
+  }
+
+  function setObsidianTab(tab) {
+    obsCurrentTab = tab;
+    obsModal.querySelectorAll('.obs-tab').forEach(function(b) {
+      b.classList.toggle('active', b.getAttribute('data-obs-tab') === tab);
+    });
+    obsPreviewPane.style.display = tab === 'preview' ? 'block' : 'none';
+    obsEditorPane.classList.toggle('active', tab === 'edit');
+    obsGraphPane.classList.toggle('active', tab === 'graph');
+    obsApplyBtn.style.display = tab === 'edit' ? 'inline-block' : 'none';
+
+    if (tab === 'edit') {
+      obsTextarea.value = buildObsidianMarkdown(getActiveMap());
+    } else if (tab === 'graph') {
+      renderObsidianGraph();
+    } else {
+      renderObsidianPreview();
+    }
+  }
+
+  function refreshObsidianWorkspace() {
+    var map = getActiveMap();
+    obsActiveTitle.textContent = '💎 ' + (map.title || '옵시디언 노트');
+    renderObsidianSidebar();
+    setObsidianTab(obsCurrentTab);
+  }
+
+  function openObsidianModal() {
+    document.getElementById('more-sheet').classList.remove('open');
+    if (window.innerWidth <= 720) {
+      obsSidebar.classList.add('collapsed');
+    } else {
+      obsSidebar.classList.remove('collapsed');
+    }
+    obsModal.classList.add('open');
+    setObsidianTab('preview');
+    renderObsidianSidebar();
+  }
+
+  function applyObsidianEditorToMap() {
+    var active = getActiveMap();
+    var parsed = parseObsidianMarkdown(obsTextarea.value, active.title);
+    active.title = parsed.title;
+    active.rootId = parsed.rootId;
+    active.nodes = parsed.nodes;
+    selectedNodeId = active.rootId;
+    saveStore();
+    render();
+    fitToScreen();
+    refreshObsidianWorkspace();
+    alert('마크다운 내용이 현재 마인드맵에 반영되었습니다!');
+  }
+
+  document.getElementById('btn-obsidian-mode').addEventListener('click', openObsidianModal);
+  document.getElementById('btn-open-obsidian').addEventListener('click', openObsidianModal);
+  document.getElementById('obs-close-modal').addEventListener('click', function() {
+    obsModal.classList.remove('open');
+  });
+  document.getElementById('obs-toggle-sidebar').addEventListener('click', function() {
+    obsSidebar.classList.toggle('collapsed');
+  });
+  obsSearchInput.addEventListener('input', renderObsidianSidebar);
+  obsModal.querySelectorAll('.obs-tab').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      setObsidianTab(btn.getAttribute('data-obs-tab'));
+    });
+  });
+  document.getElementById('obs-apply-edit').addEventListener('click', applyObsidianEditorToMap);
+  document.getElementById('obs-download-md').addEventListener('click', function() {
+    document.getElementById('btn-export-md').click();
+  });
+  document.getElementById('obs-new-note').addEventListener('click', function() {
+    var title = prompt('새 노트 제목을 입력하세요:', '새 옵시디언 노트');
+    if (!title || !title.trim()) return;
+    openOrCreateWikilinkNote(title.trim());
+  });
+  obsModal.querySelectorAll('[data-obs-ins]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var snippet = btn.getAttribute('data-obs-ins').replace(/\\n/g, '\n');
+      var start = obsTextarea.selectionStart || 0;
+      var end = obsTextarea.selectionEnd || 0;
+      var val = obsTextarea.value;
+      obsTextarea.value = val.slice(0, start) + snippet + val.slice(end);
+      obsTextarea.focus();
+      obsTextarea.selectionStart = obsTextarea.selectionEnd = start + snippet.length;
+    });
+  });
+  document.getElementById('obs-insert-link').addEventListener('click', function() {
+    var names = store.maps.map(function(m) { return m.title; }).filter(Boolean).join(', ');
+    var target = prompt('연결할 노트 이름을 입력하세요:\n(기존 노트: ' + names + ')', '');
+    if (!target || !target.trim()) return;
+    var snippet = '[[' + target.trim() + ']]';
+    var start = obsTextarea.selectionStart || 0;
+    var end = obsTextarea.selectionEnd || 0;
+    var val = obsTextarea.value;
+    obsTextarea.value = val.slice(0, start) + snippet + val.slice(end);
+    obsTextarea.focus();
+    obsTextarea.selectionStart = obsTextarea.selectionEnd = start + snippet.length;
   });
 
   loadStore();
