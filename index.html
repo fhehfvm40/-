@@ -5768,6 +5768,13 @@
       }
       return;
     }
+    if ((obsModal && obsModal.classList.contains('open')) || (obsPicker && obsPicker.style.display === 'flex')) {
+      return;
+    }
+    var ae = document.activeElement;
+    if (ae && (ae.tagName === 'INPUT' || ae.tagName === 'TEXTAREA' || ae.tagName === 'SELECT' || ae.isContentEditable)) {
+      return;
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') {
       e.preventDefault();
       undo();
