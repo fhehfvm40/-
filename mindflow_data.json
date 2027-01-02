@@ -3264,7 +3264,7 @@
     {
       "id": "m_1798899316640",
       "title": "새 마인드맵 7",
-      "layout": "free",
+      "layout": "radial",
       "rootId": "n_lw6zjui",
       "nodes": {
         "n_lw6zjui": {
@@ -3284,8 +3284,8 @@
             "n_sala8o2"
           ],
           "collapsed": false,
-          "x": 51,
-          "y": -53,
+          "x": 0,
+          "y": 0,
           "customW": 158,
           "customH": 34,
           "customFontSize": 12
@@ -3304,8 +3304,8 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": 51,
-          "y": -53
+          "x": 185,
+          "y": 0
         },
         "n_sala8o2": {
           "id": "n_sala8o2",
@@ -3321,8 +3321,8 @@
           "photo": null,
           "children": [],
           "collapsed": false,
-          "x": 51,
-          "y": -53
+          "x": -185,
+          "y": 0
         }
       },
       "folderId": "f_1796527131364_2c1"
@@ -3347,5 +3347,5 @@
     }
   ],
   "files": [],
-  "updatedAt": 1798899868974
+  "updatedAt": 1798899872394
 }
