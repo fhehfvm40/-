@@ -1585,6 +1585,25 @@
   .obs-inline-suggest.open {
     display: flex;
   }
+  .obs-search-snippet {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 3px;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+  .obs-search-mark {
+    background: rgba(250, 204, 21, 0.28);
+    color: #fde047;
+    border-radius: 3px;
+    padding: 0 2px;
+    font-weight: 800;
+  }
+  .obs-search-hit {
+    background: rgba(250, 204, 21, 0.16) !important;
+    box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.55) !important;
+    border-radius: 6px;
+  }
   .obs-preview h1 {
     font-size: 24px;
     font-weight: 900;
@@ -2146,7 +2165,7 @@
     <div class="obs-body">
       <aside class="obs-sidebar" id="obs-sidebar">
         <div class="obs-sidebar-head">
-          <input type="text" class="obs-search" id="obs-search-input" placeholder="노트 검색..." />
+          <input type="text" class="obs-search" id="obs-search-input" placeholder="노트 제목·단어 검색..." />
           <button type="button" class="obs-btn primary" id="obs-new-note">+ 새 노트 만들기</button>
         </div>
         <div class="obs-note-list" id="obs-note-list"></div>
@@ -5927,27 +5946,109 @@
     }
   }
 
+  function findObsMatchesInMap(map, qLower) {
+    var hits = [];
+    if (!map || !map.nodes) return hits;
+    Object.keys(map.nodes).forEach(function(nid) {
+      var n = map.nodes[nid];
+      if (!n) return;
+      var t = String(n.text || '');
+      var e = String(n.edgeLabel || '');
+      var m = getNodeMemoText(n);
+      if (t.toLowerCase().indexOf(qLower) !== -1) {
+        hits.push({ nodeId: nid, kind: 'title', text: t });
+      }
+      if (e && e.toLowerCase().indexOf(qLower) !== -1) {
+        hits.push({ nodeId: nid, kind: 'title', text: '[연결: ' + e + '] ' + t });
+      }
+      if (m && m.toLowerCase().indexOf(qLower) !== -1) {
+        hits.push({ nodeId: nid, kind: 'memo', text: m });
+      }
+    });
+    return hits;
+  }
+
+  function highlightObsSnippet(text, qRaw) {
+    var src = String(text || '').replace(/\s+/g, ' ').trim();
+    var idx = src.toLowerCase().indexOf(qRaw.toLowerCase());
+    if (idx === -1) return escapeHtml(src.slice(0, 60));
+    var start = Math.max(0, idx - 18);
+    var end = Math.min(src.length, idx + qRaw.length + 34);
+    var prefix = start > 0 ? '...' : '';
+    var suffix = end < src.length ? '...' : '';
+    var before = escapeHtml(src.slice(start, idx));
+    var match = escapeHtml(src.slice(idx, idx + qRaw.length));
+    var after = escapeHtml(src.slice(idx + qRaw.length, end));
+    return prefix + before + '<span class="obs-search-mark">' + match + '</span>' + after + suffix;
+  }
+
+  function focusObsSearchHit(nodeId, kind) {
+    if (!nodeId) return;
+    obsPreviewPane.querySelectorAll('.obs-search-hit').forEach(function(el) {
+      el.classList.remove('obs-search-hit');
+    });
+    var sel = kind === 'memo' ? '[data-live-memo="' + nodeId + '"]' : '[data-live-title="' + nodeId + '"]';
+    var target = obsPreviewPane.querySelector(sel) || obsPreviewPane.querySelector('[data-live-title="' + nodeId + '"]');
+    if (target) {
+      target.classList.add('obs-search-hit');
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
   function renderObsidianSidebar() {
-    var q = (obsSearchInput.value || '').trim().toLowerCase();
+    var qRaw = (obsSearchInput.value || '').trim();
+    var q = qRaw.toLowerCase();
     obsNoteList.innerHTML = '';
+    var totalMatched = 0;
+
     store.maps.forEach(function(m) {
       var title = m.title || '제목 없음';
-      if (q && title.toLowerCase().indexOf(q) === -1) return;
+      var titleMatched = !q || title.toLowerCase().indexOf(q) !== -1;
+      var hits = q ? findObsMatchesInMap(m, q) : [];
+      if (q && !titleMatched && !hits.length) return;
+      totalMatched++;
+
       var btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'obs-note-item' + (m.id === store.activeMapId ? ' active' : '');
+      btn.style.flexDirection = 'column';
+      btn.style.alignItems = 'stretch';
+
       var count = m.nodes ? Object.keys(m.nodes).length : 0;
-      btn.innerHTML = '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">📄 ' + escapeHtml(title) + '</span><span style="font-size:10px;opacity:0.7;">' + count + '</span>';
+      var badge = q && hits.length ? ('일치 ' + hits.length) : count;
+      var topRow = '<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">' +
+        '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">📄 ' + (q ? highlightObsSnippet(title, qRaw) : escapeHtml(title)) + '</span>' +
+        '<span style="font-size:10px;opacity:0.75;flex-shrink:0;">' + badge + '</span>' +
+      '</div>';
+
+      var snippetRow = '';
+      if (q && hits.length) {
+        snippetRow = '<div class="obs-search-snippet">' + highlightObsSnippet(hits[0].text, qRaw) + '</div>';
+      }
+      btn.innerHTML = topRow + snippetRow;
+
       btn.addEventListener('click', function() {
         store.activeMapId = m.id;
         selectedNodeId = m.rootId;
         saveStore();
         render();
         refreshObsidianWorkspace();
+        if (q && hits.length) {
+          setTimeout(function() {
+            focusObsSearchHit(hits[0].nodeId, hits[0].kind);
+          }, 30);
+        }
         if (window.innerWidth <= 720) obsSidebar.classList.add('collapsed');
       });
       obsNoteList.appendChild(btn);
     });
+
+    if (q && !totalMatched) {
+      var empty = document.createElement('div');
+      empty.style.cssText = 'padding:14px 10px; font-size:12px; color:#64748b; text-align:center;';
+      empty.textContent = '"' + qRaw + '"에 해당하는 노트가 없습니다.';
+      obsNoteList.appendChild(empty);
+    }
   }
 
   var obsAutosaveTimer = null;
